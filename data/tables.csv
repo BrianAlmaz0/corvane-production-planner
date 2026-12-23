@@ -1,0 +1,43 @@
+table,came_from,last_updated,rows
+cleandowns,office system,2027-01-08,16
+cleaning_log,floor scanners and terminals,2027-01-08,575
+contracts,office system,2026-01-01,8
+cost_rates,shared drive spreadsheet,2026-10-01,7
+crew_plan,shared drive spreadsheet,2027-01-04,1120
+customers,office system,2027-01-08,20
+date_changes,office system,2027-01-08,159
+downtime,maintenance system,2027-01-08,21
+employees,other,2027-01-08,40
+forecast,sent in from outside,2026-12-14,336
+inbox,mail and phone export,2027-01-08,48
+inbox_archive,mail and phone export,2027-01-08,521
+inspections,floor scanners and terminals,2027-01-08,1445
+invoices,office system,2027-01-08,1074
+it_tickets,other,2027-01-08,210
+kpi_monthly,shared drive spreadsheet,2027-01-04,12
+legacy_codes,"old office system, off since December 2025",2025-12-31,35
+legacy_ops,"old office system, off since December 2025",2025-12-31,2637
+legacy_orders,"old office system, off since December 2025",2025-12-31,879
+lines,office system,2027-01-08,8
+machine_log,floor scanners and terminals,2027-01-08,4891
+maintenance,maintenance system,2027-01-08,430
+old_boards,shared drive spreadsheet,2027-01-08,1638
+orders,office system,2027-01-08,1123
+products,office system,2027-01-08,30
+purchases,office system,2027-01-08,380
+quotes,office system,2027-01-08,640
+rates,office system,2025-11-03,24
+receiving,office system,2027-01-08,465
+rework,floor scanners and terminals,2027-01-08,39
+runs,floor scanners and terminals,2027-01-08,3250
+safety,other,2027-01-08,96
+scorecards,sent in from outside,2027-01-05,95
+sensors,maintenance system,2027-01-08,13140
+shipments,office system,2027-01-08,1074
+stock,office system,2027-01-08,34
+time_studies,sent in from outside,2023-05-18,12
+timeclock,floor scanners and terminals,2027-01-08,3968
+training,shared drive spreadsheet,2026-08-01,57
+utilities,maintenance system,2027-01-08,368
+visitors,other,2027-01-08,170
+weather,sent in from outside,2027-01-08,373

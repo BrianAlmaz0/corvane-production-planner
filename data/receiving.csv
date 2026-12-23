@@ -1,0 +1,466 @@
+receipt,stock,sent_by,expected,arrived,parts
+41000,aluminum sheet parts,customer,2026-01-05 08:00,2026-01-05 07:35,350
+41001,steel forgings,Tull Forge,2026-01-06 08:00,2026-01-06 08:46,210
+41002,titanium castings,Orrin Castings,2026-01-06 10:00,2026-01-07 15:00,190
+41003,titanium fasteners,customer,2026-01-06 09:00,2026-01-06 09:14,280
+41004,steel forgings,Tull Forge,2026-01-08 10:00,2026-01-08 09:23,160
+41005,aluminum sheet parts,customer,2026-01-08 10:00,2026-01-08 09:54,260
+41006,titanium castings,Orrin Castings,2026-01-09 10:00,2026-01-13 11:00,220
+41007,aluminum sheet parts,customer,2026-01-09 14:00,2026-01-09 13:39,410
+41008,stainless castings,Orrin Castings,2026-01-13 09:00,2026-01-13 08:41,290
+41009,titanium plate parts,customer,2026-01-13 09:00,2026-01-13 08:31,390
+41010,aluminum extrusions,customer,2026-01-13 10:00,2026-01-13 09:47,330
+41011,steel forgings,Tull Forge,2026-01-14 10:00,2026-01-14 10:48,60
+41012,titanium castings,Orrin Castings,2026-01-14 10:00,2026-01-14 10:14,240
+41013,stainless sheet parts,customer,2026-01-14 14:00,2026-01-14 14:44,220
+41014,aluminum sheet parts,customer,2026-01-16 08:00,2026-01-16 09:09,380
+41015,masked parts,Ridgeway Masking,2026-01-20 10:00,2026-01-20 10:55,110
+41016,steel forgings,Tull Forge,2026-01-20 08:00,2026-01-20 08:55,230
+41017,stainless sheet parts,customer,2026-01-20 09:00,2026-01-20 10:16,140
+41018,titanium fasteners,customer,2026-01-20 09:00,2026-01-20 09:55,220
+41019,aluminum extrusions,customer,2026-01-21 14:00,2026-01-21 13:51,210
+41020,titanium bar parts,customer,2026-01-22 14:00,2026-01-22 14:12,280
+41021,stainless sheet parts,customer,2026-01-22 10:00,2026-01-22 09:32,180
+41022,titanium fasteners,customer,2026-01-22 08:00,2026-01-22 09:27,260
+41023,masked parts,Ridgeway Masking,2026-01-23 14:00,2026-01-27 08:00,300
+41024,titanium bar parts,customer,2026-01-23 09:00,2026-01-23 09:56,70
+41025,titanium fasteners,customer,2026-01-23 09:00,2026-01-23 10:29,50
+41026,aluminum extrusions,customer,2026-01-26 14:00,2026-01-26 13:23,300
+41027,aluminum sheet parts,customer,2026-01-26 14:00,2026-01-26 13:51,290
+41028,steel forgings,Tull Forge,2026-01-27 14:00,2026-01-27 15:23,90
+41029,stainless sheet parts,customer,2026-01-29 08:00,2026-01-29 07:44,370
+41030,titanium fasteners,customer,2026-01-29 09:00,2026-01-29 09:55,300
+41031,stainless castings,Orrin Castings,2026-01-30 10:00,2026-01-30 11:29,110
+41032,titanium bar parts,customer,2026-01-30 14:00,2026-01-30 13:43,380
+41033,stainless sheet parts,customer,2026-02-02 14:00,2026-02-02 14:45,360
+41034,titanium plate parts,customer,2026-02-03 14:00,2026-02-03 15:23,310
+41035,aluminum sheet parts,customer,2026-02-03 10:00,2026-02-03 10:33,140
+41036,masked parts,Ridgeway Masking,2026-02-04 09:00,2026-02-05 10:00,60
+41037,titanium castings,Orrin Castings,2026-02-04 14:00,2026-02-04 13:48,110
+41038,stainless sheet parts,customer,2026-02-04 08:00,2026-02-04 09:14,230
+41039,masked parts,Ridgeway Masking,2026-02-05 09:00,2026-02-06 10:00,80
+41040,steel forgings,Tull Forge,2026-02-05 14:00,2026-02-05 13:25,370
+41041,titanium fasteners,customer,2026-02-05 09:00,2026-02-06 08:00,120
+41042,stainless castings,Orrin Castings,2026-02-06 08:00,2026-02-10 08:00,110
+41043,titanium castings,Orrin Castings,2026-02-06 14:00,2026-02-06 15:26,360
+41044,stainless sheet parts,customer,2026-02-06 08:00,2026-02-06 08:00,140
+41045,titanium fasteners,customer,2026-02-06 09:00,2026-02-06 08:26,240
+41046,masked parts,Ridgeway Masking,2026-02-09 10:00,2026-02-09 10:52,90
+41047,titanium plate parts,customer,2026-02-10 10:00,2026-02-10 10:44,40
+41048,stainless sheet parts,customer,2026-02-10 09:00,2026-02-10 09:26,350
+41049,titanium bar parts,customer,2026-02-11 08:00,2026-02-11 09:26,340
+41050,stainless castings,Orrin Castings,2026-02-12 14:00,2026-02-12 14:37,200
+41051,titanium castings,Orrin Castings,2026-02-12 10:00,2026-02-12 10:09,330
+41052,stainless castings,Orrin Castings,2026-02-13 14:00,2026-02-13 14:15,200
+41053,titanium plate parts,customer,2026-02-13 10:00,2026-02-13 09:39,360
+41054,titanium castings,Orrin Castings,2026-02-13 08:00,2026-02-13 08:35,310
+41055,aluminum sheet parts,customer,2026-02-13 10:00,2026-02-13 09:58,60
+41056,steel forgings,Tull Forge,2026-02-16 14:00,2026-02-16 15:15,380
+41057,aluminum extrusions,customer,2026-02-16 08:00,2026-02-17 14:00,100
+41058,titanium castings,Orrin Castings,2026-02-16 09:00,2026-02-16 09:09,240
+41059,titanium fasteners,customer,2026-02-16 08:00,2026-02-16 08:47,180
+41060,masked parts,Ridgeway Masking,2026-02-17 10:00,2026-02-17 11:12,400
+41061,stainless castings,Orrin Castings,2026-02-17 08:00,2026-02-19 09:00,40
+41062,titanium plate parts,customer,2026-02-17 09:00,2026-02-17 08:52,260
+41063,masked parts,Ridgeway Masking,2026-02-19 08:00,2026-02-23 13:00,80
+41064,stainless castings,Orrin Castings,2026-02-19 10:00,2026-02-19 11:01,240
+41065,aluminum sheet parts,customer,2026-02-19 08:00,2026-02-19 07:27,190
+41066,titanium fasteners,customer,2026-02-19 10:00,2026-02-20 12:00,230
+41067,stainless castings,Orrin Castings,2026-02-23 08:00,2026-02-23 07:30,350
+41068,titanium bar parts,customer,2026-02-23 08:00,2026-02-23 08:53,180
+41069,stainless sheet parts,customer,2026-02-23 08:00,2026-02-23 09:08,130
+41070,stainless sheet parts,customer,2026-02-24 10:00,2026-02-24 10:13,410
+41071,aluminum sheet parts,customer,2026-02-25 08:00,2026-02-25 09:17,40
+41072,steel forgings,Tull Forge,2026-02-26 10:00,2026-02-26 10:33,260
+41073,titanium castings,Orrin Castings,2026-02-27 10:00,2026-02-27 11:21,300
+41074,aluminum extrusions,customer,2026-03-02 08:00,2026-03-02 08:47,150
+41075,stainless castings,Orrin Castings,2026-03-03 10:00,2026-03-04 12:00,200
+41076,aluminum extrusions,customer,2026-03-03 08:00,2026-03-03 07:33,90
+41077,aluminum sheet parts,customer,2026-03-03 08:00,2026-03-03 08:18,140
+41078,titanium fasteners,customer,2026-03-03 09:00,2026-03-03 08:40,170
+41079,masked parts,Ridgeway Masking,2026-03-04 09:00,2026-03-05 12:00,130
+41080,steel forgings,Tull Forge,2026-03-04 09:00,2026-03-06 09:00,40
+41081,titanium bar parts,customer,2026-03-04 08:00,2026-03-04 07:52,360
+41082,titanium plate parts,customer,2026-03-05 09:00,2026-03-05 08:29,410
+41083,masked parts,Ridgeway Masking,2026-03-06 10:00,2026-03-06 09:22,140
+41084,stainless castings,Orrin Castings,2026-03-09 14:00,2026-03-09 14:45,290
+41085,steel forgings,Tull Forge,2026-03-09 10:00,2026-03-09 10:15,330
+41086,titanium castings,Orrin Castings,2026-03-09 09:00,2026-03-09 09:59,320
+41087,titanium bar parts,customer,2026-03-09 14:00,2026-03-09 14:48,110
+41088,stainless sheet parts,customer,2026-03-09 09:00,2026-03-09 09:37,130
+41089,stainless castings,Orrin Castings,2026-03-10 09:00,2026-03-10 08:53,160
+41090,titanium plate parts,customer,2026-03-11 10:00,2026-03-11 09:38,220
+41091,stainless sheet parts,customer,2026-03-11 08:00,2026-03-11 08:47,370
+41092,titanium fasteners,customer,2026-03-11 09:00,2026-03-11 08:56,260
+41093,titanium castings,Orrin Castings,2026-03-12 14:00,2026-03-13 10:00,150
+41094,titanium bar parts,customer,2026-03-12 10:00,2026-03-12 10:42,370
+41095,stainless castings,Orrin Castings,2026-03-13 14:00,2026-03-13 13:32,150
+41096,steel forgings,Tull Forge,2026-03-13 08:00,2026-03-13 07:48,190
+41097,titanium plate parts,customer,2026-03-16 14:00,2026-03-16 13:47,290
+41098,aluminum sheet parts,customer,2026-03-16 08:00,2026-03-16 08:11,190
+41099,masked parts,Ridgeway Masking,2026-03-17 09:00,2026-03-17 09:39,260
+41100,steel forgings,Tull Forge,2026-03-17 08:00,2026-03-19 09:00,320
+41101,aluminum extrusions,customer,2026-03-17 09:00,2026-03-17 09:43,240
+41102,titanium castings,Orrin Castings,2026-03-17 08:00,2026-03-19 14:00,150
+41103,titanium fasteners,customer,2026-03-17 10:00,2026-03-17 11:12,300
+41104,aluminum extrusions,customer,2026-03-19 10:00,2026-03-19 09:30,290
+41105,aluminum extrusions,customer,2026-03-23 14:00,2026-03-23 13:43,150
+41106,aluminum sheet parts,customer,2026-03-24 14:00,2026-03-24 14:50,300
+41107,titanium fasteners,customer,2026-03-25 09:00,2026-03-25 10:25,110
+41108,titanium castings,Orrin Castings,2026-03-26 10:00,2026-03-26 10:02,60
+41109,titanium fasteners,customer,2026-03-26 10:00,2026-03-26 10:40,250
+41110,titanium plate parts,customer,2026-03-27 10:00,2026-03-27 10:23,70
+41111,titanium bar parts,customer,2026-03-27 14:00,2026-03-27 13:53,100
+41112,aluminum sheet parts,customer,2026-03-27 14:00,2026-03-30 15:00,170
+41113,titanium bar parts,customer,2026-03-30 08:00,2026-03-31 09:00,120
+41114,aluminum sheet parts,customer,2026-03-30 08:00,2026-03-30 08:24,160
+41115,aluminum extrusions,customer,2026-03-31 10:00,2026-03-31 09:35,360
+41116,titanium fasteners,customer,2026-03-31 10:00,2026-03-31 09:51,40
+41117,titanium bar parts,customer,2026-04-02 10:00,2026-04-02 10:44,330
+41118,steel forgings,Tull Forge,2026-04-03 09:00,2026-04-03 09:30,280
+41119,aluminum extrusions,customer,2026-04-03 10:00,2026-04-03 09:43,290
+41120,stainless sheet parts,customer,2026-04-03 08:00,2026-04-03 08:29,370
+41121,aluminum sheet parts,customer,2026-04-03 14:00,2026-04-06 15:00,80
+41122,titanium castings,Orrin Castings,2026-04-06 14:00,2026-04-07 13:00,210
+41123,titanium plate parts,customer,2026-04-07 08:00,2026-04-07 08:47,400
+41124,stainless sheet parts,customer,2026-04-08 09:00,2026-04-08 08:58,300
+41125,titanium bar parts,customer,2026-04-09 10:00,2026-04-09 09:57,150
+41126,aluminum sheet parts,customer,2026-04-09 10:00,2026-04-09 09:56,210
+41127,masked parts,Ridgeway Masking,2026-04-10 14:00,2026-04-10 14:39,280
+41128,titanium castings,Orrin Castings,2026-04-10 09:00,2026-04-10 10:16,350
+41129,stainless sheet parts,customer,2026-04-10 14:00,2026-04-10 14:44,70
+41130,steel forgings,Tull Forge,2026-04-13 08:00,2026-04-13 08:00,290
+41131,titanium plate parts,customer,2026-04-13 09:00,2026-04-13 10:28,320
+41132,titanium fasteners,customer,2026-04-13 14:00,2026-04-13 13:54,130
+41133,stainless sheet parts,customer,2026-04-14 09:00,2026-04-14 09:32,120
+41134,titanium fasteners,customer,2026-04-14 08:00,2026-04-14 07:37,220
+41135,masked parts,Ridgeway Masking,2026-04-15 10:00,2026-04-15 10:42,240
+41136,stainless castings,Orrin Castings,2026-04-15 08:00,2026-04-15 08:35,270
+41137,steel forgings,Tull Forge,2026-04-16 14:00,2026-04-16 13:44,290
+41138,titanium fasteners,customer,2026-04-16 14:00,2026-04-16 14:47,370
+41139,steel forgings,Tull Forge,2026-04-17 08:00,2026-04-17 08:34,50
+41140,titanium castings,Orrin Castings,2026-04-17 10:00,2026-04-17 09:43,130
+41141,aluminum sheet parts,customer,2026-04-21 10:00,2026-04-21 09:36,400
+41142,steel forgings,Tull Forge,2026-04-22 14:00,2026-04-22 13:50,160
+41143,titanium bar parts,customer,2026-04-23 08:00,2026-04-23 08:43,230
+41144,titanium plate parts,customer,2026-04-24 09:00,2026-04-27 09:00,180
+41145,stainless sheet parts,customer,2026-04-27 08:00,2026-04-27 08:36,120
+41146,stainless sheet parts,customer,2026-04-28 08:00,2026-04-28 08:31,150
+41147,aluminum sheet parts,customer,2026-04-28 08:00,2026-04-28 08:27,270
+41148,aluminum extrusions,customer,2026-04-29 14:00,2026-04-29 15:08,40
+41149,stainless castings,Orrin Castings,2026-04-30 09:00,2026-04-30 08:53,340
+41150,titanium castings,Orrin Castings,2026-04-30 08:00,2026-04-30 08:41,370
+41151,titanium fasteners,customer,2026-04-30 08:00,2026-04-30 08:50,380
+41152,masked parts,Ridgeway Masking,2026-05-01 08:00,2026-05-01 09:27,100
+41153,stainless castings,Orrin Castings,2026-05-01 08:00,2026-05-05 09:00,210
+41154,aluminum extrusions,customer,2026-05-01 14:00,2026-05-01 13:42,260
+41155,titanium bar parts,customer,2026-05-01 14:00,2026-05-01 15:29,350
+41156,stainless sheet parts,customer,2026-05-04 09:00,2026-05-04 09:16,220
+41157,aluminum sheet parts,customer,2026-05-04 09:00,2026-05-04 10:24,160
+41158,masked parts,Ridgeway Masking,2026-05-07 14:00,2026-05-07 15:27,200
+41159,stainless castings,Orrin Castings,2026-05-08 08:00,2026-05-08 09:20,330
+41160,titanium bar parts,customer,2026-05-11 09:00,2026-05-11 09:00,90
+41161,titanium plate parts,customer,2026-05-12 10:00,2026-05-12 10:57,180
+41162,titanium castings,Orrin Castings,2026-05-12 09:00,2026-05-12 09:40,330
+41163,steel forgings,Tull Forge,2026-05-13 14:00,2026-05-13 15:18,140
+41164,titanium plate parts,customer,2026-05-13 10:00,2026-05-13 09:41,120
+41165,aluminum sheet parts,customer,2026-05-13 08:00,2026-05-13 09:11,60
+41166,titanium plate parts,customer,2026-05-14 09:00,2026-05-14 09:03,230
+41167,stainless sheet parts,customer,2026-05-14 08:00,2026-05-14 08:32,220
+41168,titanium fasteners,customer,2026-05-14 10:00,2026-05-14 10:35,80
+41169,stainless castings,Orrin Castings,2026-05-15 08:00,2026-05-19 09:00,240
+41170,titanium fasteners,customer,2026-05-15 14:00,2026-05-15 14:09,100
+41171,aluminum sheet parts,customer,2026-05-18 14:00,2026-05-18 14:48,240
+41172,titanium fasteners,customer,2026-05-18 10:00,2026-05-18 09:59,210
+41173,masked parts,Ridgeway Masking,2026-05-19 08:00,2026-05-20 12:00,210
+41174,aluminum extrusions,customer,2026-05-19 14:00,2026-05-19 14:36,160
+41175,stainless sheet parts,customer,2026-05-19 09:00,2026-05-20 09:00,130
+41176,titanium fasteners,customer,2026-05-20 08:00,2026-05-20 08:52,160
+41177,steel forgings,Tull Forge,2026-05-21 09:00,2026-05-21 09:33,340
+41178,titanium fasteners,customer,2026-05-21 08:00,2026-05-21 09:16,130
+41179,titanium plate parts,customer,2026-05-22 14:00,2026-05-22 13:47,130
+41180,masked parts,Ridgeway Masking,2026-05-26 14:00,2026-05-27 13:00,280
+41181,steel forgings,Tull Forge,2026-05-26 14:00,2026-05-26 15:10,40
+41182,aluminum extrusions,customer,2026-05-27 10:00,2026-05-27 11:29,160
+41183,aluminum sheet parts,customer,2026-05-27 09:00,2026-05-27 10:24,120
+41184,aluminum extrusions,customer,2026-05-28 10:00,2026-05-28 10:45,80
+41185,titanium fasteners,customer,2026-05-28 14:00,2026-05-28 14:25,150
+41186,masked parts,Ridgeway Masking,2026-05-29 08:00,2026-06-02 09:00,370
+41187,steel forgings,Tull Forge,2026-06-01 08:00,2026-06-01 07:58,210
+41188,stainless sheet parts,customer,2026-06-01 10:00,2026-06-01 10:44,410
+41189,masked parts,Ridgeway Masking,2026-06-02 09:00,2026-06-03 10:00,150
+41190,steel forgings,Tull Forge,2026-06-02 14:00,2026-06-02 13:41,340
+41191,aluminum extrusions,customer,2026-06-02 09:00,2026-06-02 09:51,120
+41192,titanium castings,Orrin Castings,2026-06-02 09:00,2026-06-02 10:24,90
+41193,titanium castings,Orrin Castings,2026-06-03 08:00,2026-06-03 09:04,280
+41194,titanium fasteners,customer,2026-06-03 08:00,2026-06-03 08:46,230
+41195,aluminum extrusions,customer,2026-06-04 14:00,2026-06-04 13:33,130
+41196,titanium castings,Orrin Castings,2026-06-04 10:00,2026-06-08 15:00,290
+41197,titanium bar parts,customer,2026-06-04 09:00,2026-06-04 09:50,320
+41198,steel forgings,Tull Forge,2026-06-05 10:00,2026-06-05 09:32,180
+41199,titanium castings,Orrin Castings,2026-06-05 08:00,2026-06-08 09:00,210
+41200,stainless sheet parts,customer,2026-06-05 09:00,2026-06-05 09:11,240
+41201,masked parts,Ridgeway Masking,2026-06-08 10:00,2026-06-10 11:00,230
+41202,stainless castings,Orrin Castings,2026-06-08 10:00,2026-06-08 11:19,360
+41203,titanium plate parts,customer,2026-06-08 10:00,2026-06-08 09:38,230
+41204,steel forgings,Tull Forge,2026-06-09 14:00,2026-06-09 15:13,50
+41205,aluminum extrusions,customer,2026-06-09 14:00,2026-06-09 15:29,390
+41206,titanium castings,Orrin Castings,2026-06-09 14:00,2026-06-09 15:12,70
+41207,titanium bar parts,customer,2026-06-09 09:00,2026-06-09 09:29,370
+41208,masked parts,Ridgeway Masking,2026-06-10 08:00,2026-06-12 09:00,180
+41209,stainless castings,Orrin Castings,2026-06-10 08:00,2026-06-10 09:25,260
+41210,steel forgings,Tull Forge,2026-06-10 08:00,2026-06-10 08:25,380
+41211,aluminum sheet parts,customer,2026-06-10 10:00,2026-06-10 10:32,310
+41212,stainless castings,Orrin Castings,2026-06-11 09:00,2026-06-11 08:48,170
+41213,titanium fasteners,customer,2026-06-12 14:00,2026-06-12 14:53,360
+41214,titanium fasteners,customer,2026-06-15 08:00,2026-06-15 08:19,370
+41215,aluminum extrusions,customer,2026-06-16 08:00,2026-06-16 07:23,300
+41216,aluminum sheet parts,customer,2026-06-16 09:00,2026-06-16 10:19,310
+41217,masked parts,Ridgeway Masking,2026-06-17 14:00,2026-06-17 15:10,260
+41218,aluminum extrusions,customer,2026-06-17 09:00,2026-06-18 15:00,320
+41219,steel forgings,Tull Forge,2026-06-18 09:00,2026-06-18 09:36,190
+41220,aluminum extrusions,customer,2026-06-18 10:00,2026-06-18 11:11,220
+41221,stainless castings,Orrin Castings,2026-06-19 08:00,2026-06-19 07:33,330
+41222,masked parts,Ridgeway Masking,2026-06-22 08:00,2026-06-22 07:27,40
+41223,stainless castings,Orrin Castings,2026-06-22 14:00,2026-06-22 13:53,360
+41224,titanium castings,Orrin Castings,2026-06-22 09:00,2026-06-23 12:00,110
+41225,stainless sheet parts,customer,2026-06-22 10:00,2026-06-22 10:07,380
+41226,titanium bar parts,customer,2026-06-23 10:00,2026-06-23 10:16,130
+41227,stainless castings,Orrin Castings,2026-06-24 08:00,2026-06-25 09:00,410
+41228,titanium plate parts,customer,2026-06-24 10:00,2026-06-24 09:35,280
+41229,aluminum sheet parts,customer,2026-06-24 08:00,2026-06-24 08:56,60
+41230,titanium fasteners,customer,2026-06-24 10:00,2026-06-24 11:11,370
+41231,masked parts,Ridgeway Masking,2026-06-25 14:00,2026-06-29 12:00,200
+41232,titanium castings,Orrin Castings,2026-06-30 14:00,2026-06-30 13:53,230
+41233,aluminum sheet parts,customer,2026-06-30 08:00,2026-06-30 08:45,120
+41234,stainless sheet parts,customer,2026-07-01 10:00,2026-07-01 09:23,330
+41235,steel forgings,Tull Forge,2026-07-02 09:00,2026-07-02 08:30,320
+41236,titanium plate parts,customer,2026-07-07 09:00,2026-07-07 09:19,200
+41237,titanium fasteners,customer,2026-07-07 09:00,2026-07-07 09:22,230
+41238,titanium plate parts,customer,2026-07-08 08:00,2026-07-08 08:49,290
+41239,aluminum extrusions,customer,2026-07-08 10:00,2026-07-08 10:54,410
+41240,titanium castings,Orrin Castings,2026-07-08 14:00,2026-07-08 14:36,190
+41241,aluminum sheet parts,customer,2026-07-08 09:00,2026-07-08 10:23,170
+41242,steel forgings,Tull Forge,2026-07-09 09:00,2026-07-09 09:42,310
+41243,titanium plate parts,customer,2026-07-09 09:00,2026-07-09 09:48,350
+41244,stainless sheet parts,customer,2026-07-09 09:00,2026-07-10 14:00,170
+41245,titanium plate parts,customer,2026-07-10 10:00,2026-07-10 10:35,310
+41246,titanium bar parts,customer,2026-07-10 14:00,2026-07-10 14:30,300
+41247,titanium fasteners,customer,2026-07-10 09:00,2026-07-10 09:54,180
+41248,aluminum extrusions,customer,2026-07-13 09:00,2026-07-13 09:03,380
+41249,aluminum sheet parts,customer,2026-07-13 14:00,2026-07-13 13:30,270
+41250,stainless castings,Orrin Castings,2026-07-14 14:00,2026-07-14 13:59,50
+41251,titanium plate parts,customer,2026-07-14 09:00,2026-07-14 10:19,120
+41252,aluminum extrusions,customer,2026-07-14 14:00,2026-07-14 15:11,250
+41253,titanium castings,Orrin Castings,2026-07-14 10:00,2026-07-14 10:15,220
+41254,stainless sheet parts,customer,2026-07-14 09:00,2026-07-14 09:05,230
+41255,steel forgings,Tull Forge,2026-07-15 14:00,2026-07-15 14:24,150
+41256,titanium plate parts,customer,2026-07-15 14:00,2026-07-15 15:07,120
+41257,stainless sheet parts,customer,2026-07-15 14:00,2026-07-15 14:23,300
+41258,stainless sheet parts,customer,2026-07-16 08:00,2026-07-16 07:57,380
+41259,aluminum extrusions,customer,2026-07-17 14:00,2026-07-17 14:38,310
+41260,stainless sheet parts,customer,2026-07-17 14:00,2026-07-17 14:49,270
+41261,stainless sheet parts,customer,2026-07-20 10:00,2026-07-20 10:17,300
+41262,aluminum sheet parts,customer,2026-07-20 09:00,2026-07-20 09:57,150
+41263,stainless castings,Orrin Castings,2026-07-21 10:00,2026-07-21 11:01,260
+41264,titanium plate parts,customer,2026-07-22 10:00,2026-07-22 09:33,40
+41265,aluminum extrusions,customer,2026-07-22 10:00,2026-07-22 11:29,90
+41266,aluminum sheet parts,customer,2026-07-22 14:00,2026-07-22 13:21,70
+41267,titanium bar parts,customer,2026-07-23 09:00,2026-07-23 09:14,290
+41268,titanium bar parts,customer,2026-07-24 08:00,2026-07-24 08:37,240
+41269,stainless sheet parts,customer,2026-07-24 08:00,2026-07-24 09:15,220
+41270,stainless sheet parts,customer,2026-07-27 09:00,2026-07-27 09:09,400
+41271,titanium bar parts,customer,2026-07-28 14:00,2026-07-29 13:00,40
+41272,aluminum sheet parts,customer,2026-07-29 09:00,2026-07-29 09:08,250
+41273,titanium fasteners,customer,2026-07-30 14:00,2026-07-30 14:41,270
+41274,titanium bar parts,customer,2026-07-31 08:00,2026-07-31 08:32,210
+41275,titanium fasteners,customer,2026-08-03 09:00,2026-08-03 08:37,220
+41276,masked parts,Ridgeway Masking,2026-08-04 14:00,2026-08-05 11:00,360
+41277,titanium bar parts,customer,2026-08-04 10:00,2026-08-04 10:59,270
+41278,titanium castings,Orrin Castings,2026-08-06 09:00,2026-08-10 13:00,410
+41279,aluminum sheet parts,customer,2026-08-06 09:00,2026-08-06 08:34,360
+41280,steel forgings,Tull Forge,2026-08-07 10:00,2026-08-07 11:24,310
+41281,aluminum extrusions,customer,2026-08-07 10:00,2026-08-07 09:38,410
+41282,masked parts,Ridgeway Masking,2026-08-11 09:00,2026-08-13 09:00,100
+41283,titanium castings,Orrin Castings,2026-08-11 09:00,2026-08-11 10:28,300
+41284,titanium bar parts,customer,2026-08-11 08:00,2026-08-11 07:31,120
+41285,stainless sheet parts,customer,2026-08-11 10:00,2026-08-11 11:14,200
+41286,titanium bar parts,customer,2026-08-12 09:00,2026-08-12 09:59,140
+41287,stainless sheet parts,customer,2026-08-12 09:00,2026-08-12 09:18,90
+41288,steel forgings,Tull Forge,2026-08-13 09:00,2026-08-13 09:27,150
+41289,titanium plate parts,customer,2026-08-13 08:00,2026-08-13 08:20,410
+41290,stainless sheet parts,customer,2026-08-13 10:00,2026-08-13 10:36,200
+41291,masked parts,Ridgeway Masking,2026-08-14 08:00,2026-08-17 12:00,280
+41292,steel forgings,Tull Forge,2026-08-17 10:00,2026-08-17 10:32,360
+41293,titanium castings,Orrin Castings,2026-08-17 10:00,2026-08-17 09:37,100
+41294,masked parts,Ridgeway Masking,2026-08-18 14:00,2026-08-18 13:52,270
+41295,aluminum sheet parts,customer,2026-08-19 09:00,2026-08-19 10:14,210
+41296,steel forgings,Tull Forge,2026-08-20 14:00,2026-08-20 15:11,370
+41297,aluminum sheet parts,customer,2026-08-20 14:00,2026-08-20 13:45,410
+41298,stainless castings,Orrin Castings,2026-08-24 10:00,2026-08-24 11:16,370
+41299,titanium fasteners,customer,2026-08-25 10:00,2026-08-25 11:00,130
+41300,masked parts,Ridgeway Masking,2026-08-26 14:00,2026-08-26 13:24,210
+41301,stainless castings,Orrin Castings,2026-08-26 10:00,2026-08-26 10:56,140
+41302,steel forgings,Tull Forge,2026-08-27 09:00,2026-08-27 10:18,170
+41303,steel forgings,Tull Forge,2026-08-28 09:00,2026-09-01 15:00,200
+41304,stainless castings,Orrin Castings,2026-08-31 14:00,2026-09-03 09:00,340
+41305,steel forgings,Tull Forge,2026-08-31 10:00,2026-08-31 09:42,290
+41306,stainless castings,Orrin Castings,2026-09-02 14:00,2026-09-03 09:00,370
+41307,titanium bar parts,customer,2026-09-03 10:00,2026-09-03 10:31,290
+41308,titanium fasteners,customer,2026-09-03 10:00,2026-09-03 10:56,200
+41309,steel forgings,Tull Forge,2026-09-04 09:00,2026-09-04 09:36,70
+41310,aluminum extrusions,customer,2026-09-04 10:00,2026-09-04 11:15,180
+41311,titanium castings,Orrin Castings,2026-09-04 08:00,2026-09-04 09:18,370
+41312,masked parts,Ridgeway Masking,2026-09-08 10:00,2026-09-09 10:00,370
+41313,titanium bar parts,customer,2026-09-08 14:00,2026-09-08 13:56,380
+41314,titanium fasteners,customer,2026-09-08 08:00,2026-09-08 08:47,250
+41315,stainless castings,Orrin Castings,2026-09-09 09:00,2026-09-11 15:00,80
+41316,titanium castings,Orrin Castings,2026-09-09 14:00,2026-09-11 11:00,210
+41317,titanium bar parts,customer,2026-09-09 10:00,2026-09-09 11:15,280
+41318,stainless sheet parts,customer,2026-09-10 09:00,2026-09-11 12:00,220
+41319,steel forgings,Tull Forge,2026-09-11 08:00,2026-09-11 08:13,280
+41320,aluminum extrusions,customer,2026-09-11 14:00,2026-09-14 09:00,400
+41321,steel forgings,Tull Forge,2026-09-14 14:00,2026-09-14 15:14,200
+41322,aluminum extrusions,customer,2026-09-14 10:00,2026-09-14 09:21,100
+41323,titanium castings,Orrin Castings,2026-09-14 09:00,2026-09-16 08:00,60
+41324,steel forgings,Tull Forge,2026-09-15 10:00,2026-09-15 09:52,150
+41325,titanium castings,Orrin Castings,2026-09-15 08:00,2026-09-16 12:00,260
+41326,titanium bar parts,customer,2026-09-15 08:00,2026-09-15 08:30,330
+41327,stainless sheet parts,customer,2026-09-15 14:00,2026-09-15 15:03,390
+41328,stainless sheet parts,customer,2026-09-16 09:00,2026-09-16 09:47,80
+41329,aluminum sheet parts,customer,2026-09-16 09:00,2026-09-16 08:26,130
+41330,titanium fasteners,customer,2026-09-16 10:00,2026-09-16 11:11,410
+41331,aluminum sheet parts,customer,2026-09-17 10:00,2026-09-17 10:25,370
+41332,stainless castings,Orrin Castings,2026-09-18 10:00,2026-09-21 08:00,110
+41333,titanium plate parts,customer,2026-09-18 09:00,2026-09-18 10:27,400
+41334,titanium fasteners,customer,2026-09-18 08:00,2026-09-18 07:53,360
+41335,steel forgings,Tull Forge,2026-09-22 14:00,2026-09-22 14:25,270
+41336,stainless sheet parts,customer,2026-09-22 14:00,2026-09-22 15:01,280
+41337,titanium fasteners,customer,2026-09-22 09:00,2026-09-22 09:01,310
+41338,titanium plate parts,customer,2026-09-24 14:00,2026-09-24 13:47,250
+41339,titanium bar parts,customer,2026-09-24 14:00,2026-09-24 13:53,350
+41340,stainless sheet parts,customer,2026-09-24 09:00,2026-09-24 09:39,370
+41341,aluminum extrusions,customer,2026-09-25 14:00,2026-09-25 13:36,250
+41342,titanium castings,Orrin Castings,2026-09-25 10:00,2026-09-25 09:39,90
+41343,stainless sheet parts,customer,2026-09-25 14:00,2026-09-25 15:23,370
+41344,stainless castings,Orrin Castings,2026-09-28 14:00,2026-09-28 14:31,390
+41345,aluminum extrusions,customer,2026-09-28 09:00,2026-09-28 10:26,130
+41346,steel forgings,Tull Forge,2026-09-29 08:00,2026-09-29 09:29,210
+41347,titanium bar parts,customer,2026-09-29 09:00,2026-09-30 08:00,230
+41348,steel forgings,Tull Forge,2026-09-30 08:00,2026-10-02 08:00,170
+41349,stainless sheet parts,customer,2026-09-30 09:00,2026-09-30 10:15,200
+41350,titanium fasteners,customer,2026-09-30 10:00,2026-09-30 11:06,310
+41351,masked parts,Ridgeway Masking,2026-10-01 08:00,2026-10-01 07:49,280
+41352,titanium bar parts,customer,2026-10-01 09:00,2026-10-01 08:58,400
+41353,titanium fasteners,customer,2026-10-01 09:00,2026-10-01 09:12,320
+41354,titanium bar parts,customer,2026-10-02 14:00,2026-10-02 13:56,230
+41355,stainless sheet parts,customer,2026-10-02 10:00,2026-10-02 09:35,390
+41356,aluminum extrusions,customer,2026-10-05 09:00,2026-10-05 10:02,160
+41357,titanium bar parts,customer,2026-10-07 08:00,2026-10-07 07:38,300
+41358,stainless sheet parts,customer,2026-10-07 09:00,2026-10-07 09:04,120
+41359,titanium bar parts,customer,2026-10-08 09:00,2026-10-08 09:18,200
+41360,aluminum sheet parts,customer,2026-10-08 10:00,2026-10-08 09:28,250
+41361,masked parts,Ridgeway Masking,2026-10-09 14:00,2026-10-09 15:10,170
+41362,steel forgings,Tull Forge,2026-10-09 08:00,2026-10-12 13:00,60
+41363,titanium plate parts,customer,2026-10-09 09:00,2026-10-09 10:26,40
+41364,titanium bar parts,customer,2026-10-09 09:00,2026-10-09 10:15,70
+41365,titanium plate parts,customer,2026-10-13 09:00,2026-10-13 08:43,180
+41366,titanium plate parts,customer,2026-10-14 14:00,2026-10-14 13:47,130
+41367,titanium plate parts,customer,2026-10-15 09:00,2026-10-15 08:48,390
+41368,aluminum extrusions,customer,2026-10-16 09:00,2026-10-16 08:21,350
+41369,titanium castings,Orrin Castings,2026-10-16 10:00,2026-10-16 09:38,70
+41370,titanium bar parts,customer,2026-10-16 09:00,2026-10-16 09:48,90
+41371,masked parts,Ridgeway Masking,2026-10-19 08:00,2026-10-19 08:22,60
+41372,stainless castings,Orrin Castings,2026-10-19 10:00,2026-10-21 13:00,360
+41373,titanium castings,Orrin Castings,2026-10-19 09:00,2026-10-19 09:48,60
+41374,aluminum sheet parts,customer,2026-10-20 09:00,2026-10-20 08:44,290
+41375,steel forgings,Tull Forge,2026-10-23 09:00,2026-10-23 08:20,150
+41376,aluminum extrusions,customer,2026-10-23 10:00,2026-10-23 10:03,320
+41377,titanium castings,Orrin Castings,2026-10-23 08:00,2026-10-23 08:01,290
+41378,masked parts,Ridgeway Masking,2026-10-26 10:00,2026-10-27 14:00,250
+41379,stainless castings,Orrin Castings,2026-10-26 08:00,2026-10-26 07:54,350
+41380,steel forgings,Tull Forge,2026-10-26 10:00,2026-10-26 10:22,170
+41381,titanium bar parts,customer,2026-10-26 10:00,2026-10-26 10:26,180
+41382,aluminum sheet parts,customer,2026-10-26 14:00,2026-10-26 14:54,140
+41383,stainless castings,Orrin Castings,2026-10-27 08:00,2026-10-30 15:00,310
+41384,stainless sheet parts,customer,2026-10-27 08:00,2026-10-27 08:19,330
+41385,titanium plate parts,customer,2026-10-28 14:00,2026-10-28 15:01,200
+41386,aluminum extrusions,customer,2026-10-28 08:00,2026-10-28 08:22,60
+41387,aluminum extrusions,customer,2026-10-29 09:00,2026-10-29 10:05,300
+41388,masked parts,Ridgeway Masking,2026-10-30 14:00,2026-10-30 15:12,340
+41389,steel forgings,Tull Forge,2026-10-30 08:00,2026-10-30 08:53,250
+41390,titanium fasteners,customer,2026-10-30 08:00,2026-10-30 07:39,350
+41391,titanium bar parts,customer,2026-11-02 14:00,2026-11-02 13:56,50
+41392,titanium fasteners,customer,2026-11-02 08:00,2026-11-02 08:42,380
+41393,masked parts,Ridgeway Masking,2026-11-03 10:00,2026-11-03 10:59,70
+41394,stainless castings,Orrin Castings,2026-11-03 10:00,2026-11-05 13:00,190
+41395,aluminum extrusions,customer,2026-11-04 14:00,2026-11-04 14:21,340
+41396,stainless sheet parts,customer,2026-11-04 08:00,2026-11-04 09:21,40
+41397,titanium fasteners,customer,2026-11-05 09:00,2026-11-05 09:59,100
+41398,stainless castings,Orrin Castings,2026-11-06 08:00,2026-11-06 09:27,410
+41399,titanium castings,Orrin Castings,2026-11-06 10:00,2026-11-06 10:34,200
+41400,titanium bar parts,customer,2026-11-06 09:00,2026-11-06 09:24,340
+41401,aluminum sheet parts,customer,2026-11-06 14:00,2026-11-06 14:17,140
+41402,masked parts,Ridgeway Masking,2026-11-10 08:00,2026-11-11 11:00,290
+41403,steel forgings,Tull Forge,2026-11-10 10:00,2026-11-10 10:50,340
+41404,aluminum extrusions,customer,2026-11-10 14:00,2026-11-10 14:52,180
+41405,stainless sheet parts,customer,2026-11-10 14:00,2026-11-10 14:10,360
+41406,aluminum sheet parts,customer,2026-11-13 14:00,2026-11-13 14:48,230
+41407,titanium fasteners,customer,2026-11-16 10:00,2026-11-16 09:57,160
+41408,masked parts,Ridgeway Masking,2026-11-17 14:00,2026-11-17 13:57,280
+41409,titanium plate parts,customer,2026-11-17 09:00,2026-11-17 09:56,240
+41410,titanium castings,Orrin Castings,2026-11-17 10:00,2026-11-19 11:00,70
+41411,aluminum sheet parts,customer,2026-11-17 14:00,2026-11-17 14:31,220
+41412,stainless sheet parts,customer,2026-11-18 10:00,2026-11-18 09:50,170
+41413,steel forgings,Tull Forge,2026-11-19 09:00,2026-11-19 09:50,160
+41414,aluminum extrusions,customer,2026-11-19 08:00,2026-11-19 08:45,250
+41415,steel forgings,Tull Forge,2026-11-20 14:00,2026-11-23 15:00,160
+41416,aluminum extrusions,customer,2026-11-20 08:00,2026-11-20 07:41,390
+41417,aluminum sheet parts,customer,2026-11-20 09:00,2026-11-20 08:40,130
+41418,masked parts,Ridgeway Masking,2026-11-23 09:00,2026-11-23 10:21,140
+41419,aluminum extrusions,customer,2026-11-23 14:00,2026-11-23 13:20,230
+41420,titanium bar parts,customer,2026-11-23 09:00,2026-11-23 09:44,320
+41421,aluminum extrusions,customer,2026-11-24 08:00,2026-11-24 08:11,60
+41422,stainless sheet parts,customer,2026-11-24 09:00,2026-11-24 09:12,240
+41423,masked parts,Ridgeway Masking,2026-11-25 14:00,2026-12-01 10:00,100
+41424,titanium fasteners,customer,2026-11-25 09:00,2026-11-25 08:45,110
+41425,stainless castings,Orrin Castings,2026-11-30 09:00,2026-11-30 10:06,340
+41426,titanium fasteners,customer,2026-11-30 10:00,2026-11-30 10:34,90
+41427,steel forgings,Tull Forge,2026-12-01 09:00,2026-12-01 10:03,280
+41428,aluminum extrusions,customer,2026-12-02 14:00,2026-12-02 15:17,330
+41429,stainless sheet parts,customer,2026-12-02 14:00,2026-12-02 13:30,70
+41430,titanium fasteners,customer,2026-12-02 08:00,2026-12-02 07:52,180
+41431,steel forgings,Tull Forge,2026-12-03 14:00,2026-12-03 15:02,190
+41432,titanium fasteners,customer,2026-12-03 09:00,2026-12-03 09:02,350
+41433,masked parts,Ridgeway Masking,2026-12-04 08:00,2026-12-07 15:00,310
+41434,stainless sheet parts,customer,2026-12-04 14:00,2026-12-04 14:39,370
+41435,titanium fasteners,customer,2026-12-04 09:00,2026-12-04 10:18,60
+41436,titanium plate parts,customer,2026-12-08 10:00,2026-12-08 10:59,360
+41437,titanium castings,Orrin Castings,2026-12-08 08:00,2026-12-08 08:51,110
+41438,titanium bar parts,customer,2026-12-08 08:00,2026-12-08 07:52,380
+41439,stainless castings,Orrin Castings,2026-12-09 09:00,2026-12-09 09:41,60
+41440,steel forgings,Tull Forge,2026-12-09 09:00,2026-12-09 09:59,250
+41441,titanium plate parts,customer,2026-12-09 09:00,2026-12-09 09:40,200
+41442,titanium castings,Orrin Castings,2026-12-09 10:00,2026-12-09 11:01,330
+41443,masked parts,Ridgeway Masking,2026-12-10 14:00,2026-12-10 14:40,220
+41444,stainless castings,Orrin Castings,2026-12-10 09:00,2026-12-10 10:19,290
+41445,titanium castings,Orrin Castings,2026-12-11 09:00,2026-12-11 09:28,140
+41446,masked parts,Ridgeway Masking,2026-12-14 14:00,2026-12-16 10:00,40
+41447,titanium fasteners,customer,2026-12-14 10:00,2026-12-14 10:20,340
+41448,stainless castings,Orrin Castings,2026-12-16 14:00,2026-12-16 15:05,180
+41449,titanium bar parts,customer,2026-12-16 09:00,2026-12-16 09:25,330
+41450,aluminum sheet parts,customer,2026-12-16 08:00,2026-12-16 08:42,280
+41451,titanium fasteners,customer,2026-12-16 09:00,2026-12-16 10:00,130
+41452,masked parts,Ridgeway Masking,2026-12-17 10:00,2026-12-21 08:00,200
+41453,titanium plate parts,customer,2026-12-17 14:00,2026-12-17 14:16,380
+41454,stainless castings,Orrin Castings,2026-12-21 08:00,2026-12-23 10:00,370
+41455,titanium plate parts,customer,2026-12-21 14:00,2026-12-22 12:00,50
+41456,titanium castings,Orrin Castings,2026-12-21 14:00,2026-12-21 14:23,90
+41457,stainless castings,Orrin Castings,2026-12-23 10:00,2026-12-28 10:00,370
+41458,titanium plate parts,customer,2026-12-23 08:00,2026-12-23 08:11,220
+41459,aluminum sheet parts,customer,2026-12-23 08:00,2026-12-23 07:47,260
+41460,steel forgings,Tull Forge,2026-12-28 09:00,2026-12-30 09:00,60
+41461,aluminum sheet parts,customer,2026-12-28 14:00,2026-12-28 14:18,390
+41462,stainless sheet parts,customer,2026-12-29 08:00,2026-12-29 08:13,120
+41463,titanium fasteners,customer,2026-12-31 10:00,2026-12-31 09:22,320
+41464,aluminum extrusions,customer,2027-01-05 14:00,2027-01-05 15:16,110

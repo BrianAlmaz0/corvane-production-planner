@@ -1,0 +1,96 @@
+month,customer,orders_counted,on_time_pct
+2026-01,Cobalt Drone Co,6,100.0
+2026-01,Fernridge Rotor,1,100.0
+2026-01,Halvard Launch,25,64.0
+2026-01,Harrowgate Air,10,80.0
+2026-01,Larkmoor Satellite,18,83.3
+2026-01,Merrow Jets,8,62.5
+2026-01,Northgate Avionics,1,100.0
+2026-01,Tidewell Aero,9,100.0
+2026-02,Cobalt Drone Co,5,80.0
+2026-02,Fernridge Rotor,2,100.0
+2026-02,Halvard Launch,17,76.5
+2026-02,Harrowgate Air,13,84.6
+2026-02,Larkmoor Satellite,12,91.7
+2026-02,Merrow Jets,15,86.7
+2026-02,Northgate Avionics,9,100.0
+2026-02,Tidewell Aero,12,100.0
+2026-03,Cobalt Drone Co,11,90.9
+2026-03,Fernridge Rotor,5,80.0
+2026-03,Halvard Launch,19,89.5
+2026-03,Harrowgate Air,9,55.6
+2026-03,Larkmoor Satellite,17,82.4
+2026-03,Merrow Jets,7,100.0
+2026-03,Northgate Avionics,9,100.0
+2026-03,Tidewell Aero,14,100.0
+2026-04,Cobalt Drone Co,4,75.0
+2026-04,Fernridge Rotor,5,100.0
+2026-04,Halvard Launch,17,94.1
+2026-04,Harrowgate Air,15,80.0
+2026-04,Larkmoor Satellite,21,76.2
+2026-04,Merrow Jets,10,80.0
+2026-04,Northgate Avionics,10,100.0
+2026-04,Tidewell Aero,10,90.0
+2026-05,Cobalt Drone Co,7,100.0
+2026-05,Fernridge Rotor,7,100.0
+2026-05,Halvard Launch,19,84.2
+2026-05,Harrowgate Air,9,77.8
+2026-05,Larkmoor Satellite,20,90.0
+2026-05,Merrow Jets,11,81.8
+2026-05,Northgate Avionics,6,100.0
+2026-05,Tidewell Aero,9,100.0
+2026-06,Cobalt Drone Co,9,88.9
+2026-06,Fernridge Rotor,3,100.0
+2026-06,Halvard Launch,20,90.0
+2026-06,Harrowgate Air,16,81.2
+2026-06,Larkmoor Satellite,14,85.7
+2026-06,Merrow Jets,15,80.0
+2026-06,Northgate Avionics,9,100.0
+2026-06,Tidewell Aero,8,100.0
+2026-07,Cobalt Drone Co,8,100.0
+2026-07,Fernridge Rotor,5,80.0
+2026-07,Halvard Launch,15,86.7
+2026-07,Harrowgate Air,7,85.7
+2026-07,Larkmoor Satellite,22,86.4
+2026-07,Merrow Jets,15,80.0
+2026-07,Northgate Avionics,10,100.0
+2026-07,Tidewell Aero,14,100.0
+2026-08,Cobalt Drone Co,7,100.0
+2026-08,Fernridge Rotor,5,100.0
+2026-08,Halvard Launch,12,91.7
+2026-08,Harrowgate Air,10,90.0
+2026-08,Larkmoor Satellite,24,100.0
+2026-08,Merrow Jets,8,75.0
+2026-08,Northgate Avionics,7,100.0
+2026-08,Tidewell Aero,15,100.0
+2026-09,Cobalt Drone Co,10,90.0
+2026-09,Fernridge Rotor,4,100.0
+2026-09,Halvard Launch,22,63.6
+2026-09,Harrowgate Air,11,81.8
+2026-09,Larkmoor Satellite,11,72.7
+2026-09,Merrow Jets,13,69.2
+2026-09,Northgate Avionics,9,100.0
+2026-09,Tidewell Aero,6,100.0
+2026-10,Cobalt Drone Co,7,100.0
+2026-10,Halvard Launch,27,85.2
+2026-10,Harrowgate Air,8,62.5
+2026-10,Larkmoor Satellite,15,73.3
+2026-10,Merrow Jets,14,64.3
+2026-10,Northgate Avionics,5,80.0
+2026-10,Tidewell Aero,16,100.0
+2026-11,Cobalt Drone Co,9,77.8
+2026-11,Fernridge Rotor,1,100.0
+2026-11,Halvard Launch,15,73.3
+2026-11,Harrowgate Air,15,53.3
+2026-11,Larkmoor Satellite,12,83.3
+2026-11,Merrow Jets,12,83.3
+2026-11,Northgate Avionics,7,85.7
+2026-11,Tidewell Aero,10,90.0
+2026-12,Cobalt Drone Co,8,87.5
+2026-12,Fernridge Rotor,4,50.0
+2026-12,Halvard Launch,13,53.8
+2026-12,Harrowgate Air,9,55.6
+2026-12,Larkmoor Satellite,10,70.0
+2026-12,Merrow Jets,13,84.6
+2026-12,Northgate Avionics,7,85.7
+2026-12,Tidewell Aero,16,100.0

@@ -1,0 +1,211 @@
+ticket,opened,team,issue,status
+300,2026-01-05,office,monitor,closed
+301,2026-01-06,accounts,slow laptop,closed
+302,2026-01-08,accounts,slow laptop,closed
+303,2026-01-10,office,monitor,open
+304,2026-01-11,accounts,new user,closed
+305,2026-01-13,office,monitor,closed
+306,2026-01-15,accounts,label printer jam,open
+307,2026-01-17,floor,password,closed
+308,2026-01-18,sales,password,closed
+309,2026-01-20,sales,password,closed
+310,2026-01-22,floor,scanner battery,closed
+311,2026-01-24,sales,password,closed
+312,2026-01-25,accounts,label printer jam,closed
+313,2026-01-27,floor,label printer jam,closed
+314,2026-01-29,office,printer,closed
+315,2026-01-31,sales,slow laptop,open
+316,2026-02-01,sales,password,closed
+317,2026-02-03,office,label printer jam,open
+318,2026-02-05,accounts,slow laptop,closed
+319,2026-02-07,office,new user,closed
+320,2026-02-08,accounts,new user,closed
+321,2026-02-10,floor,label printer jam,closed
+322,2026-02-12,quality,new user,closed
+323,2026-02-14,floor,portal login,closed
+324,2026-02-15,accounts,monitor,closed
+325,2026-02-17,quality,email full,open
+326,2026-02-19,floor,portal login,closed
+327,2026-02-21,quality,label printer jam,closed
+328,2026-02-22,quality,new user,closed
+329,2026-02-24,accounts,new user,closed
+330,2026-02-26,floor,monitor,closed
+331,2026-02-28,accounts,scanner battery,closed
+332,2026-03-01,sales,password,closed
+333,2026-03-03,accounts,slow laptop,closed
+334,2026-03-05,office,email full,open
+335,2026-03-07,quality,portal login,open
+336,2026-03-08,sales,email full,closed
+337,2026-03-10,sales,printer,closed
+338,2026-03-12,quality,printer,closed
+339,2026-03-13,office,portal login,closed
+340,2026-03-15,office,label printer jam,closed
+341,2026-03-17,office,printer,closed
+342,2026-03-19,office,new user,closed
+343,2026-03-20,floor,slow laptop,closed
+344,2026-03-22,office,new user,open
+345,2026-03-24,accounts,label printer jam,open
+346,2026-03-26,office,scanner battery,open
+347,2026-03-27,office,new user,closed
+348,2026-03-29,floor,password,closed
+349,2026-03-31,quality,email full,closed
+350,2026-04-02,accounts,scanner battery,closed
+351,2026-04-03,accounts,new user,closed
+352,2026-04-05,floor,printer,closed
+353,2026-04-07,floor,new user,closed
+354,2026-04-09,accounts,slow laptop,open
+355,2026-04-10,accounts,portal login,closed
+356,2026-04-12,accounts,password,open
+357,2026-04-14,accounts,scanner battery,closed
+358,2026-04-16,office,email full,closed
+359,2026-04-17,floor,monitor,closed
+360,2026-04-19,quality,monitor,closed
+361,2026-04-21,floor,monitor,closed
+362,2026-04-23,quality,scanner battery,open
+363,2026-04-24,floor,slow laptop,closed
+364,2026-04-26,office,monitor,closed
+365,2026-04-28,accounts,email full,closed
+366,2026-04-30,accounts,email full,closed
+367,2026-05-01,sales,new user,closed
+368,2026-05-03,sales,slow laptop,closed
+369,2026-05-05,office,printer,closed
+370,2026-05-07,sales,password,closed
+371,2026-05-08,floor,label printer jam,closed
+372,2026-05-10,sales,slow laptop,closed
+373,2026-05-12,accounts,email full,closed
+374,2026-05-13,office,label printer jam,open
+375,2026-05-15,floor,email full,closed
+376,2026-05-17,sales,email full,closed
+377,2026-05-19,office,label printer jam,closed
+378,2026-05-20,quality,password,closed
+379,2026-05-22,quality,email full,closed
+380,2026-05-24,accounts,password,open
+381,2026-05-26,sales,scanner battery,closed
+382,2026-05-27,sales,printer,closed
+383,2026-05-29,floor,monitor,closed
+384,2026-05-31,accounts,password,closed
+385,2026-06-02,sales,email full,closed
+386,2026-06-03,accounts,new user,closed
+387,2026-06-05,quality,email full,open
+388,2026-06-07,accounts,email full,open
+389,2026-06-09,accounts,portal login,closed
+390,2026-06-10,office,new user,closed
+391,2026-06-12,office,printer,open
+392,2026-06-14,office,email full,closed
+393,2026-06-16,accounts,printer,closed
+394,2026-06-17,sales,printer,closed
+395,2026-06-19,accounts,email full,closed
+396,2026-06-21,sales,printer,closed
+397,2026-06-23,quality,monitor,closed
+398,2026-06-24,quality,email full,closed
+399,2026-06-26,floor,portal login,closed
+400,2026-06-28,sales,printer,closed
+401,2026-06-30,accounts,password,closed
+402,2026-07-01,sales,scanner battery,closed
+403,2026-07-03,sales,label printer jam,closed
+404,2026-07-05,accounts,scanner battery,closed
+405,2026-07-07,quality,scanner battery,closed
+406,2026-07-08,accounts,email full,closed
+407,2026-07-10,accounts,slow laptop,closed
+408,2026-07-12,office,slow laptop,closed
+409,2026-07-13,floor,slow laptop,open
+410,2026-07-15,quality,new user,closed
+411,2026-07-17,accounts,new user,open
+412,2026-07-19,office,printer,open
+413,2026-07-20,floor,monitor,closed
+414,2026-07-22,office,email full,closed
+415,2026-07-24,office,portal login,closed
+416,2026-07-26,office,password,closed
+417,2026-07-27,accounts,printer,closed
+418,2026-07-29,accounts,scanner battery,closed
+419,2026-07-31,accounts,portal login,closed
+420,2026-08-02,floor,label printer jam,closed
+421,2026-08-03,accounts,printer,closed
+422,2026-08-05,accounts,monitor,closed
+423,2026-08-07,sales,label printer jam,closed
+424,2026-08-09,accounts,monitor,closed
+425,2026-08-10,floor,portal login,closed
+426,2026-08-12,office,label printer jam,closed
+427,2026-08-14,quality,printer,closed
+428,2026-08-16,sales,password,open
+429,2026-08-17,sales,portal login,closed
+430,2026-08-19,office,email full,closed
+431,2026-08-21,accounts,label printer jam,closed
+432,2026-08-23,office,password,open
+433,2026-08-24,floor,scanner battery,closed
+434,2026-08-26,quality,monitor,closed
+435,2026-08-28,sales,portal login,closed
+436,2026-08-30,quality,monitor,closed
+437,2026-08-31,office,password,open
+438,2026-09-02,accounts,password,closed
+439,2026-09-04,quality,printer,closed
+440,2026-09-06,office,portal login,closed
+441,2026-09-07,floor,printer,closed
+442,2026-09-09,floor,label printer jam,closed
+443,2026-09-11,sales,slow laptop,closed
+444,2026-09-12,floor,new user,closed
+445,2026-09-14,sales,password,closed
+446,2026-09-16,sales,email full,closed
+447,2026-09-18,office,monitor,closed
+448,2026-09-19,quality,printer,closed
+449,2026-09-21,office,scanner battery,closed
+450,2026-09-23,accounts,portal login,closed
+451,2026-09-25,floor,email full,closed
+452,2026-09-26,floor,slow laptop,closed
+453,2026-09-28,accounts,printer,closed
+454,2026-09-30,office,email full,closed
+455,2026-10-02,office,password,closed
+456,2026-10-03,accounts,portal login,closed
+457,2026-10-05,accounts,monitor,closed
+458,2026-10-07,office,portal login,closed
+459,2026-10-09,accounts,email full,closed
+460,2026-10-10,floor,new user,closed
+461,2026-10-12,quality,printer,open
+462,2026-10-14,quality,printer,closed
+463,2026-10-16,office,scanner battery,closed
+464,2026-10-17,office,scanner battery,closed
+465,2026-10-19,floor,scanner battery,closed
+466,2026-10-21,quality,label printer jam,open
+467,2026-10-23,floor,new user,closed
+468,2026-10-24,quality,monitor,closed
+469,2026-10-26,accounts,slow laptop,closed
+470,2026-10-28,office,slow laptop,open
+471,2026-10-30,accounts,printer,closed
+472,2026-10-31,quality,monitor,closed
+473,2026-11-02,accounts,monitor,closed
+474,2026-11-04,accounts,label printer jam,closed
+475,2026-11-06,quality,new user,closed
+476,2026-11-07,sales,monitor,closed
+477,2026-11-09,floor,scanner battery,closed
+478,2026-11-11,floor,label printer jam,closed
+479,2026-11-12,office,printer,closed
+480,2026-11-14,office,printer,closed
+481,2026-11-16,accounts,new user,closed
+482,2026-11-18,office,slow laptop,closed
+483,2026-11-19,floor,portal login,closed
+484,2026-11-21,floor,portal login,closed
+485,2026-11-23,office,monitor,closed
+486,2026-11-25,office,portal login,closed
+487,2026-11-26,office,label printer jam,closed
+488,2026-11-28,accounts,new user,closed
+489,2026-11-30,accounts,label printer jam,closed
+490,2026-12-02,sales,monitor,closed
+491,2026-12-03,office,scanner battery,closed
+492,2026-12-05,office,label printer jam,closed
+493,2026-12-07,office,label printer jam,closed
+494,2026-12-09,accounts,portal login,closed
+495,2026-12-10,accounts,slow laptop,closed
+496,2026-12-12,sales,slow laptop,closed
+497,2026-12-14,floor,monitor,open
+498,2026-12-16,sales,password,closed
+499,2026-12-17,sales,printer,closed
+500,2026-12-19,quality,label printer jam,closed
+501,2026-12-21,quality,monitor,closed
+502,2026-12-23,sales,slow laptop,closed
+503,2026-12-24,office,monitor,closed
+504,2026-12-26,accounts,portal login,closed
+505,2026-12-28,accounts,printer,closed
+506,2026-12-30,quality,slow laptop,closed
+507,2026-12-31,floor,password,closed
+508,2027-01-02,floor,label printer jam,open
+509,2027-01-04,floor,email full,closed

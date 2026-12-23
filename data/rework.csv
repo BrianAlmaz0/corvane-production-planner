@@ -1,0 +1,40 @@
+order_id,date,reason,parts,where,hours
+906,2026-01-09,bond void,10,Bench Two,0.5
+1065,2026-01-26,color,1,Bench One,1
+1089,2026-01-26,thin edge,4,Bench Two,1.5
+1143,2026-01-30,bond void,3,Bench Two,1.5
+1233,2026-02-12,masking line,11,Bench One,1
+1239,2026-02-12,thin edge,4,Bench Two,1
+1395,2026-02-27,thin edge,1,Bench One,1.5
+1488,2026-03-11,thin edge,12,Bench Two,1
+1554,2026-03-19,bond void,11,Bench Two,2
+1593,2026-03-26,thin edge,8,Bench Two,2
+1707,2026-04-02,color,9,Bench One,2
+1731,2026-04-07,thin edge,13,Bench Two,0.5
+1764,2026-04-14,masking line,5,Bench One,1
+1920,2026-04-29,masking line,10,Bench One,1
+1926,2026-04-30,thin edge,3,Bench One,1
+2028,2026-05-12,color,1,Bench Two,1.5
+2088,2026-05-18,masking line,12,Bench One,1
+2097,2026-05-18,drips,1,Bench Two,1
+2103,2026-05-18,bond void,3,Bench One,2
+2106,2026-05-18,handling mark,13,Bench One,1.5
+2112,2026-05-21,color,4,Bench Two,2
+2145,2026-05-21,color,7,Bench Two,1.5
+2256,2026-06-05,masking line,9,Bench One,1
+2481,2026-07-01,bond void,9,Bench Two,0.5
+2637,2026-07-17,masking line,12,Bench One,1
+2715,2026-07-27,masking line,10,Bench Two,2
+2769,2026-08-03,masking line,5,Bench Two,1
+2808,2026-08-04,handling mark,6,Bench Two,2
+3174,2026-09-16,masking line,4,Bench Two,1.5
+3300,2026-10-06,color,13,Bench One,1
+3378,2026-10-08,color,5,Bench One,0.5
+3645,2026-11-12,color,4,Bench Two,1.5
+3744,2026-11-20,handling mark,8,Bench Two,1.5
+3834,2026-12-04,thin edge,12,Bench Two,1
+3870,2026-12-08,bond void,6,Bench One,1
+3957,2026-12-23,color,3,Bench Two,0.5
+3996,2026-12-31,masking line,8,Bench Two,0.5
+4038,2026-12-31,bond void,3,Bench One,2
+4068,2027-01-05,drips,7,Bench One,0.5

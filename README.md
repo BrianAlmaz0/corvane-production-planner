@@ -16,7 +16,7 @@ Corvane coats flight parts for other companies. Bare metal comes in, and it leav
 
 - **The user** is Tessa Moreno, the new plant scheduler. Read more about her and the shop in [the-shop.md](the-shop.md).
 - **The metric** is orders shipped on time. It was 81% last quarter. The plant manager wants 95%.
-- **The data** is in `data/`. It is everything Corvane could export, as CSV files and as one SQLite database with the same tables. Nobody has sorted it. Some of it matters and a lot of it does not.
+- **The data** is in `data/`. It is everything Corvane could export, as CSV files and as one SQLite database with the same tables. `tables.csv` says where each one came from. Nobody has sorted it. Some of it matters, a lot of it does not, and some of it covers the same thing twice and gives you a different answer. Which one you trust is up to you.
 
 ## The task
 

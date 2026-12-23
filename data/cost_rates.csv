@@ -1,0 +1,8 @@
+item,unit,usd,as_of
+"line hour, prep",hour,85,2026-01-01
+"line hour, coat",hour,140,2026-01-01
+"line hour, inspect",hour,70,2026-01-01
+overtime premium,line hour,62,2026-01-01
+cleandown,hour,110,2026-01-01
+scrap,part,see products,2026-01-01
+expedite freight,shipment,430,2026-10-01

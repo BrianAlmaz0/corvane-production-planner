@@ -1,0 +1,13 @@
+line,format,parts_per_hour,studied_on,studied_by,method
+P1,primer,51.4,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+P2,primer,30.1,2023-05-16,Pellworth Consulting,"stopwatch, best of 5"
+P2,bond,38.6,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+P3,dry film,48.6,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+B1,primer,27.9,2023-05-17,Pellworth Consulting,"stopwatch, best of 5"
+B2,primer,21.6,2023-05-17,Pellworth Consulting,"stopwatch, best of 5"
+B2,dry film,27.1,2023-05-16,Pellworth Consulting,"stopwatch, best of 5"
+B3,bond,26.9,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+I1,primer,46.7,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+I1,bond,47.8,2023-05-18,Pellworth Consulting,"stopwatch, best of 5"
+I2,primer,40.4,2023-05-16,Pellworth Consulting,"stopwatch, best of 5"
+I2,dry film,45.4,2023-05-17,Pellworth Consulting,"stopwatch, best of 5"

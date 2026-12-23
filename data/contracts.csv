@@ -1,0 +1,9 @@
+customer,on_time_measured_by,days_allowed,late_penalty_pct_per_day,on_time_target_pct,signed,renews
+Halvard Launch,delivered,3,2.0,95,2026-01-01,2027-03-31
+Harrowgate Air,delivered,2,0,95,2025-07-01,2027-03-31
+Fernridge Rotor,shipped,0,1.0,92,2025-07-01,2027-06-30
+Larkmoor Satellite,shipped,0,0,92,2026-01-01,2027-03-31
+Northgate Avionics,shipped,1,1.0,95,2024-03-01,2027-06-30
+Cobalt Drone Co,shipped,1,1.0,92,2025-07-01,2027-12-31
+Tidewell Aero,shipped,2,0,90,2025-07-01,2027-12-31
+Merrow Jets,shipped,0,1.0,95,2024-03-01,2027-06-30

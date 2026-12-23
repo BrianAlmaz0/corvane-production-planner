@@ -1,0 +1,522 @@
+id,received,channel,sender,subject,body
+1000,2025-12-31 15:09,email,"Marcy Bell, sales",Merrow Jets 888,Spoke to Merrow Jets. 888 is now Tuesday the 6. Please plan to that.
+1001,2026-01-05 08:25,email,"Marcy Bell, sales",Larkmoor Satellite 909,"Moved 909, the frame nut for Larkmoor Satellite, to Thursday the 8. Reason: capacity."
+1002,2026-01-08 14:12,email,Merrow Jets,Late: 906,Can you tell me when 906 will actually ship?
+1003,2026-01-09 11:38,text,"Kofi, receiving",,"titanium castings missed again, tuesday they say"
+1004,2026-01-09 15:43,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1005,2026-01-12 11:43,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1006,2026-01-13 09:10,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1007,2026-01-13 12:54,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1008,2026-01-14 13:17,text,"Luis Ferreira, second shift lead",,short two tonight. running what we can
+1009,2026-01-15 09:32,email,"Marcy Bell, sales",Halvard Launch 1029,"Moved 1029, the antenna gimbal ring for Halvard Launch, to Thursday the 22. Reason: capacity."
+1010,2026-01-15 13:23,email,"Marcy Bell, sales",Cobalt Drone Co question,Could we get 1038 two days sooner? Only if it does not cause trouble.
+1011,2026-01-15 13:55,email,"Marcy Bell, sales",Halvard Launch question,Halvard Launch would love 1032 early. I have not promised anything.
+1012,2026-01-15 14:31,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1013,2026-01-15 15:59,email,"Marcy Bell, sales",Halvard Launch 1032,"Moved 1032, the bearing race for Halvard Launch, to Thursday the 22. Reason: customer agreed."
+1014,2026-01-16 11:32,email,"Marcy Bell, sales",Larkmoor Satellite question,Could we get 1041 two days sooner? Only if it does not cause trouble.
+1015,2026-01-20 11:25,email,Merrow Jets,Late: 1008,We were told today. Please call me.
+1016,2026-01-20 11:51,email,Halvard Launch,Late: 1011,Can you tell me when 1011 will actually ship?
+1017,2026-01-22 07:20,text,"Rui Tavares, maintenance",,booth one is down. gun pump. give me about 4 hours
+1018,2026-01-22 13:01,text,"Rui Tavares, maintenance",,booth one back up
+1019,2026-01-22 15:01,email,"Ines Okafor, quality",Gauge check,Thickness gauges are due for a check this week. Please leave them at the lab.
+1020,2026-01-23 16:30,text,"Kofi, receiving",,"masked parts missed again, tuesday they say"
+1021,2026-01-30 10:43,text,"Pete, gate",,sandwich van is here
+1022,2026-02-02 08:16,email,"Marcy Bell, sales",Halvard Launch 1164,"Moved 1164, the latch sleeve for Halvard Launch, to Friday the 6. Reason: customer pulled in."
+1023,2026-02-02 09:24,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1024,2026-02-03 10:34,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1025,2026-02-04 12:08,text,"Kofi, receiving",,masked parts not on the truck. carrier says thursday
+1026,2026-02-04 13:46,text,"Luis Ferreira, second shift lead",,short one tonight. running what we can
+1027,2026-02-05 09:48,text,"Kofi, receiving",,"titanium fasteners pushed to friday, system still says today"
+1028,2026-02-05 10:42,text,"Kofi, receiving",,masked parts not on the truck. carrier says friday
+1029,2026-02-05 14:54,email,"Marcy Bell, sales",Cobalt Drone Co question,Cobalt Drone Co would love 1197 early. I have not promised anything.
+1030,2026-02-06 09:06,text,"Kofi, receiving",,no stainless castings today. now tuesday
+1031,2026-02-06 11:27,email,Cobalt Drone Co,Order 1251,Can you confirm the date for 1251? Our line is waiting on it.
+1032,2026-02-06 15:27,email,"Marcy Bell, sales",Cobalt Drone Co 1251,"Moved 1251, the engine mount pin for Cobalt Drone Co, to Monday the 16. Reason: raw parts late."
+1033,2026-02-10 11:34,email,"Marcy Bell, sales",Harrowgate Air 1209,"Moved 1209, the bearing race for Harrowgate Air, to Thursday the 12. Reason: capacity."
+1034,2026-02-10 13:59,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1035,2026-02-10 15:16,email,"Marcy Bell, sales",Merrow Jets 1239,Merrow Jets is fine with Friday the 13 for the latch housing (1239). I changed it in the system.
+1036,2026-02-11 09:09,text,"Rui Tavares, maintenance",,"need to take the chem line, rinse valve. back in 2 hours or so"
+1037,2026-02-11 14:18,text,"Rui Tavares, maintenance",,chem line back up
+1038,2026-02-12 08:21,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 1272 in? Northgate Avionics is asking.
+1039,2026-02-12 08:42,email,"Marcy Bell, sales",Halvard Launch 1254,Spoke to Halvard Launch. 1254 is now Tuesday the 17. Please plan to that.
+1040,2026-02-12 11:00,email,"Marcy Bell, sales",Tidewell Aero question,Could we get 1260 two days sooner? Only if it does not cause trouble.
+1041,2026-02-16 10:50,text,"Kofi, receiving",,aluminum extrusions not on the truck. carrier says tuesday
+1042,2026-02-16 12:35,text,"Luis Ferreira, second shift lead",,everybody in for once
+1043,2026-02-17 09:59,text,"Kofi, receiving",,"stainless castings missed again, thursday they say"
+1044,2026-02-17 11:32,email,"Marcy Bell, sales",Merrow Jets 1329,"Moved 1329, the bonded duct flange for Merrow Jets, to Wednesday the 25. Reason: capacity."
+1045,2026-02-17 12:24,email,"Marcy Bell, sales",Larkmoor Satellite question,Larkmoor Satellite would love 1314 early. I have not promised anything.
+1046,2026-02-17 13:25,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1047,2026-02-18 14:50,email,Northgate Avionics,Late: 1272,We were told today. Please call me.
+1048,2026-02-19 07:23,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1049,2026-02-19 08:47,text,"Kofi, receiving",,"masked parts missed again, monday they say"
+1050,2026-02-19 12:16,text,"Kofi, receiving",,no titanium fasteners today. now friday
+1051,2026-02-19 15:05,email,"Marcy Bell, sales",Tidewell Aero 1332,Tidewell Aero is fine with Wednesday the 25 for the satellite frame node (1332). I changed it in the system.
+1052,2026-02-20 14:37,email,"Marcy Bell, sales",Tidewell Aero question,Could we get 1347 two days sooner? Only if it does not cause trouble.
+1053,2026-02-24 09:37,email,"Marcy Bell, sales",Merrow Jets 1368,Merrow Jets is fine with Monday the 2 for the propellant manifold (1368). I changed it in the system.
+1054,2026-02-24 10:58,email,Northgate Avionics,Order 1374,Can you confirm the date for 1374? Our line is waiting on it.
+1055,2026-02-24 11:58,email,"Marcy Bell, sales",Northgate Avionics 1374,Northgate Avionics is fine with Monday the 2 for the latch sleeve (1374). I changed it in the system.
+1056,2026-02-25 11:17,text,"Luis Ferreira, second shift lead",,everybody in for once
+1057,2026-02-25 14:35,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1058,2026-02-26 10:46,email,"Marcy Bell, sales",Larkmoor Satellite 1401,Spoke to Larkmoor Satellite. 1401 is now Wednesday the 4. Please plan to that.
+1059,2026-02-26 13:12,text,"Luis Ferreira, second shift lead",,everybody in for once
+1060,2026-02-26 14:23,email,Fernridge Rotor,Order 1386,Any movement on the satellite frame node? Asking for the second time.
+1061,2026-02-26 15:23,email,"Marcy Bell, sales",Fernridge Rotor 1386,Fernridge Rotor is fine with Tuesday the 3 for the satellite frame node (1386). I changed it in the system.
+1062,2026-02-27 06:48,email,Halvard Launch,Order 1431,Can you confirm the date for 1431? Our line is waiting on it.
+1063,2026-02-27 09:01,email,"Marcy Bell, sales",Larkmoor Satellite question,Is there any room to pull 1422 in? Larkmoor Satellite is asking.
+1064,2026-02-27 09:31,email,"Marcy Bell, sales",Cobalt Drone Co 1383,Cobalt Drone Co is fine with Tuesday the 3 for the landing gear lug (1383). I changed it in the system.
+1065,2026-02-27 10:48,email,"Marcy Bell, sales",Halvard Launch 1431,Halvard Launch is fine with Friday the 6 for the latch sleeve (1431). I changed it in the system.
+1066,2026-03-02 11:17,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1067,2026-03-03 12:27,text,"Kofi, receiving",,"stainless castings missed again, wednesday they say"
+1068,2026-03-04 06:03,text,"Rui Tavares, maintenance",,bench two is down. scale calibration. give me about 4 hours
+1069,2026-03-04 08:07,email,"Marcy Bell, sales",Harrowgate Air question,Is there any room to pull 1455 in? Harrowgate Air is asking.
+1070,2026-03-04 09:18,email,"Marcy Bell, sales",Harrowgate Air question,Harrowgate Air would love 1452 early. I have not promised anything.
+1071,2026-03-04 10:59,text,"Kofi, receiving",,masked parts not on the truck. carrier says thursday
+1072,2026-03-04 11:27,text,"Kofi, receiving",,no steel forgings today. now friday
+1073,2026-03-05 11:42,text,"Luis Ferreira, second shift lead",,everybody in for once
+1074,2026-03-06 07:06,email,"Marcy Bell, sales",Cobalt Drone Co 1467,Cobalt Drone Co is fine with Wednesday the 11 for the engine mount pin (1467). I changed it in the system.
+1075,2026-03-06 12:44,email,Harrowgate Air,Order 1461,Can you confirm the date for 1461? Our line is waiting on it.
+1076,2026-03-06 13:56,text,"Luis Ferreira, second shift lead",,everybody in for once
+1077,2026-03-06 14:44,email,"Marcy Bell, sales",Harrowgate Air 1461,Harrowgate Air is fine with Wednesday the 11 for the bonded hinge plate (1461). I changed it in the system.
+1078,2026-03-09 12:57,text,"Luis Ferreira, second shift lead",,everybody in for once
+1079,2026-03-10 09:08,email,"Marcy Bell, sales",Tidewell Aero question,Could we get 1500 two days sooner? Only if it does not cause trouble.
+1080,2026-03-10 09:56,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1081,2026-03-10 11:07,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1082,2026-03-11 08:54,email,Halvard Launch,Order 1524,Any movement on the landing gear lug? Asking for the second time.
+1083,2026-03-11 09:54,email,"Marcy Bell, sales",Halvard Launch 1524,Halvard Launch is fine with Wednesday the 18 for the landing gear lug (1524). I changed it in the system.
+1084,2026-03-11 12:49,email,Larkmoor Satellite,Order 1512,Can you confirm the date for 1512? Our line is waiting on it.
+1085,2026-03-11 14:49,email,"Marcy Bell, sales",Larkmoor Satellite 1512,"Moved 1512, the bonded duct flange for Larkmoor Satellite, to Tuesday the 17. Reason: raw parts late."
+1086,2026-03-12 12:20,text,"Luis Ferreira, second shift lead",,short two tonight. running what we can
+1087,2026-03-12 14:49,email,"Marcy Bell, sales",Northgate Avionics 1515,Spoke to Northgate Avionics. 1515 is now Tuesday the 17. Please plan to that.
+1088,2026-03-13 12:34,text,"Luis Ferreira, second shift lead",,everybody in for once
+1089,2026-03-16 13:18,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1090,2026-03-17 11:16,text,"Kofi, receiving",,"steel forgings missed again, thursday they say"
+1091,2026-03-17 13:03,text,"Rui Tavares, maintenance",,"press heater on the bond cell again. working on it, call it 5 hours"
+1092,2026-03-17 20:19,text,"Rui Tavares, maintenance",,"ok bond cell running, sorry that took a while"
+1093,2026-03-24 11:05,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1094,2026-03-26 12:22,email,"Marcy Bell, sales",Larkmoor Satellite 1641,"Moved 1641, the thruster bracket for Larkmoor Satellite, to Wednesday the 1. Reason: capacity."
+1095,2026-03-27 10:58,email,"Marcy Bell, sales",Cobalt Drone Co 1671,"Moved 1671, the landing gear lug for Cobalt Drone Co, to Friday the 3. Reason: customer agreed."
+1096,2026-03-27 15:06,text,"Kofi, receiving",,no aluminum sheet parts today. now monday
+1097,2026-03-30 09:57,text,"Kofi, receiving",,"titanium bar parts missed again, tuesday they say"
+1098,2026-03-30 11:31,email,"Marcy Bell, sales",Larkmoor Satellite 1653,Spoke to Larkmoor Satellite. 1653 is now Wednesday the 1. Please plan to that.
+1099,2026-03-30 13:52,email,Tidewell Aero,Order 1677,Can you confirm the date for 1677? Our line is waiting on it.
+1100,2026-03-30 15:52,email,"Marcy Bell, sales",Tidewell Aero 1677,"Moved 1677, the frame nut for Tidewell Aero, to Friday the 3. Reason: line down."
+1101,2026-03-31 11:35,email,"Marcy Bell, sales",Halvard Launch 1668,Halvard Launch is fine with Friday the 3 for the separation bolt (1668). I changed it in the system.
+1102,2026-04-02 13:07,email,Larkmoor Satellite,Order 1719,Where are we on the bonded hinge plate? We need a date we can plan around.
+1103,2026-04-02 15:07,email,"Marcy Bell, sales",Larkmoor Satellite 1719,Larkmoor Satellite is fine with Wednesday the 8 for the bonded hinge plate (1719). I changed it in the system.
+1104,2026-04-03 12:08,text,"Luis Ferreira, second shift lead",,short one tonight. running what we can
+1105,2026-04-03 13:29,email,"Marcy Bell, sales",Larkmoor Satellite 1728,Larkmoor Satellite is fine with Thursday the 9 for the bonded strut end (1728). I changed it in the system.
+1106,2026-04-03 14:25,text,"Kofi, receiving",,no aluminum sheet parts today. now monday
+1107,2026-04-03 15:23,email,Halvard Launch,Late: 1668,Can you tell me when 1668 will actually ship?
+1108,2026-04-03 15:31,email,"Ines Okafor, quality",Gauge check,Thickness gauges are due for a check this week. Please leave them at the lab.
+1109,2026-04-06 07:39,email,"Marcy Bell, sales",Harrowgate Air 1755,"Moved 1755, the separation bolt for Harrowgate Air, to Monday the 13. Reason: capacity."
+1110,2026-04-06 11:47,email,"Marcy Bell, sales",Fernridge Rotor 1746,Fernridge Rotor is fine with Friday the 10 for the wing rib clip (1746). I changed it in the system.
+1111,2026-04-06 15:36,text,"Kofi, receiving",,"titanium castings pushed to tuesday, system still says today"
+1112,2026-04-07 08:34,email,"Marcy Bell, sales",Cobalt Drone Co question,Cobalt Drone Co would love 1767 early. I have not promised anything.
+1113,2026-04-08 08:23,text,"Rui Tavares, maintenance",,"agitator seal on the big tank again. working on it, call it 7 hours"
+1114,2026-04-08 10:36,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1115,2026-04-08 17:09,text,"Rui Tavares, maintenance",,big tank is yours again
+1116,2026-04-09 07:25,email,"Marcy Bell, sales",Cobalt Drone Co 1797,"Moved 1797, the bonded hinge plate for Cobalt Drone Co, to Thursday the 16. Reason: capacity."
+1117,2026-04-09 07:34,email,"Marcy Bell, sales",Northgate Avionics 1773,Northgate Avionics is fine with Tuesday the 14 for the latch sleeve (1773). I changed it in the system.
+1118,2026-04-09 12:30,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1119,2026-04-13 08:26,email,"Marcy Bell, sales",Northgate Avionics 1812,"Moved 1812, the wing rib clip for Northgate Avionics, to Monday the 20. Reason: customer pulled in."
+1120,2026-04-13 15:12,email,Merrow Jets,Late: 1764,Can you tell me when 1764 will actually ship?
+1121,2026-04-16 10:14,email,"Marcy Bell, sales",Tidewell Aero 1830,Tidewell Aero is fine with Tuesday the 21 for the bearing race (1830). I changed it in the system.
+1122,2026-04-16 15:49,email,"Marcy Bell, sales",Halvard Launch question,Could we get 1833 two days sooner? Only if it does not cause trouble.
+1123,2026-04-17 09:06,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1124,2026-04-17 10:03,email,"Marcy Bell, sales",Harrowgate Air 1863,Spoke to Harrowgate Air. 1863 is now Friday the 24. Please plan to that.
+1125,2026-04-17 12:56,text,"Luis Ferreira, second shift lead",,everybody in for once
+1126,2026-04-17 14:26,email,"Marcy Bell, sales",Fernridge Rotor question,Could we get 1842 two days sooner? Only if it does not cause trouble.
+1127,2026-04-21 10:38,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1128,2026-04-22 10:32,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1129,2026-04-23 04:56,email,Tidewell Aero,Order 1884,Where are we on the separation bolt? We need a date we can plan around.
+1130,2026-04-23 07:56,email,"Marcy Bell, sales",Tidewell Aero 1884,Tidewell Aero is fine with Tuesday the 28 for the separation bolt (1884). I changed it in the system.
+1131,2026-04-23 12:56,text,"Luis Ferreira, second shift lead",,everybody in for once
+1132,2026-04-23 14:03,email,"Marcy Bell, sales",Northgate Avionics question,Could we get 1893 two days sooner? Only if it does not cause trouble.
+1133,2026-04-23 14:27,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 1896 in? Northgate Avionics is asking.
+1134,2026-04-24 05:08,email,Harrowgate Air,Order 1914,Where are we on the latch sleeve? We need a date we can plan around.
+1135,2026-04-24 09:08,email,"Marcy Bell, sales",Harrowgate Air 1914,"Moved 1914, the latch sleeve for Harrowgate Air, to Thursday the 30. Reason: raw parts late."
+1136,2026-04-24 10:14,text,"Kofi, receiving",,"titanium plate parts missed again, monday they say"
+1137,2026-04-24 11:06,email,"Marcy Bell, sales",Halvard Launch 1932,Spoke to Halvard Launch. 1932 is now Friday the 1. Please plan to that.
+1138,2026-04-27 07:53,email,"Marcy Bell, sales",Larkmoor Satellite 1911,Larkmoor Satellite is fine with Thursday the 30 for the bonded panel insert (1911). I changed it in the system.
+1139,2026-04-27 12:59,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1140,2026-04-29 08:48,text,"Kofi, receiving",,dock 1 door is stuck again
+1141,2026-04-29 13:15,text,"Luis Ferreira, second shift lead",,everybody in for once
+1142,2026-04-30 09:46,email,Harrowgate Air,Order 1968,Can you confirm the date for 1968? Our line is waiting on it.
+1143,2026-04-30 10:46,email,"Marcy Bell, sales",Harrowgate Air 1968,Spoke to Harrowgate Air. 1968 is now Wednesday the 6. Please plan to that.
+1144,2026-04-30 11:42,email,Northgate Avionics,Order 1953,Any movement on the bearing race? Asking for the second time.
+1145,2026-04-30 13:38,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1146,2026-04-30 15:42,email,"Marcy Bell, sales",Northgate Avionics 1953,"Moved 1953, the bearing race for Northgate Avionics, to Tuesday the 5. Reason: customer agreed."
+1147,2026-05-01 10:44,text,"Kofi, receiving",,no stainless castings today. now tuesday
+1148,2026-05-01 11:25,email,"Marcy Bell, sales",Larkmoor Satellite question,Could we get 1983 two days sooner? Only if it does not cause trouble.
+1149,2026-05-04 12:10,email,"Marcy Bell, sales",Cobalt Drone Co question,Is there any room to pull 1995 in? Cobalt Drone Co is asking.
+1150,2026-05-04 13:20,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1151,2026-05-05 11:12,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 2001 in? Halvard Launch is asking.
+1152,2026-05-06 08:59,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1153,2026-05-06 09:54,email,Harrowgate Air,Late: 1968,This was due today and I do not have tracking. What is going on?
+1154,2026-05-06 10:16,text,"Rui Tavares, maintenance",,booth two is down. compressor trip. give me about 5 hours
+1155,2026-05-06 13:05,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1156,2026-05-07 12:15,text,"Luis Ferreira, second shift lead",,short one tonight. running what we can
+1157,2026-05-08 07:31,email,"Marcy Bell, sales",Larkmoor Satellite 2034,"Moved 2034, the satellite frame node for Larkmoor Satellite, to Wednesday the 13. Reason: raw parts late."
+1158,2026-05-11 11:04,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1159,2026-05-11 13:12,email,"Marcy Bell, sales",Halvard Launch 2067,Halvard Launch is fine with Friday the 15 for the latch housing (2067). I changed it in the system.
+1160,2026-05-12 11:03,text,"Luis Ferreira, second shift lead",,short two tonight. running what we can
+1161,2026-05-12 11:24,email,"Marcy Bell, sales",Halvard Launch 2094,"Moved 2094, the bonded hinge plate for Halvard Launch, to Tuesday the 19. Reason: capacity."
+1162,2026-05-12 15:57,email,"Marcy Bell, sales",Cobalt Drone Co 2079,Cobalt Drone Co is fine with Monday the 18 for the antenna gimbal ring (2079). I changed it in the system.
+1163,2026-05-13 12:33,text,"Luis Ferreira, second shift lead",,everybody in for once
+1164,2026-05-14 09:06,email,Cobalt Drone Co,Order 2097,Where are we on the satellite frame node? We need a date we can plan around.
+1165,2026-05-14 10:26,email,"Marcy Bell, sales",Merrow Jets 2115,Merrow Jets is fine with Wednesday the 20 for the bonded hinge plate (2115). I changed it in the system.
+1166,2026-05-14 12:06,email,"Marcy Bell, sales",Cobalt Drone Co 2097,Cobalt Drone Co is fine with Tuesday the 19 for the satellite frame node (2097). I changed it in the system.
+1167,2026-05-14 12:16,email,Tidewell Aero,Late: 2049,This was due today and I do not have tracking. What is going on?
+1168,2026-05-14 12:20,text,"Luis Ferreira, second shift lead",,everybody in for once
+1169,2026-05-15 08:26,text,"Kofi, receiving",,"stainless castings missed again, tuesday they say"
+1170,2026-05-18 09:40,email,"Marcy Bell, sales",Fernridge Rotor question,Is there any room to pull 2130 in? Fernridge Rotor is asking.
+1171,2026-05-18 13:03,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1172,2026-05-19 08:21,text,"Kofi, receiving",,"masked parts pushed to wednesday, system still says today"
+1173,2026-05-19 11:28,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1174,2026-05-19 12:15,text,"Kofi, receiving",,stainless sheet parts not on the truck. carrier says wednesday
+1175,2026-05-20 06:15,text,"Rui Tavares, maintenance",,"filter change on the booth one again. working on it, call it 3 hours"
+1176,2026-05-20 09:43,email,"Marcy Bell, sales",Merrow Jets question,Could we get 2160 two days sooner? Only if it does not cause trouble.
+1177,2026-05-20 11:07,email,"Marcy Bell, sales",Halvard Launch 2142,Halvard Launch is fine with Tuesday the 26 for the wing rib clip (2142). I changed it in the system.
+1178,2026-05-20 11:10,text,"Rui Tavares, maintenance",,booth one back up
+1179,2026-05-20 12:20,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1180,2026-05-22 10:02,email,"Marcy Bell, sales",Harrowgate Air question,Is there any room to pull 2172 in? Harrowgate Air is asking.
+1181,2026-05-22 13:38,text,"Luis Ferreira, second shift lead",,short three tonight. running what we can
+1182,2026-05-26 13:47,text,"Luis Ferreira, second shift lead",,short two tonight. running what we can
+1183,2026-05-26 15:01,text,"Kofi, receiving",,no masked parts today. now wednesday
+1184,2026-05-27 06:02,email,Larkmoor Satellite,Order 2220,Can you confirm the date for 2220? Our line is waiting on it.
+1185,2026-05-27 09:02,email,"Marcy Bell, sales",Larkmoor Satellite 2220,Larkmoor Satellite is fine with Thursday the 4 for the latch sleeve (2220). I changed it in the system.
+1186,2026-05-27 12:14,email,Harrowgate Air,Late: 2151,This was due today and I do not have tracking. What is going on?
+1187,2026-05-27 13:20,email,"Marcy Bell, sales",Larkmoor Satellite 2193,Spoke to Larkmoor Satellite. 2193 is now Tuesday the 2. Please plan to that.
+1188,2026-05-28 13:28,text,"Kofi, receiving",,dock 1 door is stuck again
+1189,2026-05-28 15:35,email,"Marcy Bell, sales",Halvard Launch question,Halvard Launch would love 2211 early. I have not promised anything.
+1190,2026-06-01 06:33,email,Cobalt Drone Co,Order 2214,Any movement on the latch sleeve? Asking for the second time.
+1191,2026-06-01 08:33,email,"Marcy Bell, sales",Cobalt Drone Co 2214,"Moved 2214, the latch sleeve for Cobalt Drone Co, to Wednesday the 3. Reason: customer moved it."
+1192,2026-06-01 09:33,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1193,2026-06-02 07:17,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1194,2026-06-02 10:18,text,"Kofi, receiving",,"masked parts pushed to wednesday, system still says today"
+1195,2026-06-02 10:25,email,Merrow Jets,Order 2223,Any movement on the latch housing? Asking for the second time.
+1196,2026-06-02 14:25,email,"Marcy Bell, sales",Merrow Jets 2223,Spoke to Merrow Jets. 2223 is now Thursday the 4. Please plan to that.
+1197,2026-06-02 14:55,email,Halvard Launch,Late: 2196,Can you tell me when 2196 will actually ship?
+1198,2026-06-04 12:01,text,"Kofi, receiving",,no titanium castings today. now monday
+1199,2026-06-04 13:31,email,"Marcy Bell, sales",Tidewell Aero question,Tidewell Aero would love 2289 early. I have not promised anything.
+1200,2026-06-05 09:58,email,"Marcy Bell, sales",Harrowgate Air 2301,"Moved 2301, the latch housing for Harrowgate Air, to Friday the 12. Reason: capacity."
+1201,2026-06-05 10:23,text,"Kofi, receiving",,"titanium castings missed again, monday they say"
+1202,2026-06-05 13:16,email,"Marcy Bell, sales",Harrowgate Air question,Is there any room to pull 2298 in? Harrowgate Air is asking.
+1203,2026-06-05 13:27,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1204,2026-06-08 10:11,email,Facilities,Lot repaving,Please park on the north side until Friday.
+1205,2026-06-08 10:40,text,"Kofi, receiving",,"masked parts pushed to wednesday, system still says today"
+1206,2026-06-08 15:38,email,Merrow Jets,Late: 2262,Can you tell me when 2262 will actually ship?
+1207,2026-06-10 08:00,email,Tidewell Aero,Order 2340,Any movement on the bonded duct flange? Asking for the second time.
+1208,2026-06-10 08:37,text,"Kofi, receiving",,masked parts not on the truck. carrier says friday
+1209,2026-06-10 10:19,email,Harrowgate Air,Late: 2277,We were told today. Please call me.
+1210,2026-06-10 12:00,email,"Marcy Bell, sales",Tidewell Aero 2340,"Moved 2340, the bonded duct flange for Tidewell Aero, to Wednesday the 17. Reason: customer pulled in."
+1211,2026-06-11 13:15,email,"Marcy Bell, sales",Halvard Launch 2352,Spoke to Halvard Launch. 2352 is now Thursday the 18. Please plan to that.
+1212,2026-06-12 11:18,email,"Marcy Bell, sales",Fernridge Rotor 2364,Fernridge Rotor is fine with Friday the 19 for the bonded strut end (2364). I changed it in the system.
+1213,2026-06-12 15:06,email,"Marcy Bell, sales",Merrow Jets 2325,Merrow Jets is fine with Tuesday the 16 for the bonded panel insert (2325). I changed it in the system.
+1214,2026-06-16 08:35,email,"Marcy Bell, sales",Merrow Jets 2391,Spoke to Merrow Jets. 2391 is now Tuesday the 23. Please plan to that.
+1215,2026-06-16 12:09,text,"Rui Tavares, maintenance",,"level sensor on the little tank again. working on it, call it 9 hours"
+1216,2026-06-16 20:02,text,"Rui Tavares, maintenance",,little tank back up
+1217,2026-06-17 09:41,email,Cobalt Drone Co,Order 2367,Can you confirm the date for 2367? Our line is waiting on it.
+1218,2026-06-17 11:53,email,"Marcy Bell, sales",Tidewell Aero 2388,Spoke to Tidewell Aero. 2388 is now Tuesday the 23. Please plan to that.
+1219,2026-06-17 12:02,text,"Kofi, receiving",,aluminum extrusions not on the truck. carrier says thursday
+1220,2026-06-17 12:15,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1221,2026-06-17 12:38,email,"Marcy Bell, sales",Harrowgate Air 2409,Spoke to Harrowgate Air. 2409 is now Thursday the 25. Please plan to that.
+1222,2026-06-17 12:41,email,"Marcy Bell, sales",Cobalt Drone Co 2367,Cobalt Drone Co is fine with Friday the 19 for the engine mount pin (2367). I changed it in the system.
+1223,2026-06-17 13:50,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1224,2026-06-18 15:13,email,"Marcy Bell, sales",Harrowgate Air question,Is there any room to pull 2403 in? Harrowgate Air is asking.
+1225,2026-06-18 15:23,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 2400 in? Northgate Avionics is asking.
+1226,2026-06-19 07:54,email,"Ines Okafor, quality",Gauge check,Thickness gauges are due for a check this week. Please leave them at the lab.
+1227,2026-06-22 11:40,text,"Kofi, receiving",,"titanium castings pushed to tuesday, system still says today"
+1228,2026-06-22 12:49,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1229,2026-06-23 11:28,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1230,2026-06-23 13:52,email,"Marcy Bell, sales",Cobalt Drone Co 2445,Spoke to Cobalt Drone Co. 2445 is now Monday the 29. Please plan to that.
+1231,2026-06-25 08:59,email,"Marcy Bell, sales",Harrowgate Air 2460,Spoke to Harrowgate Air. 2460 is now Monday the 29. Please plan to that.
+1232,2026-06-25 09:24,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1233,2026-06-25 11:31,text,"Luis Ferreira, second shift lead",,everybody in for once
+1234,2026-06-25 16:31,text,"Kofi, receiving",,"masked parts pushed to monday, system still says today"
+1235,2026-06-29 10:06,email,"Marcy Bell, sales",Fernridge Rotor 2466,"Moved 2466, the wing rib clip for Fernridge Rotor, to Wednesday the 1. Reason: customer moved it."
+1236,2026-06-30 06:57,email,Merrow Jets,Order 2508,Any movement on the satellite frame node? Asking for the second time.
+1237,2026-06-30 09:14,email,Tidewell Aero,Order 2493,Where are we on the latch housing? We need a date we can plan around.
+1238,2026-06-30 09:57,email,"Marcy Bell, sales",Merrow Jets 2508,Spoke to Merrow Jets. 2508 is now Tuesday the 7. Please plan to that.
+1239,2026-06-30 11:14,email,"Marcy Bell, sales",Tidewell Aero 2493,"Moved 2493, the latch housing for Tidewell Aero, to Monday the 6. Reason: capacity."
+1240,2026-07-01 07:46,email,"Marcy Bell, sales",Harrowgate Air 2517,Spoke to Harrowgate Air. 2517 is now Wednesday the 8. Please plan to that.
+1241,2026-07-01 13:16,email,"Marcy Bell, sales",Larkmoor Satellite question,Could we get 2514 two days sooner? Only if it does not cause trouble.
+1242,2026-07-02 12:47,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1243,2026-07-02 15:09,email,"Marcy Bell, sales",Halvard Launch 2529,Spoke to Halvard Launch. 2529 is now Thursday the 9. Please plan to that.
+1244,2026-07-06 07:12,email,"Marcy Bell, sales",Larkmoor Satellite 2535,"Moved 2535, the wing rib clip for Larkmoor Satellite, to Thursday the 9. Reason: capacity."
+1245,2026-07-06 10:14,email,Northgate Avionics,Late: 2505,Can you tell me when 2505 will actually ship?
+1246,2026-07-07 11:21,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1247,2026-07-08 10:53,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1248,2026-07-08 11:21,email,Larkmoor Satellite,Late: 2514,Can you tell me when 2514 will actually ship?
+1249,2026-07-09 11:05,text,"Kofi, receiving",,no stainless sheet parts today. now friday
+1250,2026-07-09 12:13,email,"Marcy Bell, sales",Northgate Avionics 2574,Spoke to Northgate Avionics. 2574 is now Tuesday the 14. Please plan to that.
+1251,2026-07-09 14:22,email,Larkmoor Satellite,Late: 2535,Can you tell me when 2535 will actually ship?
+1252,2026-07-15 06:23,text,"Rui Tavares, maintenance",,"scale calibration on the bench two again. working on it, call it 4 hours"
+1253,2026-07-15 10:18,text,"Rui Tavares, maintenance",,bench two back up
+1254,2026-07-15 12:19,email,Merrow Jets,Late: 2598,We were told today. Please call me.
+1255,2026-07-15 13:30,text,"Luis Ferreira, second shift lead",,everybody in for once
+1256,2026-07-15 13:39,email,"Marcy Bell, sales",Halvard Launch question,Halvard Launch would love 2643 early. I have not promised anything.
+1257,2026-07-16 11:02,email,"Marcy Bell, sales",Halvard Launch question,Halvard Launch would love 2655 early. I have not promised anything.
+1258,2026-07-17 15:07,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1259,2026-07-21 10:47,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1260,2026-07-21 13:18,email,"Marcy Bell, sales",Tidewell Aero question,Tidewell Aero would love 2694 early. I have not promised anything.
+1261,2026-07-22 12:45,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 2703 in? Halvard Launch is asking.
+1262,2026-07-22 14:00,email,"Marcy Bell, sales",Larkmoor Satellite question,Could we get 2712 two days sooner? Only if it does not cause trouble.
+1263,2026-07-22 14:24,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1264,2026-07-22 15:26,email,"Marcy Bell, sales",Merrow Jets 2721,Spoke to Merrow Jets. 2721 is now Tuesday the 28. Please plan to that.
+1265,2026-07-23 13:55,text,"Luis Ferreira, second shift lead",,everybody in for once
+1266,2026-07-24 13:14,text,"Luis Ferreira, second shift lead",,everybody in for once
+1267,2026-07-28 06:25,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1268,2026-07-28 08:50,email,"Marcy Bell, sales",Merrow Jets 2754,Merrow Jets is fine with Tuesday the 4 for the frame nut (2754). I changed it in the system.
+1269,2026-07-28 10:21,email,"Marcy Bell, sales",Fernridge Rotor 2757,Spoke to Fernridge Rotor. 2757 is now Tuesday the 4. Please plan to that.
+1270,2026-07-28 16:53,text,"Kofi, receiving",,"titanium bar parts missed again, wednesday they say"
+1271,2026-07-29 07:18,text,"Rui Tavares, maintenance",,bench one is down. lamp replacement. give me about 3 hours
+1272,2026-07-30 08:25,email,"Marcy Bell, sales",Cobalt Drone Co question,Could we get 2781 two days sooner? Only if it does not cause trouble.
+1273,2026-07-30 09:42,email,Facilities,Lot repaving,Please park on the north side until Friday.
+1274,2026-07-30 11:49,email,"Marcy Bell, sales",Halvard Launch 2778,Halvard Launch is fine with Wednesday the 5 for the bonded hinge plate (2778). I changed it in the system.
+1275,2026-07-30 11:53,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1276,2026-07-31 11:10,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1277,2026-08-03 11:16,text,"Pete, gate",,sandwich van is here
+1278,2026-08-05 06:10,text,"Pete, gate",,sandwich van is here
+1279,2026-08-07 14:36,email,Harrowgate Air,Late: 2811,Can you tell me when 2811 will actually ship?
+1280,2026-08-10 08:44,email,"Marcy Bell, sales",Larkmoor Satellite question,Larkmoor Satellite would love 2871 early. I have not promised anything.
+1281,2026-08-10 12:54,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1282,2026-08-11 06:56,email,Harrowgate Air,Order 2913,Where are we on the bonded hinge plate? We need a date we can plan around.
+1283,2026-08-11 07:56,email,"Marcy Bell, sales",Harrowgate Air 2913,Harrowgate Air is fine with Tuesday the 18 for the bonded hinge plate (2913). I changed it in the system.
+1284,2026-08-11 10:10,text,"Kofi, receiving",,masked parts not on the truck. carrier says thursday
+1285,2026-08-12 09:19,text,"Rui Tavares, maintenance",,"exhaust fan on the booth two again. working on it, call it 9 hours"
+1286,2026-08-12 14:46,email,HR,Reminder,Timesheets are due by noon on Friday.
+1287,2026-08-12 15:02,email,"Marcy Bell, sales",Cobalt Drone Co question,Cobalt Drone Co would love 2910 early. I have not promised anything.
+1288,2026-08-12 20:08,text,"Rui Tavares, maintenance",,booth two back up
+1289,2026-08-13 12:35,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1290,2026-08-14 10:38,text,"Kofi, receiving",,"masked parts pushed to monday, system still says today"
+1291,2026-08-14 13:07,text,"Luis Ferreira, second shift lead",,short three tonight. running what we can
+1292,2026-08-18 12:42,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1293,2026-08-24 08:36,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1294,2026-08-24 14:34,email,"Marcy Bell, sales",Merrow Jets 2979,Merrow Jets is fine with Thursday the 27 for the bonded panel insert (2979). I changed it in the system.
+1295,2026-08-24 15:22,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 2997 in? Northgate Avionics is asking.
+1296,2026-08-25 08:07,email,Merrow Jets,Order 3021,Can you confirm the date for 3021? Our line is waiting on it.
+1297,2026-08-25 12:07,email,"Marcy Bell, sales",Merrow Jets 3021,"Moved 3021, the frame nut for Merrow Jets, to Tuesday the 1. Reason: capacity."
+1298,2026-08-25 13:56,text,"Luis Ferreira, second shift lead",,short three tonight. running what we can
+1299,2026-08-26 07:04,email,"Marcy Bell, sales",Harrowgate Air 3000,Harrowgate Air is fine with Friday the 28 for the bonded duct flange (3000). I changed it in the system.
+1300,2026-08-26 10:33,email,"Marcy Bell, sales",Merrow Jets question,Could we get 3021 two days sooner? Only if it does not cause trouble.
+1301,2026-08-26 13:16,text,"Luis Ferreira, second shift lead",,everybody in for once
+1302,2026-08-27 10:06,email,Larkmoor Satellite,Order 3024,Where are we on the latch housing? We need a date we can plan around.
+1303,2026-08-27 11:39,email,"Marcy Bell, sales",Fernridge Rotor question,Could we get 3036 two days sooner? Only if it does not cause trouble.
+1304,2026-08-27 12:48,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1305,2026-08-27 13:59,email,Halvard Launch,Order 3054,Can you confirm the date for 3054? Our line is waiting on it.
+1306,2026-08-27 14:06,email,"Marcy Bell, sales",Larkmoor Satellite 3024,Spoke to Larkmoor Satellite. 3024 is now Tuesday the 1. Please plan to that.
+1307,2026-08-27 15:59,email,"Marcy Bell, sales",Halvard Launch 3054,"Moved 3054, the wing rib clip for Halvard Launch, to Friday the 4. Reason: capacity."
+1308,2026-08-31 11:06,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1309,2026-08-31 13:17,email,"Marcy Bell, sales",Fernridge Rotor 3036,Spoke to Fernridge Rotor. 3036 is now Wednesday the 2. Please plan to that.
+1310,2026-08-31 14:44,email,"Marcy Bell, sales",Northgate Avionics 3039,Northgate Avionics is fine with Thursday the 3 for the wing rib clip (3039). I changed it in the system.
+1311,2026-08-31 14:54,text,"Kofi, receiving",,no stainless castings today. now thursday
+1312,2026-09-01 12:01,email,"Marcy Bell, sales",Cobalt Drone Co question,Is there any room to pull 3063 in? Cobalt Drone Co is asking.
+1313,2026-09-02 15:20,text,"Kofi, receiving",,stainless castings not on the truck. carrier says thursday
+1314,2026-09-03 13:50,email,Cobalt Drone Co,Order 3063,Any movement on the bonded hinge plate? Asking for the second time.
+1315,2026-09-03 15:42,email,HR,Reminder,Timesheets are due by noon on Friday.
+1316,2026-09-03 15:50,email,"Marcy Bell, sales",Cobalt Drone Co 3063,Spoke to Cobalt Drone Co. 3063 is now Tuesday the 8. Please plan to that.
+1317,2026-09-04 09:34,email,"Marcy Bell, sales",Halvard Launch 3129,Halvard Launch is fine with Tuesday the 15 for the bonded panel insert (3129). I changed it in the system.
+1318,2026-09-04 13:48,email,"Marcy Bell, sales",Larkmoor Satellite 3132,Larkmoor Satellite is fine with Tuesday the 15 for the engine mount pin (3132). I changed it in the system.
+1319,2026-09-08 07:45,email,"Marcy Bell, sales",Harrowgate Air 3141,Harrowgate Air is fine with Tuesday the 15 for the bearing race (3141). I changed it in the system.
+1320,2026-09-08 11:02,text,"Kofi, receiving",,"masked parts missed again, wednesday they say"
+1321,2026-09-08 12:03,email,Halvard Launch,Order 3108,Any movement on the propellant manifold? Asking for the second time.
+1322,2026-09-08 14:03,email,"Marcy Bell, sales",Halvard Launch 3108,Spoke to Halvard Launch. 3108 is now Friday the 11. Please plan to that.
+1323,2026-09-08 14:42,email,Facilities,Lot repaving,Please park on the north side until Friday.
+1324,2026-09-09 06:08,text,"Rui Tavares, maintenance",,chem line is down. tank change out. give me about 7 hours
+1325,2026-09-09 11:13,email,Halvard Launch,Late: 3090,We were told today. Please call me.
+1326,2026-09-09 11:24,email,Merrow Jets,Late: 3093,Can you tell me when 3093 will actually ship?
+1327,2026-09-09 12:11,text,"Rui Tavares, maintenance",,chem line is yours again
+1328,2026-09-09 12:19,text,"Kofi, receiving",,stainless castings not on the truck. carrier says friday
+1329,2026-09-09 12:45,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1330,2026-09-09 13:59,email,"Marcy Bell, sales",Merrow Jets question,Is there any room to pull 3144 in? Merrow Jets is asking.
+1331,2026-09-09 14:37,text,"Kofi, receiving",,"titanium castings missed again, friday they say"
+1332,2026-09-10 10:22,email,Merrow Jets,Order 3126,Any movement on the bonded panel insert? Asking for the second time.
+1333,2026-09-10 12:52,email,Cobalt Drone Co,Order 3147,Any movement on the latch sleeve? Asking for the second time.
+1334,2026-09-10 13:52,email,"Marcy Bell, sales",Cobalt Drone Co 3147,Spoke to Cobalt Drone Co. 3147 is now Thursday the 17. Please plan to that.
+1335,2026-09-10 14:22,email,"Marcy Bell, sales",Merrow Jets 3126,Spoke to Merrow Jets. 3126 is now Tuesday the 15. Please plan to that.
+1336,2026-09-11 10:10,email,Halvard Launch,Order 3153,Can you confirm the date for 3153? Our line is waiting on it.
+1337,2026-09-11 12:10,email,"Marcy Bell, sales",Halvard Launch 3153,Halvard Launch is fine with Thursday the 17 for the wing rib clip (3153). I changed it in the system.
+1338,2026-09-11 16:53,text,"Kofi, receiving",,"aluminum extrusions pushed to monday, system still says today"
+1339,2026-09-14 11:38,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1340,2026-09-14 11:57,text,"Kofi, receiving",,"titanium castings pushed to wednesday, system still says today"
+1341,2026-09-15 07:13,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1342,2026-09-15 10:27,email,Halvard Launch,Order 3171,Can you confirm the date for 3171? Our line is waiting on it.
+1343,2026-09-15 12:27,email,"Marcy Bell, sales",Halvard Launch 3171,Spoke to Halvard Launch. 3171 is now Monday the 21. Please plan to that.
+1344,2026-09-16 12:08,email,"Marcy Bell, sales",Merrow Jets 3222,Merrow Jets is fine with Thursday the 24 for the landing gear lug (3222). I changed it in the system.
+1345,2026-09-16 13:49,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1346,2026-09-16 14:15,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1347,2026-09-17 12:03,email,"Marcy Bell, sales",Larkmoor Satellite 3177,Larkmoor Satellite is fine with Tuesday the 22 for the satellite frame node (3177). I changed it in the system.
+1348,2026-09-17 13:23,email,"Marcy Bell, sales",Larkmoor Satellite 3180,Larkmoor Satellite is fine with Tuesday the 22 for the satellite frame node (3180). I changed it in the system.
+1349,2026-09-18 08:23,email,"Marcy Bell, sales",Halvard Launch 3204,Spoke to Halvard Launch. 3204 is now Wednesday the 23. Please plan to that.
+1350,2026-09-18 12:38,text,"Luis Ferreira, second shift lead",,everybody in for once
+1351,2026-09-21 13:16,email,Halvard Launch,Order 3201,Can you confirm the date for 3201? Our line is waiting on it.
+1352,2026-09-21 13:22,email,Facilities,Lot repaving,Please park on the north side until Friday.
+1353,2026-09-21 15:16,email,"Marcy Bell, sales",Halvard Launch 3201,Halvard Launch is fine with Wednesday the 23 for the engine mount pin (3201). I changed it in the system.
+1354,2026-09-22 07:44,email,Halvard Launch,Order 3237,Where are we on the antenna gimbal ring? We need a date we can plan around.
+1355,2026-09-22 10:44,email,"Marcy Bell, sales",Halvard Launch 3237,"Moved 3237, the antenna gimbal ring for Halvard Launch, to Monday the 28. Reason: customer pulled in."
+1356,2026-09-22 13:20,email,Larkmoor Satellite,Late: 3177,We were told today. Please call me.
+1357,2026-09-22 14:11,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1358,2026-09-23 06:20,email,IT,Password reset,Your password expires in 7 days. Please change it before then.
+1359,2026-09-23 08:03,email,"Marcy Bell, sales",Northgate Avionics question,Northgate Avionics would love 3249 early. I have not promised anything.
+1360,2026-09-23 08:52,email,"Marcy Bell, sales",Merrow Jets 3258,Spoke to Merrow Jets. 3258 is now Wednesday the 30. Please plan to that.
+1361,2026-09-23 11:11,email,"Marcy Bell, sales",Merrow Jets question,Merrow Jets would love 3252 early. I have not promised anything.
+1362,2026-09-24 09:34,email,Tidewell Aero,Order 3255,Where are we on the thruster bracket? We need a date we can plan around.
+1363,2026-09-24 10:22,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 3270 in? Northgate Avionics is asking.
+1364,2026-09-24 11:34,email,"Marcy Bell, sales",Tidewell Aero 3255,Tidewell Aero is fine with Wednesday the 30 for the thruster bracket (3255). I changed it in the system.
+1365,2026-09-24 12:56,email,"Marcy Bell, sales",Merrow Jets 3246,Spoke to Merrow Jets. 3246 is now Tuesday the 29. Please plan to that.
+1366,2026-09-25 06:58,text,"Kofi, receiving",,dock 1 door is stuck again
+1367,2026-09-25 13:42,email,"Marcy Bell, sales",Halvard Launch 3264,Spoke to Halvard Launch. 3264 is now Wednesday the 30. Please plan to that.
+1368,2026-09-28 11:49,email,"Marcy Bell, sales",Tidewell Aero 3282,"Moved 3282, the engine mount pin for Tidewell Aero, to Friday the 2. Reason: customer pulled in."
+1369,2026-09-28 12:59,email,"Marcy Bell, sales",Northgate Avionics 3306,Northgate Avionics is fine with Monday the 5 for the bearing race (3306). I changed it in the system.
+1370,2026-09-29 11:55,text,"Kofi, receiving",,"titanium bar parts missed again, wednesday they say"
+1371,2026-09-30 03:57,email,Larkmoor Satellite,Order 3315,Any movement on the engine mount pin? Asking for the second time.
+1372,2026-09-30 07:57,email,"Marcy Bell, sales",Larkmoor Satellite 3315,"Moved 3315, the engine mount pin for Larkmoor Satellite, to Tuesday the 6. Reason: customer moved it."
+1373,2026-09-30 10:42,text,"Kofi, receiving",,steel forgings not on the truck. carrier says friday
+1374,2026-10-01 07:49,email,"Gwen Astley, plant manager",Monthly numbers,Can I have the on-time figure by Thursday? One number is fine.
+1375,2026-10-01 15:56,email,Halvard Launch,Late: 3273,Can you tell me when 3273 will actually ship?
+1376,2026-10-02 06:10,email,Halvard Launch,Order 3378,Any movement on the bonded panel insert? Asking for the second time.
+1377,2026-10-02 10:10,email,"Marcy Bell, sales",Halvard Launch 3378,Halvard Launch is fine with Monday the 12 for the bonded panel insert (3378). I changed it in the system.
+1378,2026-10-02 12:59,email,"Marcy Bell, sales",Merrow Jets 3336,Merrow Jets is fine with Wednesday the 7 for the bonded duct flange (3336). I changed it in the system.
+1379,2026-10-05 08:21,email,Merrow Jets,Order 3351,Where are we on the bonded strut end? We need a date we can plan around.
+1380,2026-10-05 12:21,email,"Marcy Bell, sales",Merrow Jets 3351,"Moved 3351, the bonded strut end for Merrow Jets, to Thursday the 8. Reason: capacity."
+1381,2026-10-06 11:20,text,"Luis Ferreira, second shift lead",,everybody in for once
+1382,2026-10-06 15:14,email,Northgate Avionics,Late: 3318,We were told today. Please call me.
+1383,2026-10-07 14:50,text,"Kofi, receiving",,dock 1 door is stuck again
+1384,2026-10-08 07:10,email,"Theo Marsh, accounts",PO numbers,Two orders went out this week without a PO number on the paperwork. Please check before they leave.
+1385,2026-10-08 11:07,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1386,2026-10-09 07:33,email,"Marcy Bell, sales",Halvard Launch 3393,"Moved 3393, the bonded duct flange for Halvard Launch, to Wednesday the 14. Reason: line down."
+1387,2026-10-09 09:03,text,"Kofi, receiving",,no steel forgings today. now monday
+1388,2026-10-09 11:02,email,Halvard Launch,Order 3414,Any movement on the landing gear lug? Asking for the second time.
+1389,2026-10-09 12:39,email,"Marcy Bell, sales",Larkmoor Satellite 3399,Spoke to Larkmoor Satellite. 3399 is now Wednesday the 14. Please plan to that.
+1390,2026-10-09 14:02,email,"Marcy Bell, sales",Halvard Launch 3414,Spoke to Halvard Launch. 3414 is now Friday the 16. Please plan to that.
+1391,2026-10-12 10:29,email,"Marcy Bell, sales",Tidewell Aero 3423,"Moved 3423, the landing gear lug for Tidewell Aero, to Friday the 16. Reason: customer agreed."
+1392,2026-10-12 11:50,email,"Marcy Bell, sales",Tidewell Aero 3405,Tidewell Aero is fine with Thursday the 15 for the bearing race (3405). I changed it in the system.
+1393,2026-10-12 13:41,text,"Pete, gate",,sandwich van is here
+1394,2026-10-12 14:06,email,"Marcy Bell, sales",Tidewell Aero question,Could we get 3423 two days sooner? Only if it does not cause trouble.
+1395,2026-10-13 09:22,text,"Rui Tavares, maintenance",,"agitator seal on the big tank again. working on it, call it 7 hours"
+1396,2026-10-13 13:31,email,"Marcy Bell, sales",Tidewell Aero 3426,Tidewell Aero is fine with Friday the 16 for the latch housing (3426). I changed it in the system.
+1397,2026-10-13 13:54,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1398,2026-10-13 16:05,text,"Rui Tavares, maintenance",,"ok big tank running, sorry that took a while"
+1399,2026-10-14 11:57,email,Cobalt Drone Co,Order 3420,Can you confirm the date for 3420? Our line is waiting on it.
+1400,2026-10-14 14:25,email,Facilities,Lot repaving,Please park on the north side until Friday.
+1401,2026-10-14 14:57,email,"Marcy Bell, sales",Cobalt Drone Co 3420,Cobalt Drone Co is fine with Friday the 16 for the wing rib clip (3420). I changed it in the system.
+1402,2026-10-14 15:34,email,"Marcy Bell, sales",Merrow Jets 3456,Spoke to Merrow Jets. 3456 is now Wednesday the 21. Please plan to that.
+1403,2026-10-16 07:54,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1404,2026-10-16 08:32,email,"Marcy Bell, sales",Harrowgate Air question,Harrowgate Air would love 3480 early. I have not promised anything.
+1405,2026-10-16 09:12,email,"Marcy Bell, sales",Halvard Launch 3447,"Moved 3447, the latch sleeve for Halvard Launch, to Tuesday the 20. Reason: line down."
+1406,2026-10-16 15:53,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 3471 in? Halvard Launch is asking.
+1407,2026-10-19 12:35,text,"Kofi, receiving",,stainless castings not on the truck. carrier says wednesday
+1408,2026-10-19 12:46,text,"Luis Ferreira, second shift lead",,short two tonight. running what we can
+1409,2026-10-19 15:21,email,Halvard Launch,Late: 3429,This was due today and I do not have tracking. What is going on?
+1410,2026-10-21 08:01,email,"Marcy Bell, sales",Merrow Jets 3492,"Moved 3492, the bonded hinge plate for Merrow Jets, to Monday the 26. Reason: customer agreed."
+1411,2026-10-21 10:18,email,"Marcy Bell, sales",Halvard Launch 3495,"Moved 3495, the landing gear lug for Halvard Launch, to Tuesday the 27. Reason: capacity."
+1412,2026-10-21 15:08,email,"Marcy Bell, sales",Harrowgate Air 3504,Spoke to Harrowgate Air. 3504 is now Wednesday the 28. Please plan to that.
+1413,2026-10-22 08:17,email,"Marcy Bell, sales",Cobalt Drone Co question,Could we get 3522 two days sooner? Only if it does not cause trouble.
+1414,2026-10-22 13:43,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1415,2026-10-23 11:16,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1416,2026-10-26 12:51,text,"Kofi, receiving",,"masked parts pushed to tuesday, system still says today"
+1417,2026-10-27 08:34,email,"Marcy Bell, sales",Larkmoor Satellite 3534,Larkmoor Satellite is fine with Thursday the 29 for the separation bolt (3534). I changed it in the system.
+1418,2026-10-27 10:58,text,"Kofi, receiving",,"stainless castings pushed to friday, system still says today"
+1419,2026-10-27 12:58,email,"Marcy Bell, sales",Halvard Launch 3582,Halvard Launch is fine with Tuesday the 3 for the bonded duct flange (3582). I changed it in the system.
+1420,2026-10-28 06:21,text,"Rui Tavares, maintenance",,"booth one just quit, looks like the filter change. 2 hours if I have the part"
+1421,2026-10-28 11:06,text,"Rui Tavares, maintenance",,booth one is yours again
+1422,2026-10-28 11:32,email,"Marcy Bell, sales",Cobalt Drone Co 3570,Spoke to Cobalt Drone Co. 3570 is now Monday the 2. Please plan to that.
+1423,2026-10-29 09:38,email,"Marcy Bell, sales",Harrowgate Air question,Is there any room to pull 3585 in? Harrowgate Air is asking.
+1424,2026-10-29 15:58,email,Halvard Launch,Late: 3531,We were told today. Please call me.
+1425,2026-11-02 06:38,email,Halvard Launch,Order 3615,Any movement on the bonded duct flange? Asking for the second time.
+1426,2026-11-02 07:38,email,"Marcy Bell, sales",Halvard Launch 3615,"Moved 3615, the bonded duct flange for Halvard Launch, to Monday the 9. Reason: customer pulled in."
+1427,2026-11-02 11:20,email,Cobalt Drone Co,Late: 3570,Can you tell me when 3570 will actually ship?
+1428,2026-11-02 12:11,email,"Marcy Bell, sales",Merrow Jets 3600,Spoke to Merrow Jets. 3600 is now Thursday the 5. Please plan to that.
+1429,2026-11-03 09:34,email,"Marcy Bell, sales",Fernridge Rotor question,Could we get 3621 two days sooner? Only if it does not cause trouble.
+1430,2026-11-03 14:23,email,Larkmoor Satellite,Late: 3579,Can you tell me when 3579 will actually ship?
+1431,2026-11-03 15:24,email,"Marcy Bell, sales",Northgate Avionics question,Is there any room to pull 3618 in? Northgate Avionics is asking.
+1432,2026-11-04 14:00,email,"Marcy Bell, sales",Northgate Avionics 3618,"Moved 3618, the separation bolt for Northgate Avionics, to Monday the 9. Reason: capacity."
+1433,2026-11-04 14:44,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 3627 in? Halvard Launch is asking.
+1434,2026-11-05 12:52,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1435,2026-11-06 08:33,email,"Marcy Bell, sales",Halvard Launch 3651,"Moved 3651, the bonded panel insert for Halvard Launch, to Thursday the 12. Reason: customer agreed."
+1436,2026-11-06 12:07,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 3645 in? Halvard Launch is asking.
+1437,2026-11-10 10:32,text,"Kofi, receiving",,"masked parts missed again, wednesday they say"
+1438,2026-11-10 13:10,text,"Rui Tavares, maintenance",,"booth two just quit, looks like the exhaust fan. 9 hours if I have the part"
+1439,2026-11-10 13:59,text,"Luis Ferreira, second shift lead",,everybody in for once
+1440,2026-11-10 14:23,email,"Marcy Bell, sales",Tidewell Aero question,Is there any room to pull 3684 in? Tidewell Aero is asking.
+1441,2026-11-10 14:52,email,"Marcy Bell, sales",Halvard Launch 3660,"Moved 3660, the separation bolt for Halvard Launch, to Friday the 13. Reason: customer agreed."
+1442,2026-11-12 10:02,email,"Marcy Bell, sales",Harrowgate Air 3711,Harrowgate Air is fine with Wednesday the 18 for the landing gear lug (3711). I changed it in the system.
+1443,2026-11-12 10:28,email,"Marcy Bell, sales",Harrowgate Air 3681,"Moved 3681, the wing rib clip for Harrowgate Air, to Monday the 16. Reason: raw parts late."
+1444,2026-11-12 12:55,text,"Luis Ferreira, second shift lead",,short one tonight. running what we can
+1445,2026-11-13 07:00,email,"Marcy Bell, sales",Cobalt Drone Co 3723,Cobalt Drone Co is fine with Thursday the 19 for the engine mount pin (3723). I changed it in the system.
+1446,2026-11-16 14:36,email,"Marcy Bell, sales",Merrow Jets 3729,Merrow Jets is fine with Thursday the 19 for the landing gear lug (3729). I changed it in the system.
+1447,2026-11-16 14:48,email,"Marcy Bell, sales",Harrowgate Air 3756,Harrowgate Air is fine with Tuesday the 24 for the frame nut (3756). I changed it in the system.
+1448,2026-11-17 06:52,text,"Kofi, receiving",,dock 1 door is stuck again
+1449,2026-11-17 11:50,text,"Kofi, receiving",,no titanium castings today. now thursday
+1450,2026-11-18 08:42,email,"Marcy Bell, sales",Halvard Launch 3738,"Moved 3738, the thruster bracket for Halvard Launch, to Friday the 20. Reason: line down."
+1451,2026-11-19 06:19,text,"Rui Tavares, maintenance",,"need to take the bench two, scale calibration. back in 2 hours or so"
+1452,2026-11-19 10:14,text,"Rui Tavares, maintenance",,"ok bench two running, sorry that took a while"
+1453,2026-11-19 11:18,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1454,2026-11-20 09:44,email,"Marcy Bell, sales",Northgate Avionics 3753,Northgate Avionics is fine with Tuesday the 24 for the antenna gimbal ring (3753). I changed it in the system.
+1455,2026-11-20 12:25,email,"Marcy Bell, sales",Tidewell Aero 3783,Tidewell Aero is fine with Monday the 30 for the bonded strut end (3783). I changed it in the system.
+1456,2026-11-23 07:03,email,"Marcy Bell, sales",Halvard Launch 3777,"Moved 3777, the wing rib clip for Halvard Launch, to Monday the 30. Reason: capacity."
+1457,2026-11-23 07:38,email,Halvard Launch,Order 3819,Any movement on the bonded duct flange? Asking for the second time.
+1458,2026-11-23 08:22,email,Tidewell Aero,Order 3771,Where are we on the bonded panel insert? We need a date we can plan around.
+1459,2026-11-23 11:10,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1460,2026-11-23 11:38,email,"Marcy Bell, sales",Halvard Launch 3819,"Moved 3819, the bonded duct flange for Halvard Launch, to Thursday the 3. Reason: capacity."
+1461,2026-11-23 12:22,email,"Marcy Bell, sales",Tidewell Aero 3771,Tidewell Aero is fine with Wednesday the 25 for the bonded panel insert (3771). I changed it in the system.
+1462,2026-11-23 13:35,email,"Marcy Bell, sales",Harrowgate Air question,Harrowgate Air would love 3792 early. I have not promised anything.
+1463,2026-11-24 14:25,email,Northgate Avionics,Late: 3753,This was due today and I do not have tracking. What is going on?
+1464,2026-11-30 11:41,email,Halvard Launch,Late: 3777,We were told today. Please call me.
+1465,2026-11-30 13:44,text,"Luis Ferreira, second shift lead",,short three tonight. running what we can
+1466,2026-11-30 13:57,text,"Pete, gate",,"truck at dock 2, no paperwork"
+1467,2026-12-02 07:23,text,"Rui Tavares, maintenance",,"big tank just quit, looks like the agitator seal. 8 hours if I have the part"
+1468,2026-12-02 10:49,email,Halvard Launch,Late: 3804,This was due today and I do not have tracking. What is going on?
+1469,2026-12-02 18:11,text,"Rui Tavares, maintenance",,big tank back up
+1470,2026-12-03 08:44,email,"Marcy Bell, sales",Tidewell Aero 3837,Tidewell Aero is fine with Monday the 7 for the propellant manifold (3837). I changed it in the system.
+1471,2026-12-03 10:08,email,"Marcy Bell, sales",Merrow Jets 3840,Spoke to Merrow Jets. 3840 is now Tuesday the 8. Please plan to that.
+1472,2026-12-03 11:19,email,HR,Reminder,Timesheets are due by noon on Friday.
+1473,2026-12-04 13:39,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1474,2026-12-04 14:33,email,"Marcy Bell, sales",Tidewell Aero 3879,Spoke to Tidewell Aero. 3879 is now Friday the 11. Please plan to that.
+1475,2026-12-04 15:59,email,Harrowgate Air,Late: 3831,Can you tell me when 3831 will actually ship?
+1476,2026-12-07 11:37,email,Tidewell Aero,Late: 3837,We were told today. Please call me.
+1477,2026-12-08 09:20,email,"Marcy Bell, sales",Fernridge Rotor question,Could we get 3894 two days sooner? Only if it does not cause trouble.
+1478,2026-12-08 10:06,email,"Marcy Bell, sales",Larkmoor Satellite 3891,Larkmoor Satellite is fine with Monday the 14 for the latch housing (3891). I changed it in the system.
+1479,2026-12-08 13:01,email,Harrowgate Air,Late: 3846,This was due today and I do not have tracking. What is going on?
+1480,2026-12-08 13:59,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1481,2026-12-09 09:05,email,"Marcy Bell, sales",Merrow Jets 3885,Spoke to Merrow Jets. 3885 is now Friday the 11. Please plan to that.
+1482,2026-12-09 11:37,text,"Luis Ferreira, second shift lead",,"two out tonight, we can cover"
+1483,2026-12-09 14:24,text,"Rui Tavares, maintenance",,"press heater on the bond cell again. working on it, call it 2 hours"
+1484,2026-12-09 15:39,email,"Marcy Bell, sales",Larkmoor Satellite 3918,Spoke to Larkmoor Satellite. 3918 is now Wednesday the 16. Please plan to that.
+1485,2026-12-09 18:01,text,"Rui Tavares, maintenance",,"ok bond cell running, sorry that took a while"
+1486,2026-12-10 11:09,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1487,2026-12-14 07:54,email,"Marcy Bell, sales",Tidewell Aero 3927,"Moved 3927, the bonded panel insert for Tidewell Aero, to Thursday the 17. Reason: capacity."
+1488,2026-12-14 11:53,email,"Ines Okafor, quality",Gauge check,Thickness gauges are due for a check this week. Please leave them at the lab.
+1489,2026-12-15 08:31,email,"Marcy Bell, sales",Harrowgate Air 3933,Spoke to Harrowgate Air. 3933 is now Thursday the 17. Please plan to that.
+1490,2026-12-16 10:09,text,"Rui Tavares, maintenance",,booth one is down. booth lights. give me about 8 hours
+1491,2026-12-16 10:23,email,"Marcy Bell, sales",Tidewell Aero question,Tidewell Aero would love 3969 early. I have not promised anything.
+1492,2026-12-16 11:31,email,Halvard Launch,Late: 3915,Can you tell me when 3915 will actually ship?
+1493,2026-12-16 18:09,text,"Rui Tavares, maintenance",,booth one is yours again
+1494,2026-12-17 10:52,email,Halvard Launch,Late: 3936,Can you tell me when 3936 will actually ship?
+1495,2026-12-17 11:55,email,"Marcy Bell, sales",Larkmoor Satellite 3957,"Moved 3957, the bonded hinge plate for Larkmoor Satellite, to Tuesday the 22. Reason: customer agreed."
+1496,2026-12-18 09:50,text,"Kofi, receiving",,dock 1 door is stuck again
+1497,2026-12-18 10:44,email,"Marcy Bell, sales",Northgate Avionics 4014,Spoke to Northgate Avionics. 4014 is now Tuesday the 29. Please plan to that.
+1498,2026-12-21 09:05,email,Bright Coat Supply,This month at Bright Coat,"See our specials on tapes, plugs and booth filters."
+1499,2026-12-21 13:19,email,"Marcy Bell, sales",Halvard Launch question,Is there any room to pull 4011 in? Halvard Launch is asking.
+1500,2026-12-21 16:35,text,"Kofi, receiving",,"titanium plate parts missed again, tuesday they say"
+1501,2026-12-22 10:26,email,"Marcy Bell, sales",Halvard Launch 4011,Spoke to Halvard Launch. 4011 is now Tuesday the 29. Please plan to that.
+1502,2026-12-22 10:54,email,Cobalt Drone Co,Late: 3960,We were told today. Please call me.
+1503,2026-12-22 12:37,email,Larkmoor Satellite,Late: 3957,Can you tell me when 3957 will actually ship?
+1504,2026-12-23 10:29,text,"Kofi, receiving",,no stainless castings today. now monday
+1505,2026-12-23 11:04,email,"Marcy Bell, sales",Tidewell Aero 4041,"Moved 4041, the satellite frame node for Tidewell Aero, to Monday the 4. Reason: line down."
+1506,2026-12-28 07:34,email,Northgate Avionics,Order 4047,Any movement on the separation bolt? Asking for the second time.
+1507,2026-12-28 08:26,email,Harrowgate Air,Order 4053,Can you confirm the date for 4053? Our line is waiting on it.
+1508,2026-12-28 11:32,email,"Marcy Bell, sales",Merrow Jets 4026,Merrow Jets is fine with Thursday the 31 for the thruster bracket (4026). I changed it in the system.
+1509,2026-12-28 11:34,email,"Marcy Bell, sales",Northgate Avionics 4047,Spoke to Northgate Avionics. 4047 is now Monday the 4. Please plan to that.
+1510,2026-12-28 12:26,email,"Marcy Bell, sales",Harrowgate Air 4053,"Moved 4053, the engine mount pin for Harrowgate Air, to Tuesday the 5. Reason: capacity."
+1511,2026-12-29 09:37,email,Larkmoor Satellite,Late: 4008,We were told today. Please call me.
+1512,2026-12-29 09:47,email,"Marcy Bell, sales",Tidewell Aero 4059,Tidewell Aero is fine with Tuesday the 5 for the thruster bracket (4059). I changed it in the system.
+1513,2026-12-29 11:06,email,"Marcy Bell, sales",Merrow Jets 4038,Spoke to Merrow Jets. 4038 is now Monday the 4. Please plan to that.
+1514,2026-12-29 11:10,email,Northgate Avionics,Late: 4005,Can you tell me when 4005 will actually ship?
+1515,2026-12-29 11:54,text,"Luis Ferreira, second shift lead",,"one short on second shift, benches will run behind"
+1516,2026-12-29 12:24,email,"Marcy Bell, sales",Merrow Jets 4044,Spoke to Merrow Jets. 4044 is now Monday the 4. Please plan to that.
+1517,2026-12-30 12:22,email,"Marcy Bell, sales",Tidewell Aero 4077,"Moved 4077, the thruster bracket for Tidewell Aero, to Wednesday the 6. Reason: customer moved it."
+1518,2026-12-30 12:28,text,"Luis Ferreira, second shift lead",,short three tonight. running what we can
+1519,2026-12-30 13:55,text,"Pete, gate",,sandwich van is here
+1520,2026-12-31 11:51,text,"Luis Ferreira, second shift lead",,everybody in for once

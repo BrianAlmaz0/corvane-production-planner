@@ -1,0 +1,337 @@
+customer,product_code,month,parts,confidence
+Halvard Launch,BA-PNL,2027-01,180,likely
+Halvard Launch,BA-PNL,2027-02,175,likely
+Halvard Launch,BA-PNL,2027-03,470,likely
+Halvard Launch,BA-PNL,2027-04,325,guess
+Halvard Launch,BA-PNL,2027-05,390,likely
+Halvard Launch,BA-PNL,2027-06,435,guess
+Halvard Launch,FA-LAT,2027-01,235,firm
+Halvard Launch,FA-LAT,2027-02,260,firm
+Halvard Launch,FA-LAT,2027-03,215,likely
+Halvard Launch,FA-LAT,2027-04,300,likely
+Halvard Launch,FA-LAT,2027-05,440,likely
+Halvard Launch,FA-LAT,2027-06,370,likely
+Halvard Launch,FT-BLT,2027-01,115,likely
+Halvard Launch,FT-BLT,2027-02,70,firm
+Halvard Launch,FT-BLT,2027-03,115,guess
+Halvard Launch,FT-BLT,2027-04,90,guess
+Halvard Launch,FT-BLT,2027-05,70,guess
+Halvard Launch,FT-BLT,2027-06,95,likely
+Halvard Launch,FT-NUT,2027-01,90,likely
+Halvard Launch,FT-NUT,2027-02,65,firm
+Halvard Launch,FT-NUT,2027-03,80,likely
+Halvard Launch,FT-NUT,2027-04,110,guess
+Halvard Launch,FT-NUT,2027-05,90,guess
+Halvard Launch,FT-NUT,2027-06,155,likely
+Halvard Launch,BS-HNG,2027-01,55,firm
+Halvard Launch,BS-HNG,2027-02,60,firm
+Halvard Launch,BS-HNG,2027-03,115,guess
+Halvard Launch,BS-HNG,2027-04,75,guess
+Halvard Launch,BS-HNG,2027-05,100,likely
+Halvard Launch,BS-HNG,2027-06,145,likely
+Halvard Launch,ST-LUG,2027-01,150,likely
+Halvard Launch,ST-LUG,2027-02,120,likely
+Halvard Launch,ST-LUG,2027-03,230,likely
+Halvard Launch,ST-LUG,2027-04,145,guess
+Halvard Launch,ST-LUG,2027-05,205,guess
+Halvard Launch,ST-LUG,2027-06,305,guess
+Halvard Launch,SS-MAN,2027-01,225,likely
+Halvard Launch,SS-MAN,2027-02,225,likely
+Halvard Launch,SS-MAN,2027-03,225,likely
+Halvard Launch,SS-MAN,2027-04,370,likely
+Halvard Launch,SS-MAN,2027-05,225,likely
+Halvard Launch,SS-MAN,2027-06,175,likely
+Harrowgate Air,ST-PIN,2027-01,120,likely
+Harrowgate Air,ST-PIN,2027-02,85,likely
+Harrowgate Air,ST-PIN,2027-03,75,guess
+Harrowgate Air,ST-PIN,2027-04,80,likely
+Harrowgate Air,ST-PIN,2027-05,125,guess
+Harrowgate Air,ST-PIN,2027-06,70,guess
+Harrowgate Air,TI-NOD,2027-01,365,likely
+Harrowgate Air,TI-NOD,2027-02,335,likely
+Harrowgate Air,TI-NOD,2027-03,165,likely
+Harrowgate Air,TI-NOD,2027-04,335,likely
+Harrowgate Air,TI-NOD,2027-05,370,likely
+Harrowgate Air,TI-NOD,2027-06,350,guess
+Harrowgate Air,BT-STR,2027-01,195,firm
+Harrowgate Air,BT-STR,2027-02,200,likely
+Harrowgate Air,BT-STR,2027-03,110,guess
+Harrowgate Air,BT-STR,2027-04,180,guess
+Harrowgate Air,BT-STR,2027-05,220,guess
+Harrowgate Air,BT-STR,2027-06,190,likely
+Harrowgate Air,AL-RIB,2027-01,215,firm
+Harrowgate Air,AL-RIB,2027-02,190,firm
+Harrowgate Air,AL-RIB,2027-03,365,guess
+Harrowgate Air,AL-RIB,2027-04,395,likely
+Harrowgate Air,AL-RIB,2027-05,195,guess
+Harrowgate Air,AL-RIB,2027-06,350,guess
+Harrowgate Air,FT-BLT,2027-01,260,firm
+Harrowgate Air,FT-BLT,2027-02,205,likely
+Harrowgate Air,FT-BLT,2027-03,250,likely
+Harrowgate Air,FT-BLT,2027-04,215,likely
+Harrowgate Air,FT-BLT,2027-05,155,likely
+Harrowgate Air,FT-BLT,2027-06,250,guess
+Harrowgate Air,FX-RCE,2027-01,170,likely
+Harrowgate Air,FX-RCE,2027-02,145,firm
+Harrowgate Air,FX-RCE,2027-03,160,guess
+Harrowgate Air,FX-RCE,2027-04,105,guess
+Harrowgate Air,FX-RCE,2027-05,110,guess
+Harrowgate Air,FX-RCE,2027-06,115,guess
+Harrowgate Air,ST-LUG,2027-01,135,firm
+Harrowgate Air,ST-LUG,2027-02,135,likely
+Harrowgate Air,ST-LUG,2027-03,130,guess
+Harrowgate Air,ST-LUG,2027-04,130,guess
+Harrowgate Air,ST-LUG,2027-05,125,guess
+Harrowgate Air,ST-LUG,2027-06,95,likely
+Fernridge Rotor,ST-PIN,2027-01,105,likely
+Fernridge Rotor,ST-PIN,2027-02,105,likely
+Fernridge Rotor,ST-PIN,2027-03,190,likely
+Fernridge Rotor,ST-PIN,2027-04,135,guess
+Fernridge Rotor,ST-PIN,2027-05,160,guess
+Fernridge Rotor,ST-PIN,2027-06,130,guess
+Fernridge Rotor,BS-HNG,2027-01,60,likely
+Fernridge Rotor,BS-HNG,2027-02,75,likely
+Fernridge Rotor,BS-HNG,2027-03,60,likely
+Fernridge Rotor,BS-HNG,2027-04,65,guess
+Fernridge Rotor,BS-HNG,2027-05,75,likely
+Fernridge Rotor,BS-HNG,2027-06,70,guess
+Fernridge Rotor,SS-MAN,2027-01,105,firm
+Fernridge Rotor,SS-MAN,2027-02,200,likely
+Fernridge Rotor,SS-MAN,2027-03,205,guess
+Fernridge Rotor,SS-MAN,2027-04,165,guess
+Fernridge Rotor,SS-MAN,2027-05,205,guess
+Fernridge Rotor,SS-MAN,2027-06,155,likely
+Fernridge Rotor,TI-NOD,2027-01,100,firm
+Fernridge Rotor,TI-NOD,2027-02,90,likely
+Fernridge Rotor,TI-NOD,2027-03,70,likely
+Fernridge Rotor,TI-NOD,2027-04,80,likely
+Fernridge Rotor,TI-NOD,2027-05,45,likely
+Fernridge Rotor,TI-NOD,2027-06,70,guess
+Fernridge Rotor,TI-GIM,2027-01,155,firm
+Fernridge Rotor,TI-GIM,2027-02,65,firm
+Fernridge Rotor,TI-GIM,2027-03,135,likely
+Fernridge Rotor,TI-GIM,2027-04,100,guess
+Fernridge Rotor,TI-GIM,2027-05,105,likely
+Fernridge Rotor,TI-GIM,2027-06,85,likely
+Fernridge Rotor,FX-RCE,2027-01,120,firm
+Fernridge Rotor,FX-RCE,2027-02,70,likely
+Fernridge Rotor,FX-RCE,2027-03,105,likely
+Fernridge Rotor,FX-RCE,2027-04,90,guess
+Fernridge Rotor,FX-RCE,2027-05,145,guess
+Fernridge Rotor,FX-RCE,2027-06,85,likely
+Fernridge Rotor,FA-LAT,2027-01,75,firm
+Fernridge Rotor,FA-LAT,2027-02,35,likely
+Fernridge Rotor,FA-LAT,2027-03,45,likely
+Fernridge Rotor,FA-LAT,2027-04,50,guess
+Fernridge Rotor,FA-LAT,2027-05,50,likely
+Fernridge Rotor,FA-LAT,2027-06,80,likely
+Larkmoor Satellite,BA-PNL,2027-01,265,firm
+Larkmoor Satellite,BA-PNL,2027-02,145,firm
+Larkmoor Satellite,BA-PNL,2027-03,155,likely
+Larkmoor Satellite,BA-PNL,2027-04,170,guess
+Larkmoor Satellite,BA-PNL,2027-05,265,guess
+Larkmoor Satellite,BA-PNL,2027-06,240,likely
+Larkmoor Satellite,AL-RIB,2027-01,105,firm
+Larkmoor Satellite,AL-RIB,2027-02,240,firm
+Larkmoor Satellite,AL-RIB,2027-03,130,guess
+Larkmoor Satellite,AL-RIB,2027-04,165,likely
+Larkmoor Satellite,AL-RIB,2027-05,170,likely
+Larkmoor Satellite,AL-RIB,2027-06,255,likely
+Larkmoor Satellite,FT-NUT,2027-01,270,likely
+Larkmoor Satellite,FT-NUT,2027-02,285,firm
+Larkmoor Satellite,FT-NUT,2027-03,275,likely
+Larkmoor Satellite,FT-NUT,2027-04,335,likely
+Larkmoor Satellite,FT-NUT,2027-05,155,guess
+Larkmoor Satellite,FT-NUT,2027-06,225,guess
+Larkmoor Satellite,ST-LUG,2027-01,75,firm
+Larkmoor Satellite,ST-LUG,2027-02,80,likely
+Larkmoor Satellite,ST-LUG,2027-03,75,guess
+Larkmoor Satellite,ST-LUG,2027-04,75,likely
+Larkmoor Satellite,ST-LUG,2027-05,75,likely
+Larkmoor Satellite,ST-LUG,2027-06,105,guess
+Larkmoor Satellite,FT-SLV,2027-01,70,likely
+Larkmoor Satellite,FT-SLV,2027-02,50,likely
+Larkmoor Satellite,FT-SLV,2027-03,45,likely
+Larkmoor Satellite,FT-SLV,2027-04,85,likely
+Larkmoor Satellite,FT-SLV,2027-05,50,guess
+Larkmoor Satellite,FT-SLV,2027-06,60,likely
+Larkmoor Satellite,SS-BRK,2027-01,160,firm
+Larkmoor Satellite,SS-BRK,2027-02,90,firm
+Larkmoor Satellite,SS-BRK,2027-03,175,likely
+Larkmoor Satellite,SS-BRK,2027-04,75,guess
+Larkmoor Satellite,SS-BRK,2027-05,75,guess
+Larkmoor Satellite,SS-BRK,2027-06,75,guess
+Larkmoor Satellite,SS-MAN,2027-01,295,likely
+Larkmoor Satellite,SS-MAN,2027-02,250,firm
+Larkmoor Satellite,SS-MAN,2027-03,285,guess
+Larkmoor Satellite,SS-MAN,2027-04,250,guess
+Larkmoor Satellite,SS-MAN,2027-05,290,likely
+Larkmoor Satellite,SS-MAN,2027-06,185,guess
+Northgate Avionics,FT-NUT,2027-01,405,firm
+Northgate Avionics,FT-NUT,2027-02,405,firm
+Northgate Avionics,FT-NUT,2027-03,245,likely
+Northgate Avionics,FT-NUT,2027-04,185,likely
+Northgate Avionics,FT-NUT,2027-05,385,guess
+Northgate Avionics,FT-NUT,2027-06,405,likely
+Northgate Avionics,BS-HNG,2027-01,230,likely
+Northgate Avionics,BS-HNG,2027-02,305,firm
+Northgate Avionics,BS-HNG,2027-03,300,likely
+Northgate Avionics,BS-HNG,2027-04,380,guess
+Northgate Avionics,BS-HNG,2027-05,330,guess
+Northgate Avionics,BS-HNG,2027-06,255,guess
+Northgate Avionics,TI-GIM,2027-01,105,firm
+Northgate Avionics,TI-GIM,2027-02,130,firm
+Northgate Avionics,TI-GIM,2027-03,80,guess
+Northgate Avionics,TI-GIM,2027-04,100,likely
+Northgate Avionics,TI-GIM,2027-05,90,guess
+Northgate Avionics,TI-GIM,2027-06,90,guess
+Northgate Avionics,ST-LUG,2027-01,100,likely
+Northgate Avionics,ST-LUG,2027-02,110,firm
+Northgate Avionics,ST-LUG,2027-03,80,likely
+Northgate Avionics,ST-LUG,2027-04,85,likely
+Northgate Avionics,ST-LUG,2027-05,50,guess
+Northgate Avionics,ST-LUG,2027-06,75,likely
+Northgate Avionics,FT-SLV,2027-01,120,likely
+Northgate Avionics,FT-SLV,2027-02,70,likely
+Northgate Avionics,FT-SLV,2027-03,110,guess
+Northgate Avionics,FT-SLV,2027-04,130,guess
+Northgate Avionics,FT-SLV,2027-05,145,guess
+Northgate Avionics,FT-SLV,2027-06,75,guess
+Northgate Avionics,FT-BLT,2027-01,115,firm
+Northgate Avionics,FT-BLT,2027-02,90,firm
+Northgate Avionics,FT-BLT,2027-03,70,likely
+Northgate Avionics,FT-BLT,2027-04,75,likely
+Northgate Avionics,FT-BLT,2027-05,70,guess
+Northgate Avionics,FT-BLT,2027-06,95,likely
+Northgate Avionics,ST-PIN,2027-01,95,likely
+Northgate Avionics,ST-PIN,2027-02,50,firm
+Northgate Avionics,ST-PIN,2027-03,85,likely
+Northgate Avionics,ST-PIN,2027-04,55,guess
+Northgate Avionics,ST-PIN,2027-05,65,likely
+Northgate Avionics,ST-PIN,2027-06,45,guess
+Cobalt Drone Co,FT-BLT,2027-01,260,firm
+Cobalt Drone Co,FT-BLT,2027-02,265,firm
+Cobalt Drone Co,FT-BLT,2027-03,385,likely
+Cobalt Drone Co,FT-BLT,2027-04,360,likely
+Cobalt Drone Co,FT-BLT,2027-05,410,likely
+Cobalt Drone Co,FT-BLT,2027-06,245,guess
+Cobalt Drone Co,FA-LAT,2027-01,275,likely
+Cobalt Drone Co,FA-LAT,2027-02,240,firm
+Cobalt Drone Co,FA-LAT,2027-03,265,guess
+Cobalt Drone Co,FA-LAT,2027-04,250,guess
+Cobalt Drone Co,FA-LAT,2027-05,150,likely
+Cobalt Drone Co,FA-LAT,2027-06,150,guess
+Cobalt Drone Co,BT-STR,2027-01,145,likely
+Cobalt Drone Co,BT-STR,2027-02,190,likely
+Cobalt Drone Co,BT-STR,2027-03,165,likely
+Cobalt Drone Co,BT-STR,2027-04,265,likely
+Cobalt Drone Co,BT-STR,2027-05,160,likely
+Cobalt Drone Co,BT-STR,2027-06,190,guess
+Cobalt Drone Co,ST-LUG,2027-01,435,likely
+Cobalt Drone Co,ST-LUG,2027-02,200,firm
+Cobalt Drone Co,ST-LUG,2027-03,410,likely
+Cobalt Drone Co,ST-LUG,2027-04,385,likely
+Cobalt Drone Co,ST-LUG,2027-05,350,guess
+Cobalt Drone Co,ST-LUG,2027-06,200,likely
+Cobalt Drone Co,SS-MAN,2027-01,230,firm
+Cobalt Drone Co,SS-MAN,2027-02,185,firm
+Cobalt Drone Co,SS-MAN,2027-03,200,likely
+Cobalt Drone Co,SS-MAN,2027-04,185,guess
+Cobalt Drone Co,SS-MAN,2027-05,125,likely
+Cobalt Drone Co,SS-MAN,2027-06,125,guess
+Cobalt Drone Co,FX-RCE,2027-01,255,likely
+Cobalt Drone Co,FX-RCE,2027-02,205,firm
+Cobalt Drone Co,FX-RCE,2027-03,170,guess
+Cobalt Drone Co,FX-RCE,2027-04,250,likely
+Cobalt Drone Co,FX-RCE,2027-05,205,guess
+Cobalt Drone Co,FX-RCE,2027-06,245,guess
+Cobalt Drone Co,BX-DCT,2027-01,150,firm
+Cobalt Drone Co,BX-DCT,2027-02,145,firm
+Cobalt Drone Co,BX-DCT,2027-03,140,likely
+Cobalt Drone Co,BX-DCT,2027-04,160,likely
+Cobalt Drone Co,BX-DCT,2027-05,100,likely
+Cobalt Drone Co,BX-DCT,2027-06,195,likely
+Tidewell Aero,BT-STR,2027-01,340,likely
+Tidewell Aero,BT-STR,2027-02,280,likely
+Tidewell Aero,BT-STR,2027-03,300,likely
+Tidewell Aero,BT-STR,2027-04,310,guess
+Tidewell Aero,BT-STR,2027-05,260,likely
+Tidewell Aero,BT-STR,2027-06,200,likely
+Tidewell Aero,BX-DCT,2027-01,180,firm
+Tidewell Aero,BX-DCT,2027-02,200,likely
+Tidewell Aero,BX-DCT,2027-03,215,guess
+Tidewell Aero,BX-DCT,2027-04,180,likely
+Tidewell Aero,BX-DCT,2027-05,270,likely
+Tidewell Aero,BX-DCT,2027-06,195,guess
+Tidewell Aero,FX-RCE,2027-01,155,firm
+Tidewell Aero,FX-RCE,2027-02,140,likely
+Tidewell Aero,FX-RCE,2027-03,180,guess
+Tidewell Aero,FX-RCE,2027-04,95,likely
+Tidewell Aero,FX-RCE,2027-05,130,guess
+Tidewell Aero,FX-RCE,2027-06,160,likely
+Tidewell Aero,BA-PNL,2027-01,90,likely
+Tidewell Aero,BA-PNL,2027-02,185,firm
+Tidewell Aero,BA-PNL,2027-03,85,likely
+Tidewell Aero,BA-PNL,2027-04,125,likely
+Tidewell Aero,BA-PNL,2027-05,105,guess
+Tidewell Aero,BA-PNL,2027-06,135,likely
+Tidewell Aero,SS-MAN,2027-01,350,likely
+Tidewell Aero,SS-MAN,2027-02,255,likely
+Tidewell Aero,SS-MAN,2027-03,305,likely
+Tidewell Aero,SS-MAN,2027-04,180,guess
+Tidewell Aero,SS-MAN,2027-05,270,likely
+Tidewell Aero,SS-MAN,2027-06,220,guess
+Tidewell Aero,ST-PIN,2027-01,105,firm
+Tidewell Aero,ST-PIN,2027-02,150,firm
+Tidewell Aero,ST-PIN,2027-03,160,likely
+Tidewell Aero,ST-PIN,2027-04,170,guess
+Tidewell Aero,ST-PIN,2027-05,100,likely
+Tidewell Aero,ST-PIN,2027-06,120,guess
+Tidewell Aero,FT-NUT,2027-01,150,likely
+Tidewell Aero,FT-NUT,2027-02,210,likely
+Tidewell Aero,FT-NUT,2027-03,195,guess
+Tidewell Aero,FT-NUT,2027-04,175,guess
+Tidewell Aero,FT-NUT,2027-05,160,likely
+Tidewell Aero,FT-NUT,2027-06,130,guess
+Merrow Jets,BS-HNG,2027-01,130,firm
+Merrow Jets,BS-HNG,2027-02,75,likely
+Merrow Jets,BS-HNG,2027-03,60,guess
+Merrow Jets,BS-HNG,2027-04,55,guess
+Merrow Jets,BS-HNG,2027-05,110,likely
+Merrow Jets,BS-HNG,2027-06,80,likely
+Merrow Jets,ST-LUG,2027-01,190,firm
+Merrow Jets,ST-LUG,2027-02,190,likely
+Merrow Jets,ST-LUG,2027-03,160,guess
+Merrow Jets,ST-LUG,2027-04,105,likely
+Merrow Jets,ST-LUG,2027-05,235,likely
+Merrow Jets,ST-LUG,2027-06,230,likely
+Merrow Jets,BT-STR,2027-01,50,likely
+Merrow Jets,BT-STR,2027-02,65,firm
+Merrow Jets,BT-STR,2027-03,75,likely
+Merrow Jets,BT-STR,2027-04,80,guess
+Merrow Jets,BT-STR,2027-05,100,guess
+Merrow Jets,BT-STR,2027-06,50,guess
+Merrow Jets,SS-MAN,2027-01,55,likely
+Merrow Jets,SS-MAN,2027-02,80,likely
+Merrow Jets,SS-MAN,2027-03,50,guess
+Merrow Jets,SS-MAN,2027-04,65,likely
+Merrow Jets,SS-MAN,2027-05,80,guess
+Merrow Jets,SS-MAN,2027-06,70,guess
+Merrow Jets,SS-BRK,2027-01,135,firm
+Merrow Jets,SS-BRK,2027-02,165,likely
+Merrow Jets,SS-BRK,2027-03,285,guess
+Merrow Jets,SS-BRK,2027-04,235,guess
+Merrow Jets,SS-BRK,2027-05,280,guess
+Merrow Jets,SS-BRK,2027-06,260,likely
+Merrow Jets,BX-DCT,2027-01,390,firm
+Merrow Jets,BX-DCT,2027-02,440,firm
+Merrow Jets,BX-DCT,2027-03,375,likely
+Merrow Jets,BX-DCT,2027-04,370,guess
+Merrow Jets,BX-DCT,2027-05,310,guess
+Merrow Jets,BX-DCT,2027-06,260,guess
+Merrow Jets,FT-BLT,2027-01,90,firm
+Merrow Jets,FT-BLT,2027-02,60,likely
+Merrow Jets,FT-BLT,2027-03,95,guess
+Merrow Jets,FT-BLT,2027-04,85,guess
+Merrow Jets,FT-BLT,2027-05,145,likely
+Merrow Jets,FT-BLT,2027-06,120,guess
