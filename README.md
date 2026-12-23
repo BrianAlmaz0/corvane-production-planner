@@ -1,17 +1,56 @@
-# Corvane Flight Finishing
+# Interlock take-home: Corvane Flight Finishing
+
+Hey, thanks for taking the time to do this. Here is some background, the task, and what we are looking for.
+
+## Who we are
+
+Interlock builds AI for production planning. We work with manufacturers in industries like aerospace, defense and medical devices.
+
+At most of these companies, one person decides what runs on which machine and when. They do it in a spreadsheet, and most of the rules live in their head. When something breaks, the plan breaks with it.
+
+Our agent is called Marshall. Planners use Marshall to build the plan, change it when the day goes sideways, and understand why it looks the way it does. The goal is to get more out of the factory they already have.
+
+## Why this task
+
+This is what our work actually looks like. A customer gives us rough requirements for what Marshall needs to do onsite. They send over some sample data. Then we have about two days to turn around a demo.
+
+The requirements are never complete. The data is never clean. We have to figure out what matters, build something, and put it in front of the person who will use it.
+
+This task is meant to mimic that.
+
+## The customer
 
 Corvane coats flight parts for other companies. Bare metal comes in, and it leaves ready to fly.
 
-**The user** is Tessa Moreno, the new plant scheduler. More on her in [the-shop.md](the-shop.md).
+- **The user** is Tessa Moreno, the new plant scheduler. Read more about her and the shop in [the-shop.md](the-shop.md).
+- **The metric** is orders shipped on time. It was 81% last quarter. The plant manager wants 95%.
+- **The data** is in `data/`. It is everything Corvane could export, as CSV files and as one SQLite database with the same tables. Nobody has sorted it. Some of it matters and a lot of it does not.
 
-**The number** is orders shipped on time. It was 81% last quarter. The plant manager wants 95%.
+## The task
 
-**The data** is in `data/`. It is everything Corvane could export: a year from the office system and a few other places. CSV files, and one SQLite database with the same tables. Nobody has sorted it. Some of it matters and a lot of it does not.
+Build a demo of something Tessa would use to move that metric.
 
-Build something Tessa would use to move that number.
+What it is, what it does and how it is built are up to you. You will not have everything you need, and some of the data will not agree. Make a call and be ready to tell us why, or ask us. We ask our customers questions all the time.
 
-What it is, what it does and how it is built are up to you. Not everything you need is here, and some of it will not agree. Make a call, or ask us.
+Take up to two days, but don't spend two full days on it. About 4 hours of work is plenty.
 
-Spend about 4 hours. Use any tools you like, including AI. Then we will spend an hour together. You show us what you built, and we talk about why it looks the way it does and why it is put together the way it is.
+When you are done, send us your repo and how to run it. Then we will spend an hour together. You will show us the demo, and we will talk through how you got there.
 
-Corvane and everyone in it are invented.
+## What we are looking for
+
+We are not looking for a perfectly polished product. We are looking for the decisions you made, and why you made them.
+
+- **UI decisions.** What does Tessa see first? What can she do? What did you leave out?
+- **Architecture decisions.** What are the pieces, why those pieces, and what did you rule out?
+
+You should be able to speak to both.
+
+Use AI tools. We do, all day. We expect you to use them to design, build, test and everything in between. But the decisions are yours. We will ask you about them, and you should be able to defend them.
+
+We will also change things on you. What if the shop worked a little differently than what we gave you? What if the data did? We want to hear how you think about what you would keep, what you would change, and why.
+
+Have fun with it. If you have questions, just reach out.
+
+Tyler and Arshaan
+
+*Corvane and everyone in it are invented.*
