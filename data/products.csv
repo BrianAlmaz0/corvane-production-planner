@@ -1,0 +1,31 @@
+product_code,name,format,alloy,chemistry,raw_stock,hold_hours,dry_hours,parts_per_kit,value_per_part,drawing_rev,thickness_mils,active
+TI-CLV,Clevis,primer,titanium,chrome-free,,4,0,8,890,B,3.0,N
+BX-DCT,Bonded duct flange,bond,stainless,chrome-free,stainless castings,3,0,12,1050,C,2.9,Y
+SS-NOZ,Nozzle ring,primer,stainless,chrome-free,,4,0,8,900,C,1.8,N
+BT-RIB,Bonded rib,bond,titanium,chrome-free,,3,0,12,940,B,2.1,N
+FT-BLT,Separation bolt,dry film,titanium,chromate,masked parts,,0,10,780,E,2.6,Y
+BA-SKN,Bonded skin panel,bond,aluminum,chrome-free,,3,0,12,710,A,2.6,N
+AL-BKT,Equipment bracket,primer,aluminum,chrome-free,,4,0,8,2190,B,1.7,N
+FT-SLV,Latch sleeve,dry film,titanium,chrome-free,titanium bar parts,,0,10,600,A,2.9,Y
+SS-TUB,Tube flange,primer,stainless,chromate,,4,0,8,1260,B,2.2,N
+TI-NOD,Satellite frame node,primer,titanium,chromate,titanium plate parts,2,2,6,900,E,0.8,Y
+FA-LAT,Latch housing,dry film,aluminum,chrome-free,aluminum sheet parts,,0,10,660,F,1.2,Y
+SS-BRK,Thruster bracket,primer,stainless,chrome-free,stainless sheet parts,4,0,8,2160,B,2.4,Y
+AL-FRG,Fairing clip,primer,aluminum,chrome-free,,4,0,8,1940,C,2.5,N
+FX-RCE,Bearing race,dry film,stainless,chrome-free,stainless sheet parts,,0,10,1110,F,1.7,Y
+BS-HNG,Bonded hinge plate,bond,steel,chrome-free,steel forgings,3,0,12,810,F,1.6,Y
+ST-LUG,Landing gear lug,primer,steel,chrome-free,steel forgings,4,0,8,1080,A,2.1,Y
+FA-CAM,Cam plate,dry film,aluminum,chromate,,,0,10,320,B,2.7,N
+SS-MAN,Propellant manifold,primer,stainless,chrome-free,stainless castings,4,0,8,2280,F,3.1,Y
+AL-DOR,Access door hinge,primer,aluminum,chrome-free,,4,0,8,400,B,1.0,N
+BA-PNL,Bonded panel insert,bond,aluminum,chromate,masked parts,3,0,12,840,A,2.6,Y
+XX-TEST,DO NOT USE,bond,stainless,chrome-free,,3,0,12,1150,C,1.5,N
+TI-GIM,Antenna gimbal ring,primer,titanium,chrome-free,titanium castings,2,2,6,870,B,2.7,Y
+ST-PIN,Engine mount pin,primer,steel,chromate,masked parts,4,0,8,1200,B,2.6,Y
+FT-NUT,Frame nut,dry film,titanium,chromate,titanium fasteners,,0,10,990,E,1.0,Y
+ST-ARM,Actuator arm,primer,steel,chrome-free,,4,0,8,750,C,0.9,N
+AL-RIB,Wing rib clip,primer,aluminum,chrome-free,aluminum extrusions,2,2,6,1140,F,0.9,Y
+BT-STR,Bonded strut end,bond,titanium,chrome-free,titanium bar parts,3,0,12,720,B,2.0,Y
+ST-YOK,Yoke,primer,steel,chrome-free,,4,0,8,1040,A,1.9,N
+FX-PIN,Dowel pin,dry film,stainless,chromate,,,0,10,2070,C,0.6,N
+FT-WSH,Shim washer,dry film,titanium,chromate,,,0,10,350,B,3.1,N

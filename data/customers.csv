@@ -1,0 +1,21 @@
+customer_id,customer,tier,terms,state,ships_by,active
+C082,Eastfall Optics,C,net 30,CA,LTL,N
+C091,Jasper Medical,B,net 30,OH,LTL,N
+C076,Castor Instruments,A,net 30,FL,LTL,N
+C038,Northgate Avionics,B,net 45,CT,LTL,Y
+C024,Fernridge Rotor,B,net 45,WA,own truck,Y
+C088,Hollis Racing,B,net 30,FL,UPS,N
+C070,Ardent Rotorcraft,B,net 30,CT,UPS,N
+C017,Harrowgate Air,A,net 30,TX,own truck,Y
+C103,Oakes Performance,A,net 30,OH,LTL,N
+C031,Larkmoor Satellite,B,net 30,CA,UPS,Y
+C052,Tidewell Aero,C,net 45,KS,LTL,Y
+C079,Dunmore Gear,C,net 30,WA,UPS,N
+C010,Halvard Launch,A,net 45,OH,own truck,Y
+C100,Marsh Hill Tractor,A,net 30,OH,LTL,N
+C085,Glenrock Tooling,C,net 30,OH,UPS,N
+C045,Cobalt Drone Co,C,net 60,AZ,own truck,Y
+C073,Bluefin Marine,B,net 30,FL,LTL,N
+C097,Lowell Robotics,B,net 30,CT,UPS,N
+C059,Merrow Jets,C,net 60,FL,UPS,Y
+C094,Kelby Turbines,C,net 30,OH,LTL,N

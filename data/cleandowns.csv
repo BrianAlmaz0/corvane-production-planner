@@ -1,0 +1,17 @@
+on_the_line,coming_next,minutes
+titanium,titanium,0
+titanium,aluminum,15
+titanium,stainless,15
+titanium,steel,15
+aluminum,titanium,60
+aluminum,aluminum,0
+aluminum,stainless,15
+aluminum,steel,15
+stainless,titanium,120
+stainless,aluminum,120
+stainless,stainless,0
+stainless,steel,45
+steel,titanium,150
+steel,aluminum,150
+steel,stainless,120
+steel,steel,0

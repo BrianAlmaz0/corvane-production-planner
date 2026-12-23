@@ -1,0 +1,381 @@
+po,date,vendor,item,qty,cost
+3100,01/05/2026,Midland Solvents,nitrile gloves L,27,1011.13
+3101,01/05/2026,Corner Hardware,respirator cartridges,36,450.65
+3102,01/06/2026,Grangeville Safety,spray tips 0.6,9,793.6
+3103,01/07/2026,Bright Coat Supply,"cartons, small",59,949.3
+3104,01/08/2026,Allied Abrasive,"cartons, large",33,1755.87
+3105,01/09/2026,Bright Coat Supply,tamper seals,32,1331.1
+3106,01/10/2026,Bright Coat Supply,kraft paper,36,1704.45
+3107,01/11/2026,Bright Coat Supply,"primer, chromate, 5 gal",28,259.02
+3108,01/12/2026,Tape and More,"primer, chrome-free, 5 gal",17,900.65
+3109,01/13/2026,Allied Abrasive,"dry film, 1 gal",34,1907.41
+3110,01/14/2026,Tape and More,silicone plugs,26,339.71
+3111,01/15/2026,Grangeville Safety,tank additive,48,1092.68
+3112,01/16/2026,Bright Coat Supply,label stock,13,1529.6
+3113,01/17/2026,Corner Hardware,masking tape 1 in,25,1242.0
+3114,01/18/2026,Bright Coat Supply,solvent drum,10,1342.88
+3115,01/19/2026,Bright Coat Supply,"dry film, 1 gal",47,976.58
+3116,01/20/2026,Tape and More,silicone plugs,31,186.15
+3117,01/21/2026,Allied Abrasive,"cartons, large",49,748.52
+3118,01/22/2026,Midland Solvents,film adhesive roll,9,1708.79
+3119,01/23/2026,Allied Abrasive,shipping foam,57,2000.16
+3120,01/24/2026,Corner Hardware,lint free wipes,24,466.01
+3121,01/25/2026,Bright Coat Supply,respirator cartridges,39,2001.27
+3122,01/26/2026,Tape and More,"cartons, small",38,1654.98
+3123,01/27/2026,Corner Hardware,rinse salts,9,1113.44
+3124,01/28/2026,Corner Hardware,desiccant,55,1082.54
+3125,01/29/2026,Allied Abrasive,nitrile gloves M,19,1920.14
+3126,01/30/2026,Corner Hardware,tank additive,27,209.89
+3127,01/31/2026,Tape and More,"primer, chrome-free, 5 gal",35,1450.69
+3128,01/31/2026,Grangeville Safety,spray tips 0.6,24,2375.3
+3129,02/01/2026,Midland Solvents,tamper seals,3,622.11
+3130,02/02/2026,Allied Abrasive,film adhesive roll,38,305.02
+3131,02/03/2026,Allied Abrasive,nitrile gloves L,50,2378.3
+3132,02/04/2026,Bright Coat Supply,lint free wipes,20,2065.9
+3133,02/05/2026,Corner Hardware,"primer, chromate, 5 gal",23,585.81
+3134,02/06/2026,Tape and More,respirator cartridges,46,914.96
+3135,02/07/2026,Bright Coat Supply,label stock,42,2283.16
+3136,02/08/2026,Midland Solvents,tank additive,29,865.62
+3137,02/09/2026,Allied Abrasive,tamper seals,50,437.5
+3138,02/10/2026,Midland Solvents,lint free wipes,10,1383.96
+3139,02/11/2026,Grangeville Safety,nitrile gloves L,11,1233.53
+3140,02/12/2026,Allied Abrasive,desiccant,32,1786.07
+3141,02/13/2026,Corner Hardware,rinse salts,42,1742.73
+3142,02/14/2026,Bright Coat Supply,desiccant,14,1367.8
+3143,02/15/2026,Bright Coat Supply,shipping foam,45,2051.31
+3144,02/16/2026,Tape and More,"primer, chromate, 5 gal",1,688.62
+3145,02/17/2026,Midland Solvents,rinse salts,49,1646.49
+3146,02/18/2026,Midland Solvents,"primer, chromate, 5 gal",17,564.02
+3147,02/19/2026,Bright Coat Supply,nitrile gloves M,56,345.07
+3148,02/20/2026,Midland Solvents,film adhesive roll,40,239.58
+3149,02/21/2026,Bright Coat Supply,spray tips 0.4,17,974.0
+3150,02/22/2026,Allied Abrasive,rinse salts,45,1733.34
+3151,02/23/2026,Corner Hardware,"primer, chrome-free, 5 gal",3,1408.72
+3152,02/24/2026,Allied Abrasive,masking tape 2 in,12,803.07
+3153,02/25/2026,Bright Coat Supply,"primer, chrome-free, 5 gal",52,19.57
+3154,02/26/2026,Allied Abrasive,rinse salts,38,1029.31
+3155,02/26/2026,Grangeville Safety,kraft paper,31,1353.29
+3156,02/27/2026,Tape and More,masking tape 2 in,23,1155.64
+3157,02/28/2026,Allied Abrasive,film adhesive roll,26,68.56
+3158,03/01/2026,Corner Hardware,nitrile gloves M,35,2040.62
+3159,03/02/2026,Corner Hardware,respirator cartridges,36,1216.42
+3160,03/03/2026,Grangeville Safety,masking tape 1 in,1,1984.84
+3161,03/04/2026,Corner Hardware,spray tips 0.6,51,294.33
+3162,03/05/2026,Corner Hardware,"primer, chrome-free, 5 gal",38,2124.98
+3163,03/06/2026,Allied Abrasive,kraft paper,35,1842.78
+3164,03/07/2026,Bright Coat Supply,"cartons, small",47,1460.34
+3165,03/08/2026,Grangeville Safety,"cartons, small",57,1292.08
+3166,03/09/2026,Corner Hardware,"dry film, 1 gal",30,1503.18
+3167,03/10/2026,Allied Abrasive,masking tape 1 in,20,26.39
+3168,03/11/2026,Grangeville Safety,lint free wipes,22,779.73
+3169,03/12/2026,Corner Hardware,nitrile gloves L,21,1962.4
+3170,03/13/2026,Allied Abrasive,tank additive,1,1529.14
+3171,03/14/2026,Midland Solvents,booth filters,25,2398.94
+3172,03/15/2026,Allied Abrasive,nitrile gloves L,7,1457.1
+3173,03/16/2026,Corner Hardware,"primer, chromate, 5 gal",3,1864.93
+3174,03/17/2026,Midland Solvents,"cartons, small",22,689.27
+3175,03/18/2026,Midland Solvents,masking tape 2 in,7,14.09
+3176,03/19/2026,Allied Abrasive,tamper seals,35,1649.73
+3177,03/20/2026,Bright Coat Supply,kraft paper,5,1438.59
+3178,03/21/2026,Allied Abrasive,"dry film, 1 gal",41,489.4
+3179,03/22/2026,Tape and More,label stock,24,995.03
+3180,03/23/2026,Midland Solvents,spray tips 0.4,55,1432.52
+3181,03/24/2026,Bright Coat Supply,shipping foam,2,1683.76
+3182,03/24/2026,Midland Solvents,"cartons, small",20,1497.73
+3183,03/25/2026,Midland Solvents,kraft paper,29,1556.57
+3184,03/26/2026,Tape and More,lint free wipes,6,1526.26
+3185,03/27/2026,Corner Hardware,rinse salts,8,1724.24
+3186,03/28/2026,Allied Abrasive,desiccant,48,329.86
+3187,03/29/2026,Bright Coat Supply,"primer, chromate, 5 gal",14,1502.46
+3188,03/30/2026,Grangeville Safety,nitrile gloves L,28,1821.19
+3189,03/31/2026,Midland Solvents,kraft paper,24,1217.19
+3190,04/01/2026,Corner Hardware,"primer, chrome-free, 5 gal",42,55.98
+3191,04/02/2026,Midland Solvents,label stock,15,1554.96
+3192,04/03/2026,Midland Solvents,solvent drum,38,1022.52
+3193,04/04/2026,Corner Hardware,shipping foam,28,1319.47
+3194,04/05/2026,Allied Abrasive,"cartons, small",22,756.02
+3195,04/06/2026,Grangeville Safety,shipping foam,55,635.86
+3196,04/07/2026,Allied Abrasive,respirator cartridges,20,1897.8
+3197,04/08/2026,Corner Hardware,booth filters,25,1879.92
+3198,04/09/2026,Bright Coat Supply,desiccant,52,1194.13
+3199,04/10/2026,Allied Abrasive,nitrile gloves M,13,490.7
+3200,04/11/2026,Bright Coat Supply,respirator cartridges,28,907.14
+3201,04/12/2026,Bright Coat Supply,tank additive,19,507.07
+3202,04/13/2026,Bright Coat Supply,label stock,43,1100.8
+3203,04/14/2026,Bright Coat Supply,spray tips 0.4,18,1899.18
+3204,04/15/2026,Bright Coat Supply,shipping foam,22,634.68
+3205,04/16/2026,Corner Hardware,masking tape 2 in,57,181.75
+3206,04/17/2026,Corner Hardware,shipping foam,49,2340.73
+3207,04/18/2026,Grangeville Safety,spray tips 0.6,52,337.51
+3208,04/19/2026,Grangeville Safety,"cartons, small",3,396.28
+3209,04/19/2026,Tape and More,label stock,1,517.22
+3210,04/20/2026,Bright Coat Supply,shipping foam,18,67.85
+3211,04/21/2026,Bright Coat Supply,film adhesive roll,49,2268.72
+3212,04/22/2026,Corner Hardware,tank additive,50,129.68
+3213,04/23/2026,Allied Abrasive,respirator cartridges,26,1958.23
+3214,04/24/2026,Midland Solvents,nitrile gloves L,21,296.32
+3215,04/25/2026,Midland Solvents,"primer, chrome-free, 5 gal",45,1272.7
+3216,04/26/2026,Tape and More,solvent drum,24,977.9
+3217,04/27/2026,Tape and More,nitrile gloves L,30,627.24
+3218,04/28/2026,Allied Abrasive,spray tips 0.4,25,363.2
+3219,04/29/2026,Corner Hardware,spray tips 0.4,42,330.7
+3220,04/30/2026,Bright Coat Supply,respirator cartridges,2,699.07
+3221,05/01/2026,Midland Solvents,desiccant,19,1309.22
+3222,05/02/2026,Bright Coat Supply,shipping foam,6,350.39
+3223,05/03/2026,Corner Hardware,spray tips 0.6,49,937.15
+3224,05/04/2026,Tape and More,masking tape 1 in,40,759.47
+3225,05/05/2026,Bright Coat Supply,tank additive,25,1290.71
+3226,05/06/2026,Tape and More,"primer, chromate, 5 gal",3,1785.19
+3227,05/07/2026,Corner Hardware,rinse salts,54,664.05
+3228,05/08/2026,Grangeville Safety,tank additive,43,128.34
+3229,05/09/2026,Grangeville Safety,shipping foam,17,697.89
+3230,05/10/2026,Bright Coat Supply,"primer, chromate, 5 gal",28,346.59
+3231,05/11/2026,Tape and More,desiccant,4,2061.7
+3232,05/12/2026,Allied Abrasive,tank additive,15,2286.19
+3233,05/13/2026,Bright Coat Supply,nitrile gloves M,31,1753.89
+3234,05/14/2026,Bright Coat Supply,spray tips 0.6,1,1326.26
+3235,05/15/2026,Tape and More,label stock,30,2124.33
+3236,05/15/2026,Allied Abrasive,desiccant,15,577.98
+3237,05/16/2026,Grangeville Safety,"primer, chrome-free, 5 gal",42,865.85
+3238,05/17/2026,Allied Abrasive,masking tape 1 in,57,1639.73
+3239,05/18/2026,Allied Abrasive,silicone plugs,17,221.8
+3240,05/19/2026,Corner Hardware,desiccant,16,795.15
+3241,05/20/2026,Midland Solvents,"primer, chromate, 5 gal",15,1324.86
+3242,05/21/2026,Grangeville Safety,spray tips 0.6,36,1646.56
+3243,05/22/2026,Midland Solvents,solvent drum,6,1480.42
+3244,05/23/2026,Midland Solvents,respirator cartridges,35,74.26
+3245,05/24/2026,Midland Solvents,tank additive,35,246.0
+3246,05/25/2026,Corner Hardware,nitrile gloves L,43,1490.38
+3247,05/26/2026,Corner Hardware,"dry film, 1 gal",29,31.05
+3248,05/27/2026,Bright Coat Supply,spray tips 0.6,27,1828.97
+3249,05/28/2026,Tape and More,"cartons, large",44,2086.26
+3250,05/29/2026,Allied Abrasive,lint free wipes,31,91.36
+3251,05/30/2026,Corner Hardware,kraft paper,32,93.79
+3252,05/31/2026,Tape and More,"primer, chromate, 5 gal",50,1757.42
+3253,06/01/2026,Allied Abrasive,"primer, chromate, 5 gal",43,1218.21
+3254,06/02/2026,Bright Coat Supply,label stock,8,263.19
+3255,06/03/2026,Tape and More,desiccant,23,1018.46
+3256,06/04/2026,Tape and More,masking tape 2 in,5,178.61
+3257,06/05/2026,Midland Solvents,respirator cartridges,46,1184.3
+3258,06/06/2026,Corner Hardware,booth filters,16,1023.2
+3259,06/07/2026,Tape and More,solvent drum,48,1022.03
+3260,06/08/2026,Allied Abrasive,solvent drum,3,56.22
+3261,06/09/2026,Bright Coat Supply,"dry film, 1 gal",45,809.93
+3262,06/10/2026,Grangeville Safety,shipping foam,55,522.35
+3263,06/10/2026,Tape and More,label stock,26,1290.31
+3264,06/11/2026,Grangeville Safety,"dry film, 1 gal",26,2217.32
+3265,06/12/2026,Midland Solvents,tamper seals,53,2317.26
+3266,06/13/2026,Tape and More,kraft paper,28,1672.56
+3267,06/14/2026,Bright Coat Supply,"primer, chromate, 5 gal",36,990.51
+3268,06/15/2026,Grangeville Safety,respirator cartridges,2,697.39
+3269,06/16/2026,Corner Hardware,nitrile gloves M,12,1262.17
+3270,06/17/2026,Grangeville Safety,"primer, chromate, 5 gal",45,1261.99
+3271,06/18/2026,Midland Solvents,"primer, chrome-free, 5 gal",24,298.89
+3272,06/19/2026,Allied Abrasive,shipping foam,40,677.59
+3273,06/20/2026,Corner Hardware,"cartons, small",30,102.19
+3274,06/21/2026,Corner Hardware,kraft paper,50,1512.0
+3275,06/22/2026,Corner Hardware,masking tape 1 in,36,563.02
+3276,06/23/2026,Bright Coat Supply,silicone plugs,20,2133.09
+3277,06/24/2026,Midland Solvents,tank additive,26,1198.99
+3278,06/25/2026,Allied Abrasive,nitrile gloves L,16,771.59
+3279,06/26/2026,Tape and More,nitrile gloves L,25,2333.05
+3280,06/27/2026,Allied Abrasive,nitrile gloves L,36,1705.77
+3281,06/28/2026,Tape and More,label stock,4,2329.43
+3282,06/29/2026,Midland Solvents,booth filters,41,469.77
+3283,06/30/2026,Midland Solvents,masking tape 2 in,37,352.8
+3284,07/01/2026,Bright Coat Supply,nitrile gloves L,52,1675.33
+3285,07/02/2026,Corner Hardware,nitrile gloves M,16,1354.15
+3286,07/03/2026,Bright Coat Supply,solvent drum,19,2389.87
+3287,07/04/2026,Tape and More,spray tips 0.6,8,223.05
+3288,07/05/2026,Bright Coat Supply,"cartons, large",14,94.1
+3289,07/06/2026,Grangeville Safety,"primer, chromate, 5 gal",48,2134.07
+3290,07/07/2026,Bright Coat Supply,masking tape 2 in,20,1706.17
+3291,07/07/2026,Bright Coat Supply,silicone plugs,34,237.36
+3292,07/08/2026,Corner Hardware,respirator cartridges,48,2022.87
+3293,07/09/2026,Allied Abrasive,kraft paper,4,1657.94
+3294,07/10/2026,Midland Solvents,solvent drum,2,1762.04
+3295,07/11/2026,Corner Hardware,desiccant,18,1873.47
+3296,07/12/2026,Tape and More,rinse salts,50,1380.27
+3297,07/13/2026,Midland Solvents,silicone plugs,34,2294.63
+3298,07/14/2026,Tape and More,rinse salts,18,1380.15
+3299,07/15/2026,Corner Hardware,kraft paper,40,1300.46
+3300,07/16/2026,Grangeville Safety,booth filters,47,1112.54
+3301,07/17/2026,Corner Hardware,nitrile gloves L,4,1622.46
+3302,07/18/2026,Corner Hardware,tamper seals,53,741.86
+3303,07/19/2026,Allied Abrasive,solvent drum,37,141.18
+3304,07/20/2026,Allied Abrasive,film adhesive roll,21,1787.37
+3305,07/21/2026,Grangeville Safety,kraft paper,9,263.15
+3306,07/22/2026,Grangeville Safety,spray tips 0.6,5,2336.43
+3307,07/23/2026,Midland Solvents,spray tips 0.6,31,576.56
+3308,07/24/2026,Corner Hardware,"cartons, large",10,2365.32
+3309,07/25/2026,Midland Solvents,spray tips 0.6,42,747.63
+3310,07/26/2026,Tape and More,spray tips 0.4,26,1366.29
+3311,07/27/2026,Tape and More,respirator cartridges,46,948.55
+3312,07/28/2026,Bright Coat Supply,shipping foam,59,171.38
+3313,07/29/2026,Grangeville Safety,shipping foam,39,1737.62
+3314,07/30/2026,Tape and More,spray tips 0.4,4,1715.48
+3315,07/31/2026,Allied Abrasive,masking tape 1 in,39,29.36
+3316,08/01/2026,Corner Hardware,rinse salts,50,434.03
+3317,08/02/2026,Tape and More,lint free wipes,24,1159.17
+3318,08/02/2026,Allied Abrasive,masking tape 2 in,55,1143.93
+3319,08/03/2026,Grangeville Safety,desiccant,48,1269.72
+3320,08/04/2026,Tape and More,respirator cartridges,26,1996.44
+3321,08/05/2026,Allied Abrasive,masking tape 2 in,17,1094.4
+3322,08/06/2026,Corner Hardware,respirator cartridges,36,299.18
+3323,08/07/2026,Bright Coat Supply,spray tips 0.6,12,1447.15
+3324,08/08/2026,Grangeville Safety,rinse salts,48,2298.06
+3325,08/09/2026,Midland Solvents,spray tips 0.4,49,1590.58
+3326,08/10/2026,Grangeville Safety,spray tips 0.6,55,1854.7
+3327,08/11/2026,Midland Solvents,"dry film, 1 gal",8,643.33
+3328,08/12/2026,Corner Hardware,nitrile gloves M,41,1776.72
+3329,08/13/2026,Midland Solvents,tamper seals,41,203.81
+3330,08/14/2026,Allied Abrasive,silicone plugs,3,1527.68
+3331,08/15/2026,Midland Solvents,label stock,37,1702.79
+3332,08/16/2026,Bright Coat Supply,desiccant,30,132.67
+3333,08/17/2026,Bright Coat Supply,"primer, chromate, 5 gal",28,1641.27
+3334,08/18/2026,Tape and More,solvent drum,2,1383.24
+3335,08/19/2026,Allied Abrasive,masking tape 2 in,43,123.17
+3336,08/20/2026,Allied Abrasive,"primer, chrome-free, 5 gal",1,36.25
+3337,08/21/2026,Corner Hardware,silicone plugs,23,2074.22
+3338,08/22/2026,Corner Hardware,nitrile gloves M,15,1646.1
+3339,08/23/2026,Grangeville Safety,nitrile gloves M,32,268.46
+3340,08/24/2026,Allied Abrasive,booth filters,42,2397.24
+3341,08/25/2026,Grangeville Safety,"primer, chrome-free, 5 gal",34,469.81
+3342,08/26/2026,Tape and More,nitrile gloves L,35,2012.13
+3343,08/27/2026,Corner Hardware,nitrile gloves M,42,357.0
+3344,08/28/2026,Grangeville Safety,label stock,17,1474.46
+3345,08/28/2026,Bright Coat Supply,nitrile gloves L,44,1739.31
+3346,08/29/2026,Tape and More,spray tips 0.4,53,1276.34
+3347,08/30/2026,Allied Abrasive,spray tips 0.4,10,1821.92
+3348,08/31/2026,Allied Abrasive,respirator cartridges,12,2259.74
+3349,09/01/2026,Tape and More,solvent drum,12,1137.36
+3350,09/02/2026,Bright Coat Supply,label stock,18,657.61
+3351,09/03/2026,Midland Solvents,masking tape 2 in,24,1485.26
+3352,09/04/2026,Midland Solvents,"primer, chromate, 5 gal",46,1372.77
+3353,09/05/2026,Grangeville Safety,masking tape 1 in,21,1903.68
+3354,09/06/2026,Allied Abrasive,respirator cartridges,58,1404.59
+3355,09/07/2026,Tape and More,respirator cartridges,4,1140.69
+3356,09/08/2026,Allied Abrasive,respirator cartridges,41,1548.85
+3357,09/09/2026,Corner Hardware,solvent drum,59,1768.95
+3358,09/10/2026,Corner Hardware,spray tips 0.4,20,2127.81
+3359,09/11/2026,Grangeville Safety,tamper seals,32,2234.53
+3360,09/12/2026,Allied Abrasive,tamper seals,57,2005.04
+3361,09/13/2026,Corner Hardware,nitrile gloves L,59,2060.0
+3362,09/14/2026,Bright Coat Supply,kraft paper,35,636.42
+3363,09/15/2026,Allied Abrasive,tamper seals,28,1727.82
+3364,09/16/2026,Bright Coat Supply,desiccant,4,1243.07
+3365,09/17/2026,Bright Coat Supply,tank additive,15,1055.53
+3366,09/18/2026,Grangeville Safety,label stock,45,2178.29
+3367,09/19/2026,Corner Hardware,nitrile gloves L,15,1840.17
+3368,09/20/2026,Allied Abrasive,film adhesive roll,57,270.61
+3369,09/21/2026,Corner Hardware,solvent drum,51,1971.82
+3370,09/22/2026,Allied Abrasive,rinse salts,39,1661.63
+3371,09/23/2026,Bright Coat Supply,"primer, chrome-free, 5 gal",5,1342.14
+3372,09/23/2026,Corner Hardware,"primer, chrome-free, 5 gal",10,243.22
+3373,09/24/2026,Tape and More,spray tips 0.4,38,241.0
+3374,09/25/2026,Tape and More,"cartons, small",34,1518.15
+3375,09/26/2026,Grangeville Safety,respirator cartridges,35,1062.73
+3376,09/27/2026,Grangeville Safety,tamper seals,55,2379.4
+3377,09/28/2026,Tape and More,spray tips 0.6,11,1785.03
+3378,09/29/2026,Bright Coat Supply,tamper seals,15,1463.07
+3379,09/30/2026,Tape and More,"dry film, 1 gal",33,258.44
+3380,10/01/2026,Allied Abrasive,nitrile gloves L,53,2148.29
+3381,10/02/2026,Midland Solvents,tamper seals,42,131.22
+3382,10/03/2026,Corner Hardware,lint free wipes,58,1889.51
+3383,10/04/2026,Tape and More,kraft paper,47,420.02
+3384,10/05/2026,Allied Abrasive,spray tips 0.4,47,1714.36
+3385,10/06/2026,Bright Coat Supply,nitrile gloves L,13,2180.27
+3386,10/07/2026,Midland Solvents,tamper seals,28,882.07
+3387,10/08/2026,Bright Coat Supply,booth filters,32,2174.06
+3388,10/09/2026,Tape and More,lint free wipes,15,354.97
+3389,10/10/2026,Bright Coat Supply,spray tips 0.6,37,208.61
+3390,10/11/2026,Grangeville Safety,masking tape 2 in,53,1947.28
+3391,10/12/2026,Grangeville Safety,kraft paper,10,2129.12
+3392,10/13/2026,Grangeville Safety,nitrile gloves L,9,1934.88
+3393,10/14/2026,Allied Abrasive,label stock,49,103.32
+3394,10/15/2026,Midland Solvents,silicone plugs,12,861.14
+3395,10/16/2026,Allied Abrasive,masking tape 2 in,3,1486.91
+3396,10/17/2026,Corner Hardware,lint free wipes,51,2244.93
+3397,10/18/2026,Allied Abrasive,shipping foam,37,1746.21
+3398,10/19/2026,Allied Abrasive,nitrile gloves M,30,1645.95
+3399,10/19/2026,Tape and More,silicone plugs,31,120.22
+3400,10/20/2026,Corner Hardware,"cartons, large",34,2258.32
+3401,10/21/2026,Grangeville Safety,desiccant,40,1906.08
+3402,10/22/2026,Grangeville Safety,kraft paper,54,1779.12
+3403,10/23/2026,Corner Hardware,shipping foam,10,2150.08
+3404,10/24/2026,Midland Solvents,"cartons, large",23,945.13
+3405,10/25/2026,Midland Solvents,masking tape 1 in,4,625.13
+3406,10/26/2026,Midland Solvents,booth filters,17,2020.06
+3407,10/27/2026,Grangeville Safety,respirator cartridges,36,54.15
+3408,10/28/2026,Midland Solvents,tamper seals,31,2345.66
+3409,10/29/2026,Corner Hardware,booth filters,55,70.01
+3410,10/30/2026,Grangeville Safety,masking tape 2 in,13,1630.32
+3411,10/31/2026,Bright Coat Supply,lint free wipes,37,2158.92
+3412,11/01/2026,Grangeville Safety,label stock,26,151.34
+3413,11/02/2026,Tape and More,nitrile gloves M,47,932.43
+3414,11/03/2026,Bright Coat Supply,masking tape 1 in,22,446.25
+3415,11/04/2026,Allied Abrasive,nitrile gloves M,32,546.54
+3416,11/05/2026,Grangeville Safety,label stock,52,1894.65
+3417,11/06/2026,Midland Solvents,film adhesive roll,38,1455.45
+3418,11/07/2026,Corner Hardware,"dry film, 1 gal",13,915.03
+3419,11/08/2026,Bright Coat Supply,spray tips 0.6,6,2309.91
+3420,11/09/2026,Bright Coat Supply,spray tips 0.6,49,1438.66
+3421,11/10/2026,Grangeville Safety,tamper seals,52,1735.77
+3422,11/11/2026,Allied Abrasive,shipping foam,30,355.65
+3423,11/12/2026,Allied Abrasive,spray tips 0.4,9,659.26
+3424,11/13/2026,Corner Hardware,shipping foam,53,1827.01
+3425,11/14/2026,Grangeville Safety,nitrile gloves M,51,1921.29
+3426,11/14/2026,Bright Coat Supply,shipping foam,48,518.58
+3427,11/15/2026,Midland Solvents,shipping foam,39,1123.19
+3428,11/16/2026,Bright Coat Supply,spray tips 0.4,13,1781.18
+3429,11/17/2026,Tape and More,"primer, chrome-free, 5 gal",8,2340.24
+3430,11/18/2026,Midland Solvents,desiccant,59,1772.41
+3431,11/19/2026,Grangeville Safety,film adhesive roll,22,2291.14
+3432,11/20/2026,Bright Coat Supply,lint free wipes,36,430.09
+3433,11/21/2026,Bright Coat Supply,desiccant,28,982.78
+3434,11/22/2026,Bright Coat Supply,shipping foam,28,107.0
+3435,11/23/2026,Bright Coat Supply,"primer, chromate, 5 gal",41,1707.91
+3436,11/24/2026,Bright Coat Supply,solvent drum,57,447.88
+3437,11/25/2026,Midland Solvents,spray tips 0.4,8,1024.99
+3438,11/26/2026,Bright Coat Supply,tank additive,15,2204.84
+3439,11/27/2026,Corner Hardware,label stock,54,1744.48
+3440,11/28/2026,Grangeville Safety,nitrile gloves M,41,1395.08
+3441,11/29/2026,Grangeville Safety,"cartons, large",51,1579.09
+3442,11/30/2026,Grangeville Safety,"cartons, large",11,1546.92
+3443,12/01/2026,Grangeville Safety,"cartons, large",26,832.46
+3444,12/02/2026,Tape and More,spray tips 0.6,53,2008.1
+3445,12/03/2026,Tape and More,spray tips 0.4,41,1290.45
+3446,12/04/2026,Midland Solvents,silicone plugs,13,2077.62
+3447,12/05/2026,Midland Solvents,solvent drum,59,1265.0
+3448,12/06/2026,Corner Hardware,spray tips 0.6,49,2273.95
+3449,12/07/2026,Midland Solvents,shipping foam,57,479.52
+3450,12/08/2026,Corner Hardware,lint free wipes,22,834.17
+3451,12/09/2026,Allied Abrasive,desiccant,31,1210.22
+3452,12/10/2026,Allied Abrasive,"primer, chrome-free, 5 gal",22,1293.36
+3453,12/10/2026,Corner Hardware,rinse salts,42,2150.58
+3454,12/11/2026,Tape and More,"cartons, small",32,2388.18
+3455,12/12/2026,Allied Abrasive,"primer, chrome-free, 5 gal",3,1085.61
+3456,12/13/2026,Midland Solvents,desiccant,23,1009.06
+3457,12/14/2026,Allied Abrasive,nitrile gloves L,56,1580.31
+3458,12/15/2026,Grangeville Safety,spray tips 0.4,24,587.44
+3459,12/16/2026,Midland Solvents,shipping foam,3,927.41
+3460,12/17/2026,Tape and More,label stock,18,249.67
+3461,12/18/2026,Allied Abrasive,spray tips 0.6,55,1588.41
+3462,12/19/2026,Midland Solvents,tamper seals,30,97.48
+3463,12/20/2026,Grangeville Safety,spray tips 0.6,42,772.71
+3464,12/21/2026,Tape and More,"dry film, 1 gal",18,908.19
+3465,12/22/2026,Bright Coat Supply,masking tape 2 in,45,289.17
+3466,12/23/2026,Midland Solvents,solvent drum,9,2310.04
+3467,12/24/2026,Grangeville Safety,label stock,51,609.49
+3468,12/25/2026,Corner Hardware,"primer, chrome-free, 5 gal",21,965.84
+3469,12/26/2026,Grangeville Safety,"cartons, small",56,418.17
+3470,12/27/2026,Bright Coat Supply,tank additive,42,906.59
+3471,12/28/2026,Corner Hardware,"dry film, 1 gal",20,606.95
+3472,12/29/2026,Allied Abrasive,"cartons, large",3,2316.38
+3473,12/30/2026,Grangeville Safety,tamper seals,45,58.14
+3474,12/31/2026,Tape and More,tamper seals,42,1709.16
+3475,01/01/2027,Corner Hardware,tank additive,27,2114.83
+3476,01/02/2027,Bright Coat Supply,desiccant,18,1590.17
+3477,01/03/2027,Bright Coat Supply,desiccant,7,608.15
+3478,01/04/2027,Allied Abrasive,lint free wipes,53,749.45
+3479,01/05/2027,Corner Hardware,film adhesive roll,14,348.14

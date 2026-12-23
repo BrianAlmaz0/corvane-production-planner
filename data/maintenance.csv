@@ -1,0 +1,431 @@
+wo,opened,asset,description,type,hours,closed_by
+5200,01/05/2026 10:15 AM,forklift 2,grease,routine,2,
+5201,01/05/2026 11:00 AM,break room,noise,request,1.5,
+5202,01/07/2026 04:00 PM,B1,check gauge,routine,1.5,
+5203,01/08/2026 10:15 AM,I1,swap filter,routine,0.5,rtavares
+5204,01/10/2026 05:15 AM,B1,door sticking,routine,2,contractor
+5205,01/11/2026 02:45 AM,forklift 1,inspect,routine,1,jnovak
+5206,01/11/2026 07:30 AM,compressor,inspect,routine,0.5,
+5207,01/12/2026 01:30 AM,forklift 2,replace belt,routine,0.5,
+5208,01/12/2026 10:30 AM,P1,swap filter,routine,0.5,contractor
+5209,01/12/2026 11:00 PM,P2,tighten guard,routine,0.5,rtavares
+5210,01/13/2026 07:15 AM,P2,check gauge,request,0.25,contractor
+5211,01/13/2026 07:15 PM,I2,inspect,request,0.5,contractor
+5212,01/13/2026 10:45 PM,B1,noise,routine,2,contractor
+5213,01/14/2026 10:45 PM,P1,inspect,routine,1,
+5214,01/15/2026 10:15 AM,forklift 2,lubricate,routine,0.5,jnovak
+5215,01/15/2026 07:30 PM,B3,light out,routine,0.5,rtavares
+5216,01/16/2026 01:00 AM,roof,grease,routine,0.5,jnovak
+5217,01/16/2026 06:30 AM,I1,grease,routine,2,jnovak
+5218,01/17/2026 05:30 AM,P3,swap filter,routine,0.5,jnovak
+5219,01/17/2026 07:00 AM,roof,inspect,routine,0.5,rtavares
+5220,01/18/2026 07:00 PM,forklift 2,grease,routine,1.5,rtavares
+5221,01/19/2026 08:15 PM,B1,noise,routine,2,contractor
+5222,01/19/2026 08:15 PM,B1,inspect,routine,1,
+5223,01/21/2026 11:30 PM,P1,leak,routine,1,rtavares
+5224,01/22/2026 05:45 AM,B2,door sticking,request,0.25,
+5225,01/22/2026 07:00 AM,B1,gun pump,breakdown,6.0,contractor
+5226,01/22/2026 01:45 PM,office,tighten guard,routine,0.5,
+5227,01/23/2026 09:45 AM,B1,replace belt,routine,1,contractor
+5228,01/23/2026 07:30 PM,P1,light out,request,0.5,
+5229,01/24/2026 06:30 AM,compressor,noise,request,0.5,contractor
+5230,01/24/2026 08:00 AM,B1,tighten guard,routine,0.5,contractor
+5231,01/24/2026 04:45 PM,forklift 1,lubricate,routine,0.5,
+5232,01/25/2026 04:15 AM,dock 3,tighten guard,routine,2,rtavares
+5233,01/26/2026 06:00 PM,P2,inspect,routine,0.25,rtavares
+5234,01/26/2026 11:30 PM,B2,tighten guard,routine,0.5,
+5235,01/27/2026 03:45 AM,I1,tighten guard,request,0.5,
+5236,01/27/2026 12:45 PM,forklift 2,swap filter,routine,0.25,
+5237,01/27/2026 02:30 PM,P1,leak,request,0.25,contractor
+5238,01/28/2026 01:00 AM,B2,check gauge,routine,1.5,jnovak
+5239,01/28/2026 02:15 AM,dock 3,lubricate,routine,1,rtavares
+5240,01/28/2026 12:30 PM,dock 3,noise,routine,1.5,contractor
+5241,01/29/2026 07:45 AM,I2,check gauge,request,1.5,contractor
+5242,01/29/2026 08:30 AM,B2,grease,routine,2,
+5243,01/29/2026 04:30 PM,I1,lubricate,request,1.5,
+5244,01/31/2026 10:45 AM,I1,leak,request,1,
+5245,02/01/2026 01:30 AM,I2,noise,request,0.25,
+5246,02/01/2026 02:00 AM,break room,replace belt,routine,1,jnovak
+5247,02/01/2026 09:00 PM,forklift 1,grease,request,1.5,jnovak
+5248,02/02/2026 09:30 AM,forklift 1,leak,routine,0.5,jnovak
+5249,02/03/2026 11:30 PM,P3,grease,routine,0.5,jnovak
+5250,02/05/2026 03:15 AM,P3,lubricate,request,2,rtavares
+5251,02/05/2026 07:45 AM,forklift 1,light out,routine,1,jnovak
+5252,02/05/2026 08:15 PM,B3,lubricate,routine,0.25,
+5253,02/06/2026 11:00 AM,B2,grease,routine,0.25,
+5254,02/07/2026 06:00 AM,roof,noise,request,1,
+5255,02/08/2026 02:15 PM,I2,grease,routine,0.5,
+5256,02/09/2026 07:15 AM,dock 3,swap filter,request,0.5,jnovak
+5257,02/09/2026 03:15 PM,break room,door sticking,routine,0.25,rtavares
+5258,02/09/2026 04:15 PM,B3,inspect,routine,0.5,
+5259,02/10/2026 05:45 AM,roof,grease,routine,0.25,rtavares
+5260,02/11/2026 09:00 AM,P3,rinse valve,breakdown,5.0,contractor
+5261,02/11/2026 10:15 AM,B1,check gauge,routine,0.25,rtavares
+5262,02/11/2026 02:45 PM,P2,tighten guard,routine,0.25,rtavares
+5263,02/12/2026 08:00 PM,roof,inspect,routine,1,jnovak
+5264,02/13/2026 06:30 PM,B2,swap filter,routine,0.5,rtavares
+5265,02/13/2026 07:30 PM,forklift 1,lubricate,routine,1,
+5266,02/14/2026 04:45 AM,P3,swap filter,routine,0.25,jnovak
+5267,02/14/2026 10:30 PM,B1,inspect,routine,0.5,rtavares
+5268,02/17/2026 08:30 PM,P1,leak,request,1.5,jnovak
+5269,02/19/2026 02:15 AM,I1,grease,routine,1,rtavares
+5270,02/19/2026 06:45 AM,forklift 2,light out,routine,2,jnovak
+5271,02/19/2026 11:30 AM,dock 3,lubricate,request,0.5,
+5272,02/19/2026 10:00 PM,P3,tighten guard,routine,2,contractor
+5273,02/20/2026 12:45 PM,I2,leak,routine,0.5,rtavares
+5274,02/20/2026 01:45 PM,P3,replace belt,routine,1.5,rtavares
+5275,02/20/2026 09:00 PM,forklift 1,swap filter,request,0.5,contractor
+5276,02/21/2026 12:30 AM,forklift 2,swap filter,request,0.5,
+5277,02/21/2026 03:15 AM,break room,noise,routine,1.5,contractor
+5278,02/21/2026 08:00 AM,compressor,door sticking,routine,0.5,contractor
+5279,02/23/2026 12:45 AM,dock 3,lubricate,routine,0.5,
+5280,02/23/2026 05:15 AM,forklift 2,swap filter,routine,0.25,contractor
+5281,02/27/2026 07:15 AM,I2,noise,request,0.5,
+5282,03/01/2026 09:30 AM,forklift 2,noise,routine,2,jnovak
+5283,03/02/2026 04:15 AM,P1,check gauge,routine,0.5,contractor
+5284,03/02/2026 03:45 PM,B1,noise,request,0.25,rtavares
+5285,03/02/2026 11:15 PM,forklift 1,inspect,routine,1,rtavares
+5286,03/03/2026 07:45 PM,break room,swap filter,routine,1.5,rtavares
+5287,03/04/2026 06:00 AM,I2,scale calibration,planned,4.0,
+5288,03/05/2026 02:15 AM,P2,door sticking,routine,1,jnovak
+5289,03/07/2026 12:45 AM,break room,check gauge,request,1.5,
+5290,03/07/2026 01:00 AM,P3,noise,routine,0.25,
+5291,03/07/2026 02:30 AM,B2,door sticking,routine,0.5,jnovak
+5292,03/07/2026 04:30 AM,break room,grease,routine,0.5,jnovak
+5293,03/08/2026 05:45 PM,P3,replace belt,routine,0.25,contractor
+5294,03/08/2026 06:00 PM,dock 3,light out,routine,0.5,jnovak
+5295,03/09/2026 12:45 AM,roof,tighten guard,routine,1,contractor
+5296,03/10/2026 12:45 AM,P1,inspect,routine,0.25,
+5297,03/10/2026 03:15 PM,office,noise,routine,1.5,contractor
+5298,03/11/2026 10:00 PM,dock 3,noise,routine,0.5,rtavares
+5299,03/13/2026 10:45 PM,I1,tighten guard,routine,0.5,jnovak
+5300,03/16/2026 01:30 AM,P1,leak,routine,0.25,rtavares
+5301,03/16/2026 02:00 PM,dock 3,light out,routine,0.5,contractor
+5302,03/17/2026 01:00 PM,B3,press heater,breakdown,7.0,jnovak
+5303,03/17/2026 07:45 PM,office,light out,routine,1,
+5304,03/17/2026 08:00 PM,forklift 2,grease,routine,1.5,jnovak
+5305,03/22/2026 10:30 AM,P3,leak,routine,0.25,
+5306,03/23/2026 12:00 AM,forklift 2,noise,request,1.5,contractor
+5307,03/23/2026 10:00 AM,I1,check gauge,request,1,jnovak
+5308,03/23/2026 10:45 AM,forklift 2,light out,routine,0.5,
+5309,03/23/2026 03:00 PM,I1,check gauge,routine,0.5,
+5310,03/23/2026 08:45 PM,break room,leak,request,0.25,jnovak
+5311,03/24/2026 11:45 AM,I2,swap filter,routine,0.5,jnovak
+5312,03/25/2026 06:45 AM,forklift 2,leak,request,1.5,rtavares
+5313,03/25/2026 07:45 AM,B1,inspect,routine,1.5,jnovak
+5314,03/25/2026 03:30 PM,compressor,noise,routine,2,jnovak
+5315,03/26/2026 12:00 PM,roof,light out,routine,2,contractor
+5316,03/26/2026 05:45 PM,B2,check gauge,routine,2,rtavares
+5317,03/28/2026 03:15 AM,compressor,noise,routine,1.5,rtavares
+5318,03/28/2026 08:15 PM,B3,door sticking,routine,2,jnovak
+5319,03/29/2026 08:45 PM,compressor,swap filter,routine,0.5,jnovak
+5320,03/30/2026 07:15 AM,P3,replace belt,routine,0.5,
+5321,03/30/2026 10:15 AM,P2,swap filter,routine,0.5,contractor
+5322,03/30/2026 11:45 AM,forklift 1,door sticking,routine,0.25,
+5323,03/30/2026 09:00 PM,forklift 2,leak,routine,0.25,jnovak
+5324,04/02/2026 04:15 AM,roof,grease,routine,0.25,jnovak
+5325,04/05/2026 01:45 AM,forklift 2,leak,routine,2,contractor
+5326,04/05/2026 06:15 AM,roof,door sticking,request,1.5,contractor
+5327,04/05/2026 10:15 AM,forklift 2,swap filter,routine,0.25,rtavares
+5328,04/05/2026 06:30 PM,forklift 1,noise,routine,0.5,contractor
+5329,04/07/2026 03:15 AM,P1,tighten guard,request,1.5,
+5330,04/07/2026 07:45 AM,B1,leak,routine,0.5,jnovak
+5331,04/07/2026 09:30 AM,I1,door sticking,routine,1,contractor
+5332,04/07/2026 05:30 PM,B1,light out,request,2,contractor
+5333,04/08/2026 08:00 AM,P1,agitator seal,breakdown,9.0,contractor
+5334,04/09/2026 03:15 AM,dock 3,door sticking,routine,1.5,jnovak
+5335,04/09/2026 02:30 PM,roof,swap filter,routine,1,
+5336,04/14/2026 08:15 AM,office,lubricate,request,2,jnovak
+5337,04/14/2026 11:45 PM,compressor,inspect,request,0.5,rtavares
+5338,04/17/2026 08:15 PM,forklift 2,swap filter,routine,1,contractor
+5339,04/17/2026 10:15 PM,P1,light out,routine,1,jnovak
+5340,04/18/2026 06:30 PM,dock 3,swap filter,routine,2,contractor
+5341,04/18/2026 06:45 PM,B1,replace belt,routine,0.5,
+5342,04/19/2026 06:30 AM,B2,grease,routine,0.5,
+5343,04/20/2026 07:00 PM,P3,leak,routine,1,rtavares
+5344,04/21/2026 10:45 AM,break room,noise,request,0.5,contractor
+5345,04/24/2026 03:15 PM,P1,tighten guard,routine,0.5,
+5346,04/25/2026 04:00 AM,compressor,leak,routine,1.5,jnovak
+5347,04/25/2026 08:30 PM,B2,noise,routine,0.5,contractor
+5348,04/29/2026 05:00 AM,B1,swap filter,routine,1.5,contractor
+5349,04/29/2026 11:15 AM,dock 3,swap filter,routine,0.5,jnovak
+5350,04/30/2026 01:00 AM,forklift 2,leak,routine,0.5,jnovak
+5351,05/02/2026 09:15 AM,dock 3,check gauge,routine,1,contractor
+5352,05/02/2026 12:45 PM,B3,tighten guard,request,2,jnovak
+5353,05/02/2026 06:15 PM,dock 3,door sticking,routine,1,jnovak
+5354,05/03/2026 11:00 AM,break room,check gauge,routine,0.5,contractor
+5355,05/04/2026 02:30 PM,B1,replace belt,routine,0.5,contractor
+5356,05/06/2026 07:45 AM,roof,noise,routine,1,contractor
+5357,05/06/2026 10:00 AM,B2,compressor trip,breakdown,5.0,jnovak
+5358,05/08/2026 08:30 AM,break room,door sticking,routine,1.5,rtavares
+5359,05/09/2026 09:15 AM,B2,door sticking,request,1.5,
+5360,05/11/2026 03:15 AM,P2,tighten guard,routine,0.25,jnovak
+5361,05/12/2026 07:00 AM,P3,inspect,request,0.5,contractor
+5362,05/13/2026 12:15 AM,B1,door sticking,routine,1,contractor
+5363,05/13/2026 08:00 AM,office,swap filter,request,2,
+5364,05/13/2026 10:15 PM,B2,check gauge,routine,0.5,jnovak
+5365,05/15/2026 09:30 PM,forklift 2,swap filter,routine,1,jnovak
+5366,05/16/2026 08:15 PM,B3,replace belt,request,0.25,
+5367,05/17/2026 10:30 AM,B2,door sticking,routine,1,contractor
+5368,05/17/2026 08:30 PM,I2,inspect,request,1,
+5369,05/18/2026 06:45 PM,I1,grease,routine,1.5,
+5370,05/20/2026 01:45 AM,forklift 1,door sticking,routine,1.5,
+5371,05/20/2026 06:00 AM,B1,filter change,planned,5.0,rtavares
+5372,05/20/2026 01:30 PM,compressor,leak,routine,0.5,contractor
+5373,05/21/2026 05:15 AM,forklift 1,lubricate,routine,2,contractor
+5374,05/21/2026 04:30 PM,compressor,leak,routine,0.5,rtavares
+5375,05/22/2026 07:30 PM,P1,replace belt,routine,0.5,
+5376,05/23/2026 02:15 PM,compressor,swap filter,routine,0.5,
+5377,05/23/2026 05:45 PM,B2,replace belt,routine,0.25,contractor
+5378,05/25/2026 07:45 PM,P3,light out,routine,1.5,contractor
+5379,05/26/2026 01:00 AM,B2,leak,routine,0.5,rtavares
+5380,05/27/2026 03:30 AM,forklift 2,noise,routine,1,
+5381,05/27/2026 05:45 AM,forklift 1,noise,routine,2,jnovak
+5382,05/29/2026 01:15 AM,compressor,check gauge,routine,1.5,jnovak
+5383,05/29/2026 08:45 AM,I1,replace belt,request,2,jnovak
+5384,06/03/2026 02:30 PM,I2,light out,request,0.5,rtavares
+5385,06/04/2026 07:30 AM,compressor,check gauge,request,0.25,contractor
+5386,06/07/2026 12:45 AM,forklift 2,inspect,routine,2,rtavares
+5387,06/07/2026 10:45 AM,B3,swap filter,request,0.5,jnovak
+5388,06/09/2026 11:15 AM,P2,door sticking,routine,0.25,rtavares
+5389,06/11/2026 04:45 PM,dock 3,swap filter,routine,0.5,rtavares
+5390,06/12/2026 11:15 AM,P3,door sticking,request,2,
+5391,06/14/2026 09:30 AM,B1,replace belt,routine,0.5,rtavares
+5392,06/14/2026 10:45 AM,P1,lubricate,routine,0.25,contractor
+5393,06/15/2026 09:45 AM,compressor,light out,routine,0.5,jnovak
+5394,06/16/2026 12:00 PM,P2,level sensor,breakdown,8.0,
+5395,06/18/2026 03:15 PM,P1,replace belt,routine,0.5,
+5396,06/19/2026 02:30 PM,B1,inspect,request,1.5,rtavares
+5397,06/20/2026 12:15 AM,P2,light out,routine,1.5,rtavares
+5398,06/20/2026 08:00 AM,I1,swap filter,routine,1.5,
+5399,06/21/2026 01:00 AM,dock 3,replace belt,request,1,contractor
+5400,06/21/2026 05:30 AM,B2,check gauge,routine,2,contractor
+5401,06/22/2026 08:45 AM,B3,tighten guard,routine,1.5,contractor
+5402,06/23/2026 10:15 AM,break room,tighten guard,routine,0.5,contractor
+5403,06/23/2026 12:30 PM,dock 3,noise,routine,0.5,jnovak
+5404,06/23/2026 11:45 PM,B1,replace belt,request,0.25,rtavares
+5405,06/23/2026 11:45 PM,roof,door sticking,routine,0.5,contractor
+5406,06/25/2026 06:30 AM,I2,check gauge,routine,0.5,jnovak
+5407,06/25/2026 06:45 AM,P1,leak,routine,0.5,contractor
+5408,06/26/2026 05:30 AM,forklift 2,check gauge,routine,0.25,jnovak
+5409,06/27/2026 09:15 AM,P1,door sticking,routine,1,jnovak
+5410,06/28/2026 07:30 AM,forklift 1,door sticking,routine,0.25,jnovak
+5411,07/03/2026 05:45 AM,dock 3,grease,routine,0.5,
+5412,07/04/2026 08:45 AM,P2,leak,routine,1.5,rtavares
+5413,07/05/2026 11:00 AM,P3,leak,routine,2,rtavares
+5414,07/05/2026 08:15 PM,I2,grease,routine,0.5,contractor
+5415,07/06/2026 03:00 AM,roof,light out,routine,2,rtavares
+5416,07/06/2026 07:45 PM,P3,door sticking,routine,0.25,contractor
+5417,07/08/2026 11:15 AM,dock 3,replace belt,routine,0.25,contractor
+5418,07/09/2026 11:00 AM,P1,inspect,routine,0.25,rtavares
+5419,07/13/2026 05:30 AM,B3,light out,routine,0.5,
+5420,07/14/2026 01:30 AM,roof,tighten guard,routine,1.5,
+5421,07/14/2026 08:30 PM,forklift 2,swap filter,routine,0.5,
+5422,07/15/2026 06:00 AM,I2,scale calibration,planned,4.0,rtavares
+5423,07/17/2026 01:15 AM,forklift 1,inspect,routine,0.5,
+5424,07/18/2026 08:30 AM,P1,replace belt,routine,1,contractor
+5425,07/18/2026 09:30 PM,forklift 2,inspect,request,1,rtavares
+5426,07/22/2026 07:15 AM,B2,leak,routine,1.5,
+5427,07/24/2026 05:45 AM,forklift 2,noise,routine,1.5,contractor
+5428,07/25/2026 04:45 AM,roof,door sticking,routine,2,rtavares
+5429,07/25/2026 12:00 PM,forklift 2,door sticking,routine,1.5,jnovak
+5430,07/25/2026 10:30 PM,break room,replace belt,routine,0.25,contractor
+5431,07/26/2026 10:00 AM,B2,noise,request,0.5,rtavares
+5432,07/27/2026 07:45 AM,forklift 1,noise,request,1.5,jnovak
+5433,07/27/2026 10:00 PM,I1,light out,routine,1,
+5434,07/29/2026 07:00 AM,I1,lamp replacement,breakdown,3.0,rtavares
+5435,07/29/2026 10:00 AM,roof,check gauge,routine,2,contractor
+5436,07/29/2026 11:00 AM,B1,replace belt,routine,1.5,jnovak
+5437,07/29/2026 02:00 PM,B3,tighten guard,routine,0.25,rtavares
+5438,07/29/2026 06:00 PM,compressor,tighten guard,routine,0.5,contractor
+5439,07/31/2026 02:30 AM,P2,noise,routine,0.5,jnovak
+5440,07/31/2026 10:15 AM,compressor,lubricate,request,0.5,rtavares
+5441,07/31/2026 02:45 PM,compressor,leak,request,0.5,rtavares
+5442,08/02/2026 01:15 PM,B1,leak,routine,1.5,contractor
+5443,08/02/2026 08:30 PM,P2,leak,request,2,contractor
+5444,08/02/2026 09:15 PM,B2,check gauge,routine,2,jnovak
+5445,08/03/2026 10:00 PM,I2,replace belt,routine,0.5,rtavares
+5446,08/05/2026 06:45 AM,P3,check gauge,routine,2,contractor
+5447,08/05/2026 10:00 AM,P2,replace belt,request,1,rtavares
+5448,08/06/2026 03:45 PM,P1,swap filter,request,0.5,
+5449,08/07/2026 01:00 AM,B3,inspect,routine,0.5,
+5450,08/07/2026 07:00 AM,forklift 2,swap filter,routine,1.5,jnovak
+5451,08/08/2026 06:45 PM,break room,swap filter,request,1,jnovak
+5452,08/09/2026 04:30 AM,B2,tighten guard,routine,0.25,rtavares
+5453,08/09/2026 01:00 PM,P2,leak,routine,1.5,contractor
+5454,08/09/2026 03:00 PM,B3,light out,request,1.5,
+5455,08/10/2026 06:15 PM,office,check gauge,routine,1.5,contractor
+5456,08/11/2026 02:30 PM,I1,grease,routine,0.25,jnovak
+5457,08/12/2026 09:00 AM,B2,exhaust fan,breakdown,11.0,jnovak
+5458,08/12/2026 03:00 PM,compressor,check gauge,request,2,rtavares
+5459,08/14/2026 03:30 AM,I1,inspect,routine,1,
+5460,08/14/2026 03:00 PM,P1,leak,request,0.5,rtavares
+5461,08/15/2026 10:00 PM,roof,replace belt,routine,1,rtavares
+5462,08/17/2026 02:30 AM,compressor,swap filter,routine,2,rtavares
+5463,08/17/2026 02:00 PM,office,check gauge,routine,0.5,jnovak
+5464,08/18/2026 07:45 AM,B3,light out,request,0.5,jnovak
+5465,08/21/2026 05:45 AM,office,light out,routine,1,contractor
+5466,08/21/2026 10:15 AM,compressor,door sticking,routine,1,jnovak
+5467,08/21/2026 12:30 PM,forklift 2,noise,routine,0.5,
+5468,08/21/2026 05:15 PM,B2,light out,routine,0.5,rtavares
+5469,08/22/2026 10:00 AM,office,replace belt,routine,1.5,contractor
+5470,08/23/2026 01:30 AM,break room,swap filter,routine,2,contractor
+5471,08/23/2026 05:45 AM,forklift 1,grease,routine,1.5,rtavares
+5472,08/24/2026 12:15 AM,break room,inspect,request,0.5,
+5473,08/25/2026 07:15 PM,roof,replace belt,routine,0.5,
+5474,08/26/2026 09:45 AM,dock 3,replace belt,routine,2,contractor
+5475,08/27/2026 04:00 AM,P1,grease,routine,0.5,
+5476,08/30/2026 02:00 PM,I1,inspect,routine,2,
+5477,09/01/2026 04:00 AM,forklift 1,replace belt,routine,1,jnovak
+5478,09/02/2026 04:00 PM,office,leak,routine,0.5,
+5479,09/06/2026 05:30 AM,I2,inspect,routine,0.5,contractor
+5480,09/06/2026 06:30 PM,office,noise,routine,2,rtavares
+5481,09/08/2026 08:30 AM,office,noise,routine,0.5,
+5482,09/09/2026 06:00 AM,P3,tank change out,breakdown,6.0,contractor
+5483,09/10/2026 06:00 AM,B3,light out,routine,1,jnovak
+5484,09/10/2026 06:45 AM,break room,tighten guard,routine,0.25,jnovak
+5485,09/10/2026 09:45 PM,dock 3,door sticking,request,1.5,jnovak
+5486,09/10/2026 09:45 PM,B2,leak,routine,1.5,
+5487,09/11/2026 11:00 AM,compressor,leak,routine,1.5,contractor
+5488,09/12/2026 12:45 AM,P1,noise,routine,0.5,
+5489,09/12/2026 12:45 AM,B3,noise,routine,1,
+5490,09/12/2026 06:45 AM,B3,inspect,request,0.25,contractor
+5491,09/13/2026 04:00 AM,B1,tighten guard,routine,0.25,contractor
+5492,09/14/2026 11:15 AM,I1,leak,request,0.5,jnovak
+5493,09/15/2026 09:15 AM,P3,check gauge,routine,1.5,contractor
+5494,09/15/2026 12:45 PM,P2,noise,request,1.5,contractor
+5495,09/18/2026 02:15 PM,P2,door sticking,routine,1,
+5496,09/22/2026 06:30 AM,dock 3,swap filter,request,0.5,contractor
+5497,09/22/2026 04:45 PM,B1,check gauge,routine,1,contractor
+5498,09/22/2026 09:15 PM,dock 3,door sticking,routine,2,rtavares
+5499,09/25/2026 08:45 AM,B1,noise,routine,1,jnovak
+5500,09/26/2026 04:15 AM,roof,inspect,routine,0.5,rtavares
+5501,09/26/2026 07:30 AM,office,light out,routine,2,jnovak
+5502,09/27/2026 03:30 AM,I2,noise,routine,1.5,
+5503,09/29/2026 10:15 AM,I2,grease,request,1,
+5504,09/29/2026 12:15 PM,P2,noise,routine,0.25,jnovak
+5505,09/30/2026 04:15 PM,dock 3,grease,routine,0.5,contractor
+5506,09/30/2026 08:00 PM,P2,replace belt,request,0.5,
+5507,10/01/2026 08:30 AM,forklift 1,noise,routine,1.5,rtavares
+5508,10/02/2026 12:00 AM,I2,tighten guard,routine,1.5,
+5509,10/02/2026 06:45 AM,compressor,check gauge,routine,2,rtavares
+5510,10/02/2026 09:00 AM,roof,swap filter,routine,0.25,
+5511,10/05/2026 12:45 PM,break room,light out,request,0.5,jnovak
+5512,10/06/2026 02:00 AM,office,tighten guard,routine,0.5,rtavares
+5513,10/06/2026 02:00 PM,dock 3,tighten guard,routine,0.5,rtavares
+5514,10/06/2026 04:45 PM,compressor,door sticking,routine,0.5,rtavares
+5515,10/09/2026 02:00 PM,compressor,inspect,routine,0.25,
+5516,10/09/2026 05:00 PM,P3,noise,routine,1,rtavares
+5517,10/09/2026 07:30 PM,P3,inspect,routine,0.25,jnovak
+5518,10/10/2026 11:30 PM,compressor,leak,routine,0.5,contractor
+5519,10/12/2026 06:00 AM,P3,lubricate,routine,2,contractor
+5520,10/13/2026 09:00 AM,P1,agitator seal,breakdown,7.0,
+5521,10/14/2026 02:45 AM,forklift 2,light out,routine,0.25,rtavares
+5522,10/14/2026 05:15 PM,B3,tighten guard,routine,0.5,contractor
+5523,10/14/2026 06:30 PM,P1,grease,routine,1.5,
+5524,10/15/2026 12:15 AM,compressor,swap filter,request,0.25,contractor
+5525,10/15/2026 01:00 AM,I2,tighten guard,routine,0.25,rtavares
+5526,10/15/2026 01:45 PM,office,lubricate,routine,0.25,jnovak
+5527,10/16/2026 11:30 AM,I2,swap filter,routine,0.5,
+5528,10/16/2026 09:15 PM,B2,leak,request,0.5,rtavares
+5529,10/17/2026 08:45 AM,P2,grease,routine,1.5,
+5530,10/17/2026 09:00 PM,B3,leak,routine,0.5,jnovak
+5531,10/20/2026 09:00 AM,forklift 2,tighten guard,request,0.5,jnovak
+5532,10/22/2026 01:00 AM,B2,noise,routine,1.5,jnovak
+5533,10/24/2026 11:00 AM,P2,inspect,routine,0.25,
+5534,10/25/2026 12:00 PM,break room,tighten guard,routine,0.5,rtavares
+5535,10/26/2026 11:45 AM,forklift 2,check gauge,routine,0.5,
+5536,10/26/2026 02:30 PM,I1,door sticking,routine,0.5,rtavares
+5537,10/27/2026 06:15 PM,I2,check gauge,routine,0.25,jnovak
+5538,10/28/2026 12:45 AM,forklift 2,light out,routine,0.25,
+5539,10/28/2026 06:00 AM,B1,filter change,planned,5.0,jnovak
+5540,10/30/2026 11:30 AM,I2,tighten guard,routine,0.5,jnovak
+5541,10/30/2026 04:30 PM,I2,tighten guard,routine,1,contractor
+5542,11/01/2026 03:30 PM,I1,inspect,routine,0.25,contractor
+5543,11/01/2026 08:00 PM,dock 3,check gauge,routine,0.5,rtavares
+5544,11/01/2026 09:30 PM,compressor,tighten guard,routine,0.5,jnovak
+5545,11/03/2026 01:45 AM,P2,door sticking,routine,2,
+5546,11/03/2026 09:00 PM,forklift 2,leak,request,2,contractor
+5547,11/06/2026 07:15 AM,office,replace belt,request,0.5,jnovak
+5548,11/07/2026 09:15 PM,P1,replace belt,routine,1.5,
+5549,11/08/2026 01:15 PM,B2,replace belt,routine,1,contractor
+5550,11/09/2026 05:00 AM,office,inspect,request,2,
+5551,11/10/2026 01:00 PM,B2,exhaust fan,breakdown,9.0,jnovak
+5552,11/11/2026 02:45 AM,office,noise,routine,0.25,rtavares
+5553,11/11/2026 08:30 PM,roof,door sticking,routine,1.5,jnovak
+5554,11/12/2026 12:30 AM,P1,lubricate,routine,0.25,
+5555,11/12/2026 04:30 PM,P2,check gauge,routine,2,jnovak
+5556,11/13/2026 11:15 PM,forklift 1,tighten guard,routine,2,rtavares
+5557,11/14/2026 08:45 PM,P3,light out,routine,0.5,rtavares
+5558,11/15/2026 04:15 AM,office,lubricate,routine,1.5,
+5559,11/15/2026 12:00 PM,roof,lubricate,request,0.25,contractor
+5560,11/15/2026 11:00 PM,B3,swap filter,routine,1.5,
+5561,11/16/2026 04:15 AM,B1,leak,routine,0.5,
+5562,11/17/2026 03:30 AM,B2,door sticking,request,0.5,jnovak
+5563,11/17/2026 07:30 AM,break room,grease,routine,0.25,
+5564,11/17/2026 01:45 PM,dock 3,inspect,routine,0.5,
+5565,11/19/2026 06:00 AM,I2,scale calibration,planned,4.0,rtavares
+5566,11/19/2026 03:15 PM,break room,leak,routine,0.25,contractor
+5567,11/21/2026 06:00 AM,compressor,door sticking,routine,0.5,
+5568,11/21/2026 01:00 PM,office,check gauge,routine,0.25,
+5569,11/23/2026 11:15 AM,I2,replace belt,routine,0.25,contractor
+5570,11/24/2026 01:30 AM,B3,check gauge,routine,0.5,jnovak
+5571,11/27/2026 01:15 AM,P3,light out,routine,2,jnovak
+5572,11/28/2026 02:30 PM,P2,check gauge,routine,2,contractor
+5573,11/28/2026 05:30 PM,dock 3,door sticking,routine,0.5,contractor
+5574,11/28/2026 08:45 PM,compressor,lubricate,routine,0.5,contractor
+5575,11/29/2026 08:00 AM,forklift 1,tighten guard,routine,0.5,
+5576,11/30/2026 09:30 PM,P2,inspect,routine,1.5,rtavares
+5577,12/01/2026 06:45 AM,roof,leak,routine,2,rtavares
+5578,12/02/2026 06:00 AM,B2,light out,routine,1,contractor
+5579,12/02/2026 07:00 AM,P1,agitator seal,breakdown,11.0,jnovak
+5580,12/02/2026 08:00 PM,I1,tighten guard,routine,0.5,
+5581,12/03/2026 02:15 PM,roof,tighten guard,routine,0.5,contractor
+5582,12/03/2026 07:45 PM,P2,lubricate,routine,0.25,jnovak
+5583,12/04/2026 10:45 AM,forklift 1,swap filter,routine,1,
+5584,12/04/2026 01:15 PM,P2,tighten guard,request,0.25,jnovak
+5585,12/05/2026 05:45 PM,compressor,lubricate,routine,1.5,rtavares
+5586,12/05/2026 08:00 PM,B2,leak,routine,0.5,rtavares
+5587,12/06/2026 02:15 PM,B2,leak,request,0.5,contractor
+5588,12/06/2026 06:15 PM,B1,inspect,routine,0.5,rtavares
+5589,12/08/2026 12:45 PM,P2,swap filter,routine,0.5,contractor
+5590,12/09/2026 02:00 PM,B3,press heater,breakdown,4.0,jnovak
+5591,12/09/2026 04:30 PM,break room,light out,routine,0.25,rtavares
+5592,12/10/2026 03:30 AM,break room,grease,routine,0.25,rtavares
+5593,12/10/2026 09:00 AM,office,grease,routine,0.5,contractor
+5594,12/10/2026 09:15 AM,B3,light out,routine,1,rtavares
+5595,12/10/2026 04:45 PM,B2,swap filter,request,0.25,rtavares
+5596,12/12/2026 06:45 PM,office,check gauge,request,1.5,
+5597,12/13/2026 08:15 PM,break room,check gauge,routine,0.5,rtavares
+5598,12/15/2026 03:15 PM,I2,leak,request,1,jnovak
+5599,12/16/2026 10:00 AM,B1,booth lights,breakdown,8.0,contractor
+5600,12/17/2026 08:00 AM,I1,lubricate,routine,1.5,rtavares
+5601,12/18/2026 09:15 PM,P2,swap filter,routine,0.5,
+5602,12/20/2026 07:45 PM,dock 3,leak,routine,2,jnovak
+5603,12/21/2026 06:15 AM,P2,noise,routine,0.5,rtavares
+5604,12/22/2026 06:45 PM,break room,inspect,routine,0.5,jnovak
+5605,12/23/2026 05:30 PM,forklift 2,door sticking,routine,0.25,
+5606,12/23/2026 09:45 PM,break room,grease,request,0.5,rtavares
+5607,12/25/2026 12:15 AM,roof,leak,routine,1,rtavares
+5608,12/25/2026 11:00 AM,P1,check gauge,routine,1.5,rtavares
+5609,12/25/2026 02:45 PM,I1,inspect,request,1.5,jnovak
+5610,12/25/2026 09:00 PM,break room,noise,request,0.5,
+5611,12/27/2026 05:45 PM,dock 3,lubricate,routine,2,rtavares
+5612,12/29/2026 10:15 AM,B3,tighten guard,routine,0.25,jnovak
+5613,12/29/2026 03:45 PM,I1,check gauge,routine,0.5,contractor
+5614,12/31/2026 02:45 AM,P3,leak,routine,2,
+5615,12/31/2026 12:30 PM,office,light out,routine,2,contractor
+5616,01/01/2027 01:15 AM,B2,noise,routine,0.5,contractor
+5617,01/01/2027 02:45 AM,P1,leak,request,1.5,contractor
+5618,01/01/2027 10:00 AM,I2,light out,request,2,contractor
+5619,01/04/2027 03:30 AM,P3,replace belt,request,0.5,jnovak
+5620,01/04/2027 06:15 AM,B1,swap filter,request,2,contractor
+5621,01/05/2027 08:00 AM,P1,agitator seal,breakdown,3.0,rtavares
+5622,01/05/2027 05:15 PM,forklift 2,check gauge,routine,0.5,
+5623,01/06/2027 01:00 AM,P1,swap filter,routine,0.25,contractor
+5624,01/06/2027 05:00 AM,B3,tighten guard,routine,0.25,contractor
+5625,01/06/2027 05:00 AM,P2,light out,routine,1.5,contractor
+5626,01/06/2027 12:45 PM,compressor,leak,routine,2,rtavares
+5627,01/06/2027 09:30 PM,I2,grease,routine,1.5,contractor
+5628,01/08/2027 03:15 AM,compressor,lubricate,routine,0.25,
+5629,01/08/2027 05:00 AM,I1,door sticking,routine,1,

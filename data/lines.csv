@@ -1,0 +1,9 @@
+line,name,stage,installed,asset_tag
+P1,Big Tank,prep,1994,CF-5895
+P2,Little Tank,prep,1996,CF-3133
+P3,Chem Line,prep,2005,CF-2990
+B1,Booth One,coat,1995,CF-9283
+B2,Booth Two,coat,2002,CF-9033
+B3,Bond Cell,coat,2012,CF-1683
+I1,Bench One,inspect,2002,CF-9429
+I2,Bench Two,inspect,2009,CF-7253

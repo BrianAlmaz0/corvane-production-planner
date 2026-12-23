@@ -1,0 +1,97 @@
+date,area,observation,severity
+2026-01-18,prep,no glasses,med
+2026-01-19,inspection,label missing,low
+2026-01-19,prep,spill cleaned up,med
+2026-01-22,inspection,label missing,low
+2026-01-25,yard,no glasses,low
+2026-01-25,yard,trip hazard,med
+2026-01-26,inspection,ear plugs empty,med
+2026-01-31,yard,"near miss, forklift",low
+2026-02-07,yard,blocked exit,low
+2026-02-12,inspection,spill cleaned up,low
+2026-02-14,inspection,label missing,low
+2026-02-18,coating,no glasses,med
+2026-02-25,coating,"near miss, forklift",low
+2026-02-26,prep,ear plugs empty,low
+2026-02-27,yard,trip hazard,med
+2026-03-02,coating,trip hazard,med
+2026-03-05,office,no glasses,med
+2026-03-12,coating,label missing,low
+2026-03-13,office,"near miss, forklift",med
+2026-03-13,yard,good catch,low
+2026-03-15,coating,"near miss, forklift",med
+2026-03-16,yard,good catch,low
+2026-03-22,office,no glasses,low
+2026-03-23,dock,no glasses,low
+2026-03-23,office,blocked exit,low
+2026-03-24,coating,blocked exit,med
+2026-03-29,office,blocked exit,low
+2026-03-31,prep,good catch,med
+2026-04-07,prep,trip hazard,med
+2026-04-10,dock,no glasses,med
+2026-04-10,yard,label missing,low
+2026-04-23,inspection,blocked exit,low
+2026-04-23,office,"near miss, forklift",low
+2026-04-25,yard,trip hazard,low
+2026-04-29,coating,ear plugs empty,low
+2026-05-04,prep,good catch,med
+2026-05-06,dock,trip hazard,med
+2026-05-07,office,ear plugs empty,med
+2026-05-07,yard,"near miss, forklift",med
+2026-05-09,yard,"near miss, forklift",med
+2026-05-11,prep,no glasses,low
+2026-05-12,coating,good catch,low
+2026-05-15,inspection,no glasses,med
+2026-05-17,inspection,ear plugs empty,med
+2026-05-19,coating,ear plugs empty,med
+2026-05-24,office,"near miss, forklift",low
+2026-05-28,inspection,blocked exit,low
+2026-06-05,inspection,spill cleaned up,low
+2026-06-11,prep,spill cleaned up,low
+2026-06-13,yard,label missing,low
+2026-06-22,dock,good catch,low
+2026-06-24,yard,label missing,med
+2026-07-01,inspection,no glasses,med
+2026-07-09,coating,good catch,low
+2026-07-12,coating,ear plugs empty,low
+2026-07-19,yard,"near miss, forklift",med
+2026-07-21,yard,good catch,low
+2026-07-24,office,no glasses,low
+2026-07-24,yard,label missing,low
+2026-07-27,prep,trip hazard,low
+2026-07-29,prep,no glasses,low
+2026-07-30,dock,"near miss, forklift",low
+2026-08-01,office,spill cleaned up,low
+2026-08-17,dock,spill cleaned up,low
+2026-08-26,prep,"near miss, forklift",low
+2026-09-05,office,good catch,low
+2026-09-09,inspection,trip hazard,med
+2026-09-22,dock,no glasses,med
+2026-10-03,inspection,ear plugs empty,low
+2026-10-04,office,blocked exit,med
+2026-10-04,office,ear plugs empty,med
+2026-10-07,yard,trip hazard,med
+2026-10-11,coating,no glasses,med
+2026-10-11,prep,spill cleaned up,med
+2026-10-14,office,no glasses,low
+2026-10-18,prep,trip hazard,low
+2026-10-25,office,spill cleaned up,low
+2026-10-26,coating,trip hazard,low
+2026-11-01,inspection,"near miss, forklift",low
+2026-11-07,prep,"near miss, forklift",low
+2026-11-08,inspection,trip hazard,low
+2026-11-08,yard,"near miss, forklift",low
+2026-11-12,office,blocked exit,med
+2026-11-18,yard,spill cleaned up,med
+2026-11-25,coating,blocked exit,low
+2026-11-25,office,trip hazard,low
+2026-11-26,yard,ear plugs empty,med
+2026-11-29,inspection,no glasses,low
+2026-12-02,yard,spill cleaned up,med
+2026-12-07,dock,good catch,low
+2026-12-08,office,blocked exit,med
+2026-12-09,coating,label missing,low
+2026-12-21,inspection,trip hazard,low
+2026-12-22,office,blocked exit,med
+2026-12-29,coating,spill cleaned up,low
+2026-12-31,coating,good catch,low

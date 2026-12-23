@@ -1,0 +1,35 @@
+stock,kind,on_hand,status,arrives,bin
+silicone plugs,supplies,69,due in,2027-01-20 09:00,S1
+masked parts,customer parts,,due in,2027-01-12 08:00,Y3
+titanium bar parts,customer parts,,on site,,R4
+nitrile gloves L,supplies,82,due in,2027-01-12 10:00,S5
+"primer, chromate, 5 gal",supplies,290,on site,,S5
+tamper seals,supplies,193,on site,,S5
+steel forgings,customer parts,,on site,,Y3
+"primer, chrome-free, 5 gal",supplies,182,on site,,S1
+titanium fasteners,customer parts,,on site,,R2
+rinse salts,supplies,225,on site,,S5
+nitrile gloves M,supplies,288,on site,,S1
+label stock,supplies,155,low,,S2
+aluminum sheet parts,customer parts,,on site,,R2
+shipping foam,supplies,85,due in,2027-01-18 10:00,S5
+desiccant,supplies,231,on site,,CAGE
+film adhesive roll,supplies,46,on site,,CAGE
+tank additive,supplies,216,low,,S2
+masking tape 1 in,supplies,30,on site,,CAGE
+lint free wipes,supplies,63,due in,2027-01-12 10:00,CAGE
+titanium castings,customer parts,,on site,,R2
+kraft paper,supplies,345,on site,,CAGE
+stainless castings,customer parts,,due in,2027-01-11 14:00,R2
+spray tips 0.6,supplies,112,due in,2027-01-12 14:00,S2
+masking tape 2 in,supplies,259,on site,,S5
+respirator cartridges,supplies,131,on site,,S5
+aluminum extrusions,customer parts,,on site,,Y3
+spray tips 0.4,supplies,109,low,,CAGE
+booth filters,supplies,334,on site,,CAGE
+"cartons, small",supplies,219,on site,,S5
+solvent drum,supplies,289,on site,,S2
+stainless sheet parts,customer parts,,on site,,R2
+titanium plate parts,customer parts,,on site,,Y3
+"cartons, large",supplies,252,due in,2027-01-13 10:00,S1
+"dry film, 1 gal",supplies,87,on site,,S2

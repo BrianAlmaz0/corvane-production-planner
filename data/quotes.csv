@@ -1,0 +1,641 @@
+quote,date,customer,product_code,qty,quoted_days,outcome
+7000,2026-01-05,Tidewell Aero,ST-LUG,50,10,lost
+7001,2026-01-05,Larkmoor Satellite,BA-PNL,530,20,lost
+7002,2026-01-06,Kelby Turbines,FA-LAT,430,10,no reply
+7003,2026-01-06,Jasper Medical,TI-CLV,160,15,lost
+7004,2026-01-07,Merrow Jets,FT-BLT,590,10,lost
+7005,2026-01-07,Northgate Avionics,BT-STR,60,15,won
+7006,2026-01-08,Halvard Launch,TI-NOD,350,10,open
+7007,2026-01-09,Fernridge Rotor,ST-ARM,170,10,lost
+7008,2026-01-09,Harrowgate Air,BT-STR,320,10,won
+7009,2026-01-10,Northgate Avionics,FX-RCE,580,15,no reply
+7010,2026-01-10,Fernridge Rotor,FX-PIN,540,10,no reply
+7011,2026-01-11,Northgate Avionics,BX-DCT,170,20,lost
+7012,2026-01-11,Larkmoor Satellite,FT-BLT,580,15,open
+7013,2026-01-12,Fernridge Rotor,XX-TEST,370,10,lost
+7014,2026-01-13,Northgate Avionics,SS-NOZ,210,15,no reply
+7015,2026-01-13,Tidewell Aero,FT-SLV,360,15,open
+7016,2026-01-14,Larkmoor Satellite,AL-BKT,530,15,no reply
+7017,2026-01-14,Halvard Launch,AL-BKT,200,10,open
+7018,2026-01-15,Jasper Medical,BA-SKN,250,20,lost
+7019,2026-01-15,walk in,BA-PNL,500,5,won
+7020,2026-01-16,Kelby Turbines,FX-RCE,90,5,lost
+7021,2026-01-17,Halvard Launch,BA-PNL,400,15,lost
+7022,2026-01-17,Larkmoor Satellite,SS-NOZ,70,15,won
+7023,2026-01-18,Cobalt Drone Co,TI-CLV,180,10,no reply
+7024,2026-01-18,Northgate Avionics,SS-TUB,540,20,no reply
+7025,2026-01-19,Northgate Avionics,BA-PNL,220,10,no reply
+7026,2026-01-19,Harrowgate Air,FA-LAT,270,15,open
+7027,2026-01-20,Lowell Robotics,FT-NUT,180,10,no reply
+7028,2026-01-21,Cobalt Drone Co,FX-RCE,120,10,open
+7029,2026-01-21,Halvard Launch,FA-CAM,260,15,won
+7030,2026-01-22,walk in,SS-TUB,40,20,lost
+7031,2026-01-22,Merrow Jets,ST-ARM,200,10,lost
+7032,2026-01-23,Merrow Jets,FA-CAM,560,5,lost
+7033,2026-01-23,Cobalt Drone Co,ST-LUG,70,10,lost
+7034,2026-01-24,Harrowgate Air,XX-TEST,20,5,open
+7035,2026-01-25,Northgate Avionics,AL-RIB,410,5,lost
+7036,2026-01-25,Northgate Avionics,XX-TEST,180,5,won
+7037,2026-01-26,Cobalt Drone Co,BA-PNL,140,10,lost
+7038,2026-01-26,Larkmoor Satellite,SS-MAN,260,10,no reply
+7039,2026-01-27,Northgate Avionics,SS-BRK,580,15,no reply
+7040,2026-01-28,Tidewell Aero,FT-WSH,500,5,lost
+7041,2026-01-28,Halvard Launch,AL-DOR,560,10,lost
+7042,2026-01-29,Tidewell Aero,BS-HNG,250,20,lost
+7043,2026-01-29,Merrow Jets,FT-BLT,480,20,no reply
+7044,2026-01-30,Larkmoor Satellite,BT-STR,130,20,open
+7045,2026-01-30,Cobalt Drone Co,SS-TUB,570,5,lost
+7046,2026-01-31,Northgate Avionics,SS-BRK,40,10,lost
+7047,2026-02-01,Halvard Launch,FX-PIN,290,10,lost
+7048,2026-02-01,walk in,BA-SKN,130,15,lost
+7049,2026-02-02,Lowell Robotics,BS-HNG,530,10,lost
+7050,2026-02-02,Jasper Medical,AL-RIB,310,5,lost
+7051,2026-02-03,Fernridge Rotor,AL-DOR,90,10,lost
+7052,2026-02-03,Harrowgate Air,FA-LAT,170,20,open
+7053,2026-02-04,walk in,FT-WSH,110,10,no reply
+7054,2026-02-05,Harrowgate Air,ST-PIN,300,20,won
+7055,2026-02-05,Kelby Turbines,AL-BKT,480,15,open
+7056,2026-02-06,Harrowgate Air,FT-SLV,220,10,lost
+7057,2026-02-06,Cobalt Drone Co,ST-LUG,340,20,lost
+7058,2026-02-07,Tidewell Aero,SS-BRK,300,10,lost
+7059,2026-02-07,Larkmoor Satellite,BS-HNG,250,5,lost
+7060,2026-02-08,Jasper Medical,SS-TUB,60,20,no reply
+7061,2026-02-09,Fernridge Rotor,AL-RIB,170,20,no reply
+7062,2026-02-09,walk in,TI-GIM,130,10,lost
+7063,2026-02-10,Fernridge Rotor,BS-HNG,330,20,no reply
+7064,2026-02-10,Fernridge Rotor,FT-NUT,370,5,lost
+7065,2026-02-11,Lowell Robotics,BS-HNG,350,10,won
+7066,2026-02-11,Lowell Robotics,FX-PIN,20,10,no reply
+7067,2026-02-12,Kelby Turbines,SS-NOZ,120,5,no reply
+7068,2026-02-13,Tidewell Aero,FA-CAM,20,10,lost
+7069,2026-02-13,walk in,BA-PNL,260,15,lost
+7070,2026-02-14,Merrow Jets,SS-NOZ,520,10,won
+7071,2026-02-14,Northgate Avionics,FA-LAT,400,5,lost
+7072,2026-02-15,Tidewell Aero,BX-DCT,510,10,won
+7073,2026-02-15,Tidewell Aero,XX-TEST,450,20,won
+7074,2026-02-16,Cobalt Drone Co,TI-NOD,590,10,won
+7075,2026-02-17,Jasper Medical,FT-WSH,340,10,lost
+7076,2026-02-17,Jasper Medical,ST-ARM,420,10,no reply
+7077,2026-02-18,Northgate Avionics,XX-TEST,330,10,lost
+7078,2026-02-18,Halvard Launch,BT-STR,110,10,lost
+7079,2026-02-19,walk in,FA-CAM,90,10,no reply
+7080,2026-02-20,walk in,FX-RCE,180,10,open
+7081,2026-02-20,Fernridge Rotor,BS-HNG,240,20,no reply
+7082,2026-02-21,Jasper Medical,AL-DOR,430,5,lost
+7083,2026-02-21,Harrowgate Air,BA-SKN,170,20,lost
+7084,2026-02-22,Northgate Avionics,FA-LAT,520,20,lost
+7085,2026-02-22,Kelby Turbines,ST-YOK,470,5,no reply
+7086,2026-02-23,Merrow Jets,AL-DOR,270,5,open
+7087,2026-02-24,Lowell Robotics,FA-LAT,20,20,lost
+7088,2026-02-24,Larkmoor Satellite,BA-SKN,70,5,won
+7089,2026-02-25,walk in,FT-WSH,490,10,lost
+7090,2026-02-25,Fernridge Rotor,BT-STR,310,10,open
+7091,2026-02-26,Tidewell Aero,FX-PIN,140,15,lost
+7092,2026-02-26,Harrowgate Air,BT-RIB,250,20,lost
+7093,2026-02-27,Jasper Medical,AL-BKT,500,15,open
+7094,2026-02-28,Harrowgate Air,ST-YOK,150,5,open
+7095,2026-02-28,Tidewell Aero,ST-ARM,180,10,open
+7096,2026-03-01,Harrowgate Air,ST-LUG,230,10,lost
+7097,2026-03-01,walk in,ST-ARM,90,15,no reply
+7098,2026-03-02,Fernridge Rotor,ST-LUG,190,15,lost
+7099,2026-03-02,Kelby Turbines,SS-NOZ,440,20,lost
+7100,2026-03-03,Jasper Medical,TI-CLV,410,5,open
+7101,2026-03-04,Lowell Robotics,FX-PIN,520,20,no reply
+7102,2026-03-04,Fernridge Rotor,TI-CLV,230,15,open
+7103,2026-03-05,Northgate Avionics,ST-LUG,60,10,lost
+7104,2026-03-05,Jasper Medical,ST-YOK,400,10,lost
+7105,2026-03-06,Jasper Medical,FA-LAT,280,15,lost
+7106,2026-03-06,Harrowgate Air,SS-BRK,300,20,won
+7107,2026-03-07,Cobalt Drone Co,FT-NUT,430,10,won
+7108,2026-03-08,walk in,ST-ARM,170,10,open
+7109,2026-03-08,Larkmoor Satellite,FT-WSH,380,10,no reply
+7110,2026-03-09,Larkmoor Satellite,AL-DOR,150,20,lost
+7111,2026-03-09,Northgate Avionics,ST-LUG,170,10,open
+7112,2026-03-10,Tidewell Aero,TI-GIM,510,10,lost
+7113,2026-03-10,Harrowgate Air,TI-CLV,150,20,lost
+7114,2026-03-11,Fernridge Rotor,BT-RIB,310,20,open
+7115,2026-03-12,Halvard Launch,TI-NOD,350,5,lost
+7116,2026-03-12,walk in,SS-NOZ,20,10,open
+7117,2026-03-13,Tidewell Aero,BA-PNL,160,5,open
+7118,2026-03-13,Larkmoor Satellite,BX-DCT,40,5,lost
+7119,2026-03-14,walk in,SS-TUB,310,10,open
+7120,2026-03-15,walk in,FX-PIN,470,10,lost
+7121,2026-03-15,walk in,SS-BRK,570,10,lost
+7122,2026-03-16,Tidewell Aero,BA-SKN,410,15,no reply
+7123,2026-03-16,Jasper Medical,SS-TUB,130,5,open
+7124,2026-03-17,Fernridge Rotor,AL-RIB,460,15,open
+7125,2026-03-17,Kelby Turbines,ST-LUG,110,15,no reply
+7126,2026-03-18,Cobalt Drone Co,FT-WSH,400,5,lost
+7127,2026-03-19,Fernridge Rotor,FX-PIN,110,5,lost
+7128,2026-03-19,Kelby Turbines,XX-TEST,400,15,won
+7129,2026-03-20,Jasper Medical,FX-PIN,280,15,won
+7130,2026-03-20,Harrowgate Air,BT-RIB,440,15,lost
+7131,2026-03-21,Jasper Medical,TI-CLV,330,10,no reply
+7132,2026-03-21,Jasper Medical,AL-FRG,200,5,won
+7133,2026-03-22,Jasper Medical,AL-RIB,330,20,open
+7134,2026-03-23,Kelby Turbines,FA-LAT,440,20,open
+7135,2026-03-23,Harrowgate Air,FT-SLV,540,10,lost
+7136,2026-03-24,walk in,FX-RCE,260,20,won
+7137,2026-03-24,Halvard Launch,ST-PIN,370,10,won
+7138,2026-03-25,Cobalt Drone Co,FA-LAT,400,15,won
+7139,2026-03-25,Cobalt Drone Co,BA-SKN,170,5,lost
+7140,2026-03-26,Harrowgate Air,BA-PNL,340,10,lost
+7141,2026-03-27,Jasper Medical,BX-DCT,20,10,won
+7142,2026-03-27,Northgate Avionics,BS-HNG,50,5,open
+7143,2026-03-28,Merrow Jets,FT-WSH,300,10,won
+7144,2026-03-28,Larkmoor Satellite,FT-SLV,200,5,won
+7145,2026-03-29,Tidewell Aero,BT-STR,300,5,lost
+7146,2026-03-29,Jasper Medical,BA-PNL,480,10,lost
+7147,2026-03-30,Northgate Avionics,AL-FRG,220,10,open
+7148,2026-03-31,Lowell Robotics,BT-STR,410,15,open
+7149,2026-03-31,Fernridge Rotor,ST-LUG,490,15,lost
+7150,2026-04-01,Halvard Launch,ST-PIN,190,10,won
+7151,2026-04-01,Halvard Launch,FT-NUT,60,5,lost
+7152,2026-04-02,walk in,SS-TUB,50,10,no reply
+7153,2026-04-02,Jasper Medical,BX-DCT,360,5,no reply
+7154,2026-04-03,Halvard Launch,FT-BLT,350,15,lost
+7155,2026-04-04,Larkmoor Satellite,FT-WSH,340,5,lost
+7156,2026-04-04,Lowell Robotics,FX-RCE,350,20,won
+7157,2026-04-05,Merrow Jets,BT-STR,420,10,won
+7158,2026-04-05,Lowell Robotics,BT-RIB,530,20,won
+7159,2026-04-06,Merrow Jets,FT-NUT,170,20,no reply
+7160,2026-04-07,Fernridge Rotor,BS-HNG,480,10,open
+7161,2026-04-07,walk in,BT-STR,450,15,lost
+7162,2026-04-08,Northgate Avionics,BT-RIB,170,15,lost
+7163,2026-04-08,Halvard Launch,BX-DCT,580,5,no reply
+7164,2026-04-09,Merrow Jets,FA-LAT,50,5,won
+7165,2026-04-09,Tidewell Aero,AL-RIB,360,15,won
+7166,2026-04-10,walk in,SS-MAN,270,10,lost
+7167,2026-04-11,Jasper Medical,BA-PNL,400,10,won
+7168,2026-04-11,Northgate Avionics,SS-NOZ,160,5,open
+7169,2026-04-12,Harrowgate Air,AL-FRG,80,20,no reply
+7170,2026-04-12,Merrow Jets,BX-DCT,220,5,lost
+7171,2026-04-13,Lowell Robotics,AL-BKT,290,10,open
+7172,2026-04-13,Kelby Turbines,SS-BRK,40,20,lost
+7173,2026-04-14,Harrowgate Air,FX-RCE,180,10,open
+7174,2026-04-15,Harrowgate Air,XX-TEST,450,20,no reply
+7175,2026-04-15,Jasper Medical,FT-NUT,140,10,lost
+7176,2026-04-16,Northgate Avionics,SS-TUB,390,5,open
+7177,2026-04-16,Jasper Medical,FT-SLV,580,5,lost
+7178,2026-04-17,Fernridge Rotor,BA-PNL,570,5,open
+7179,2026-04-17,Lowell Robotics,ST-ARM,190,10,won
+7180,2026-04-18,Kelby Turbines,BX-DCT,140,10,lost
+7181,2026-04-19,walk in,TI-NOD,310,15,open
+7182,2026-04-19,Larkmoor Satellite,TI-NOD,340,10,lost
+7183,2026-04-20,Kelby Turbines,AL-BKT,50,5,open
+7184,2026-04-20,walk in,BA-PNL,410,10,open
+7185,2026-04-21,Lowell Robotics,TI-GIM,550,15,lost
+7186,2026-04-21,Harrowgate Air,BA-SKN,230,5,won
+7187,2026-04-22,Tidewell Aero,SS-MAN,580,5,won
+7188,2026-04-23,Lowell Robotics,ST-LUG,560,5,no reply
+7189,2026-04-23,Northgate Avionics,FT-SLV,120,10,lost
+7190,2026-04-24,Larkmoor Satellite,TI-CLV,300,20,open
+7191,2026-04-24,Cobalt Drone Co,AL-BKT,70,10,lost
+7192,2026-04-25,Tidewell Aero,TI-CLV,430,5,lost
+7193,2026-04-25,Kelby Turbines,SS-NOZ,290,20,lost
+7194,2026-04-26,Merrow Jets,TI-NOD,90,10,lost
+7195,2026-04-27,walk in,BS-HNG,120,5,won
+7196,2026-04-27,Jasper Medical,XX-TEST,520,10,won
+7197,2026-04-28,Northgate Avionics,XX-TEST,70,15,no reply
+7198,2026-04-28,Harrowgate Air,AL-RIB,520,5,lost
+7199,2026-04-29,Jasper Medical,SS-MAN,60,5,lost
+7200,2026-04-30,Tidewell Aero,BA-PNL,330,5,open
+7201,2026-04-30,walk in,FX-PIN,420,15,no reply
+7202,2026-05-01,Larkmoor Satellite,XX-TEST,120,10,no reply
+7203,2026-05-01,Northgate Avionics,ST-ARM,290,15,won
+7204,2026-05-02,Cobalt Drone Co,TI-NOD,210,15,won
+7205,2026-05-02,Fernridge Rotor,FX-RCE,140,5,no reply
+7206,2026-05-03,Lowell Robotics,TI-CLV,320,10,lost
+7207,2026-05-04,Tidewell Aero,SS-NOZ,380,10,no reply
+7208,2026-05-04,walk in,AL-RIB,540,10,won
+7209,2026-05-05,Lowell Robotics,BA-SKN,50,15,lost
+7210,2026-05-05,Larkmoor Satellite,ST-YOK,400,10,lost
+7211,2026-05-06,Tidewell Aero,FT-SLV,420,15,lost
+7212,2026-05-06,Cobalt Drone Co,AL-RIB,440,10,open
+7213,2026-05-07,Tidewell Aero,ST-YOK,530,5,no reply
+7214,2026-05-08,Fernridge Rotor,FT-SLV,340,10,lost
+7215,2026-05-08,Kelby Turbines,ST-YOK,310,5,open
+7216,2026-05-09,Kelby Turbines,ST-LUG,240,5,lost
+7217,2026-05-09,Merrow Jets,ST-PIN,250,20,lost
+7218,2026-05-10,Kelby Turbines,SS-MAN,230,15,open
+7219,2026-05-10,Fernridge Rotor,FT-WSH,90,20,won
+7220,2026-05-11,Larkmoor Satellite,BT-STR,220,5,lost
+7221,2026-05-12,Lowell Robotics,BA-SKN,170,20,lost
+7222,2026-05-12,Cobalt Drone Co,BA-PNL,540,10,won
+7223,2026-05-13,Larkmoor Satellite,FT-SLV,350,5,lost
+7224,2026-05-13,Lowell Robotics,FT-BLT,380,20,lost
+7225,2026-05-14,Larkmoor Satellite,FX-RCE,50,5,lost
+7226,2026-05-14,Northgate Avionics,BA-SKN,570,10,open
+7227,2026-05-15,walk in,ST-LUG,250,20,open
+7228,2026-05-16,Cobalt Drone Co,AL-DOR,160,5,lost
+7229,2026-05-16,Lowell Robotics,ST-ARM,400,10,lost
+7230,2026-05-17,Lowell Robotics,FT-NUT,110,5,lost
+7231,2026-05-17,Fernridge Rotor,FT-WSH,470,20,no reply
+7232,2026-05-18,walk in,BS-HNG,50,15,won
+7233,2026-05-18,walk in,AL-DOR,380,5,no reply
+7234,2026-05-19,walk in,AL-FRG,40,15,lost
+7235,2026-05-20,Fernridge Rotor,TI-NOD,240,5,no reply
+7236,2026-05-20,Tidewell Aero,TI-NOD,40,5,open
+7237,2026-05-21,Jasper Medical,AL-DOR,240,15,open
+7238,2026-05-21,Jasper Medical,FX-PIN,460,15,open
+7239,2026-05-22,walk in,FT-NUT,390,15,open
+7240,2026-05-23,Tidewell Aero,AL-BKT,170,15,lost
+7241,2026-05-23,Kelby Turbines,FA-CAM,470,10,lost
+7242,2026-05-24,walk in,ST-LUG,180,10,lost
+7243,2026-05-24,Larkmoor Satellite,AL-RIB,50,10,no reply
+7244,2026-05-25,Kelby Turbines,AL-DOR,90,10,won
+7245,2026-05-25,Jasper Medical,TI-GIM,290,20,lost
+7246,2026-05-26,Kelby Turbines,SS-MAN,80,20,lost
+7247,2026-05-27,Merrow Jets,SS-MAN,330,15,won
+7248,2026-05-27,Harrowgate Air,ST-PIN,460,15,lost
+7249,2026-05-28,Halvard Launch,ST-LUG,560,10,won
+7250,2026-05-28,Kelby Turbines,AL-FRG,510,15,no reply
+7251,2026-05-29,Lowell Robotics,ST-YOK,500,10,lost
+7252,2026-05-29,Merrow Jets,FX-RCE,420,20,no reply
+7253,2026-05-30,Jasper Medical,FT-WSH,320,15,no reply
+7254,2026-05-31,Fernridge Rotor,FX-RCE,70,20,open
+7255,2026-05-31,walk in,AL-BKT,570,20,open
+7256,2026-06-01,Cobalt Drone Co,FT-WSH,140,10,won
+7257,2026-06-01,Kelby Turbines,FX-RCE,450,5,no reply
+7258,2026-06-02,Merrow Jets,XX-TEST,470,10,open
+7259,2026-06-02,Lowell Robotics,ST-LUG,60,20,no reply
+7260,2026-06-03,Fernridge Rotor,FX-RCE,400,20,open
+7261,2026-06-04,walk in,BA-PNL,570,5,lost
+7262,2026-06-04,Fernridge Rotor,FT-WSH,250,15,lost
+7263,2026-06-05,Tidewell Aero,AL-DOR,490,10,open
+7264,2026-06-05,Cobalt Drone Co,XX-TEST,70,10,lost
+7265,2026-06-06,Fernridge Rotor,BT-STR,330,5,lost
+7266,2026-06-06,Jasper Medical,ST-PIN,390,15,open
+7267,2026-06-07,Kelby Turbines,BA-SKN,590,15,open
+7268,2026-06-08,Larkmoor Satellite,AL-BKT,130,5,lost
+7269,2026-06-08,walk in,SS-TUB,250,20,lost
+7270,2026-06-09,Jasper Medical,SS-BRK,90,10,lost
+7271,2026-06-09,Larkmoor Satellite,AL-DOR,240,5,no reply
+7272,2026-06-10,Merrow Jets,AL-FRG,110,20,open
+7273,2026-06-10,walk in,AL-RIB,490,5,lost
+7274,2026-06-11,Larkmoor Satellite,BT-RIB,350,15,lost
+7275,2026-06-12,Larkmoor Satellite,FT-WSH,500,10,no reply
+7276,2026-06-12,Fernridge Rotor,BS-HNG,80,10,won
+7277,2026-06-13,Northgate Avionics,ST-YOK,80,15,no reply
+7278,2026-06-13,Halvard Launch,SS-TUB,300,5,no reply
+7279,2026-06-14,Larkmoor Satellite,BA-SKN,390,15,won
+7280,2026-06-15,Halvard Launch,BS-HNG,520,10,lost
+7281,2026-06-15,Harrowgate Air,XX-TEST,360,10,lost
+7282,2026-06-16,Larkmoor Satellite,BS-HNG,360,10,lost
+7283,2026-06-16,Harrowgate Air,FT-NUT,290,20,open
+7284,2026-06-17,Jasper Medical,TI-GIM,200,15,lost
+7285,2026-06-17,Lowell Robotics,FT-SLV,130,15,won
+7286,2026-06-18,Northgate Avionics,AL-FRG,470,15,lost
+7287,2026-06-19,Jasper Medical,BX-DCT,400,10,no reply
+7288,2026-06-19,Fernridge Rotor,BT-RIB,560,15,lost
+7289,2026-06-20,walk in,AL-FRG,340,10,open
+7290,2026-06-20,Cobalt Drone Co,ST-LUG,580,5,lost
+7291,2026-06-21,Larkmoor Satellite,AL-BKT,80,15,no reply
+7292,2026-06-21,Harrowgate Air,SS-NOZ,140,10,won
+7293,2026-06-22,Jasper Medical,FT-SLV,360,10,lost
+7294,2026-06-23,walk in,FT-NUT,530,10,lost
+7295,2026-06-23,Fernridge Rotor,ST-YOK,170,20,won
+7296,2026-06-24,Halvard Launch,ST-ARM,150,5,no reply
+7297,2026-06-24,Jasper Medical,FX-PIN,110,10,won
+7298,2026-06-25,Jasper Medical,TI-NOD,250,10,lost
+7299,2026-06-25,walk in,FT-BLT,570,15,lost
+7300,2026-06-26,Lowell Robotics,FT-WSH,190,5,no reply
+7301,2026-06-27,Harrowgate Air,FT-BLT,490,5,lost
+7302,2026-06-27,Northgate Avionics,AL-RIB,350,10,no reply
+7303,2026-06-28,Cobalt Drone Co,AL-DOR,100,5,open
+7304,2026-06-28,Cobalt Drone Co,BS-HNG,420,5,no reply
+7305,2026-06-29,Halvard Launch,FA-LAT,220,20,lost
+7306,2026-06-29,Merrow Jets,TI-GIM,120,10,lost
+7307,2026-06-30,Cobalt Drone Co,FT-WSH,530,10,lost
+7308,2026-07-01,walk in,BT-STR,80,5,won
+7309,2026-07-01,Larkmoor Satellite,BA-PNL,590,10,lost
+7310,2026-07-02,Larkmoor Satellite,SS-NOZ,430,15,won
+7311,2026-07-02,Larkmoor Satellite,AL-DOR,500,10,lost
+7312,2026-07-03,Halvard Launch,FT-SLV,550,15,won
+7313,2026-07-03,Harrowgate Air,FT-WSH,570,5,lost
+7314,2026-07-04,walk in,FA-CAM,210,10,won
+7315,2026-07-05,Merrow Jets,FT-BLT,110,10,won
+7316,2026-07-05,Lowell Robotics,FT-BLT,280,10,lost
+7317,2026-07-06,Kelby Turbines,FX-PIN,540,20,open
+7318,2026-07-06,Harrowgate Air,ST-PIN,290,20,open
+7319,2026-07-07,Halvard Launch,ST-YOK,360,5,lost
+7320,2026-07-08,Halvard Launch,ST-YOK,590,10,open
+7321,2026-07-08,Fernridge Rotor,TI-NOD,460,15,lost
+7322,2026-07-09,Fernridge Rotor,BT-STR,540,5,lost
+7323,2026-07-09,Lowell Robotics,FT-SLV,160,5,won
+7324,2026-07-10,Larkmoor Satellite,TI-NOD,190,20,open
+7325,2026-07-10,Tidewell Aero,ST-ARM,560,10,lost
+7326,2026-07-11,Lowell Robotics,FX-PIN,160,10,won
+7327,2026-07-12,Cobalt Drone Co,TI-CLV,510,15,lost
+7328,2026-07-12,Larkmoor Satellite,FA-CAM,350,15,won
+7329,2026-07-13,Northgate Avionics,XX-TEST,580,10,lost
+7330,2026-07-13,Fernridge Rotor,AL-RIB,120,5,lost
+7331,2026-07-14,Halvard Launch,AL-RIB,360,20,lost
+7332,2026-07-14,Harrowgate Air,AL-RIB,190,20,lost
+7333,2026-07-15,Larkmoor Satellite,ST-LUG,200,10,lost
+7334,2026-07-16,walk in,AL-BKT,510,10,lost
+7335,2026-07-16,Tidewell Aero,FX-PIN,280,10,open
+7336,2026-07-17,Lowell Robotics,SS-TUB,80,15,won
+7337,2026-07-17,Halvard Launch,TI-NOD,150,10,won
+7338,2026-07-18,Jasper Medical,TI-CLV,20,20,lost
+7339,2026-07-18,Fernridge Rotor,AL-DOR,530,20,open
+7340,2026-07-19,Tidewell Aero,FA-LAT,590,10,no reply
+7341,2026-07-20,Halvard Launch,FT-WSH,480,10,lost
+7342,2026-07-20,Harrowgate Air,SS-MAN,90,5,lost
+7343,2026-07-21,Northgate Avionics,FX-PIN,570,10,no reply
+7344,2026-07-21,walk in,ST-YOK,350,15,lost
+7345,2026-07-22,Halvard Launch,FX-RCE,300,20,won
+7346,2026-07-22,walk in,FA-CAM,100,10,open
+7347,2026-07-23,walk in,FX-PIN,410,10,open
+7348,2026-07-24,Lowell Robotics,XX-TEST,280,10,lost
+7349,2026-07-24,Merrow Jets,TI-CLV,230,5,open
+7350,2026-07-25,Cobalt Drone Co,FT-BLT,390,5,lost
+7351,2026-07-25,Jasper Medical,ST-YOK,50,15,won
+7352,2026-07-26,Larkmoor Satellite,FT-WSH,580,5,lost
+7353,2026-07-26,Harrowgate Air,SS-NOZ,370,5,won
+7354,2026-07-27,walk in,BA-SKN,380,5,lost
+7355,2026-07-28,Kelby Turbines,SS-MAN,230,5,no reply
+7356,2026-07-28,Merrow Jets,ST-ARM,210,5,no reply
+7357,2026-07-29,Northgate Avionics,SS-MAN,300,20,won
+7358,2026-07-29,walk in,FT-BLT,370,10,open
+7359,2026-07-30,walk in,FT-SLV,60,15,lost
+7360,2026-07-31,Halvard Launch,FT-WSH,450,15,lost
+7361,2026-07-31,Halvard Launch,AL-DOR,320,5,open
+7362,2026-08-01,Fernridge Rotor,BT-STR,400,10,won
+7363,2026-08-01,Kelby Turbines,ST-ARM,380,15,lost
+7364,2026-08-02,Halvard Launch,FA-LAT,60,10,open
+7365,2026-08-02,Merrow Jets,TI-GIM,310,10,won
+7366,2026-08-03,Northgate Avionics,BT-STR,400,10,no reply
+7367,2026-08-04,Harrowgate Air,FT-SLV,350,10,lost
+7368,2026-08-04,Merrow Jets,FT-SLV,20,5,no reply
+7369,2026-08-05,Lowell Robotics,BT-STR,120,5,won
+7370,2026-08-05,Tidewell Aero,FX-PIN,450,10,won
+7371,2026-08-06,Jasper Medical,BX-DCT,580,10,won
+7372,2026-08-06,Larkmoor Satellite,TI-CLV,50,15,lost
+7373,2026-08-07,Kelby Turbines,BS-HNG,440,10,lost
+7374,2026-08-08,Harrowgate Air,BT-STR,160,5,open
+7375,2026-08-08,Halvard Launch,XX-TEST,110,10,no reply
+7376,2026-08-09,Northgate Avionics,BA-PNL,560,10,lost
+7377,2026-08-09,Kelby Turbines,FT-NUT,470,15,no reply
+7378,2026-08-10,Lowell Robotics,BS-HNG,390,15,won
+7379,2026-08-10,Tidewell Aero,SS-NOZ,110,10,lost
+7380,2026-08-11,Larkmoor Satellite,FT-BLT,320,10,lost
+7381,2026-08-12,walk in,BT-STR,330,15,won
+7382,2026-08-12,walk in,BT-RIB,570,20,won
+7383,2026-08-13,Kelby Turbines,ST-LUG,320,10,lost
+7384,2026-08-13,Kelby Turbines,ST-PIN,350,5,open
+7385,2026-08-14,Tidewell Aero,BT-STR,40,20,won
+7386,2026-08-14,Fernridge Rotor,FT-BLT,590,20,lost
+7387,2026-08-15,walk in,FT-WSH,140,5,lost
+7388,2026-08-16,Larkmoor Satellite,FX-PIN,120,20,lost
+7389,2026-08-16,Larkmoor Satellite,ST-YOK,50,20,lost
+7390,2026-08-17,Harrowgate Air,FX-RCE,580,10,no reply
+7391,2026-08-17,Kelby Turbines,TI-CLV,550,10,no reply
+7392,2026-08-18,Merrow Jets,BX-DCT,500,10,lost
+7393,2026-08-18,Larkmoor Satellite,AL-BKT,130,10,no reply
+7394,2026-08-19,Halvard Launch,SS-MAN,410,10,no reply
+7395,2026-08-20,Harrowgate Air,FX-PIN,540,20,open
+7396,2026-08-20,Tidewell Aero,TI-CLV,100,10,open
+7397,2026-08-21,Northgate Avionics,BS-HNG,450,5,no reply
+7398,2026-08-21,Fernridge Rotor,SS-NOZ,510,15,lost
+7399,2026-08-22,Larkmoor Satellite,FT-NUT,230,20,lost
+7400,2026-08-23,Halvard Launch,ST-YOK,50,20,lost
+7401,2026-08-23,Lowell Robotics,BX-DCT,430,10,no reply
+7402,2026-08-24,Tidewell Aero,TI-NOD,480,10,no reply
+7403,2026-08-24,Larkmoor Satellite,BS-HNG,280,15,won
+7404,2026-08-25,Jasper Medical,SS-MAN,420,10,lost
+7405,2026-08-25,Kelby Turbines,AL-FRG,190,20,won
+7406,2026-08-26,Tidewell Aero,XX-TEST,500,15,no reply
+7407,2026-08-27,Jasper Medical,XX-TEST,280,10,lost
+7408,2026-08-27,Larkmoor Satellite,ST-PIN,370,15,lost
+7409,2026-08-28,Cobalt Drone Co,AL-BKT,180,5,open
+7410,2026-08-28,Kelby Turbines,FX-RCE,400,5,open
+7411,2026-08-29,walk in,BA-PNL,370,20,lost
+7412,2026-08-29,walk in,FT-BLT,150,10,lost
+7413,2026-08-30,Jasper Medical,AL-FRG,400,5,won
+7414,2026-08-31,Larkmoor Satellite,FT-WSH,370,10,lost
+7415,2026-08-31,Fernridge Rotor,FT-SLV,220,15,won
+7416,2026-09-01,Cobalt Drone Co,SS-MAN,260,10,lost
+7417,2026-09-01,Halvard Launch,FX-PIN,440,20,lost
+7418,2026-09-02,Jasper Medical,SS-BRK,60,20,lost
+7419,2026-09-02,Northgate Avionics,BT-RIB,110,10,won
+7420,2026-09-03,Fernridge Rotor,BT-RIB,490,10,lost
+7421,2026-09-04,Lowell Robotics,ST-LUG,290,5,lost
+7422,2026-09-04,Northgate Avionics,AL-FRG,510,20,open
+7423,2026-09-05,Larkmoor Satellite,FA-CAM,530,20,no reply
+7424,2026-09-05,Northgate Avionics,ST-LUG,380,5,open
+7425,2026-09-06,Northgate Avionics,TI-GIM,410,15,lost
+7426,2026-09-06,Fernridge Rotor,ST-PIN,290,15,won
+7427,2026-09-07,Kelby Turbines,FA-LAT,490,15,lost
+7428,2026-09-08,Jasper Medical,BT-STR,40,5,open
+7429,2026-09-08,Fernridge Rotor,ST-PIN,170,10,lost
+7430,2026-09-09,Cobalt Drone Co,FT-SLV,550,5,lost
+7431,2026-09-09,Northgate Avionics,TI-GIM,500,5,lost
+7432,2026-09-10,Fernridge Rotor,FT-BLT,480,20,no reply
+7433,2026-09-10,walk in,FA-LAT,300,10,lost
+7434,2026-09-11,Fernridge Rotor,FT-NUT,370,10,won
+7435,2026-09-12,Merrow Jets,ST-LUG,400,5,open
+7436,2026-09-12,Fernridge Rotor,AL-FRG,350,10,won
+7437,2026-09-13,Halvard Launch,FT-BLT,550,15,open
+7438,2026-09-13,Northgate Avionics,ST-LUG,190,20,open
+7439,2026-09-14,Fernridge Rotor,FT-WSH,140,10,lost
+7440,2026-09-15,Merrow Jets,ST-YOK,230,15,won
+7441,2026-09-15,Kelby Turbines,SS-NOZ,40,5,lost
+7442,2026-09-16,Larkmoor Satellite,BX-DCT,30,20,won
+7443,2026-09-16,Jasper Medical,AL-BKT,420,10,open
+7444,2026-09-17,Tidewell Aero,SS-NOZ,440,10,no reply
+7445,2026-09-17,Tidewell Aero,BT-RIB,230,10,won
+7446,2026-09-18,Kelby Turbines,FT-WSH,40,10,no reply
+7447,2026-09-19,Halvard Launch,SS-BRK,550,20,lost
+7448,2026-09-19,Fernridge Rotor,ST-ARM,20,10,won
+7449,2026-09-20,Kelby Turbines,ST-ARM,140,5,open
+7450,2026-09-20,Halvard Launch,FX-RCE,170,10,lost
+7451,2026-09-21,Jasper Medical,AL-DOR,410,10,lost
+7452,2026-09-21,Tidewell Aero,BA-SKN,220,5,lost
+7453,2026-09-22,Tidewell Aero,FX-PIN,350,5,open
+7454,2026-09-23,Tidewell Aero,TI-CLV,80,15,won
+7455,2026-09-23,Lowell Robotics,FT-BLT,420,10,no reply
+7456,2026-09-24,Jasper Medical,BT-RIB,420,15,lost
+7457,2026-09-24,Harrowgate Air,BA-PNL,460,10,no reply
+7458,2026-09-25,Jasper Medical,BT-RIB,180,15,no reply
+7459,2026-09-25,Northgate Avionics,AL-FRG,520,15,open
+7460,2026-09-26,Halvard Launch,BA-SKN,110,10,won
+7461,2026-09-27,Halvard Launch,FT-SLV,150,5,open
+7462,2026-09-27,Northgate Avionics,BX-DCT,90,20,won
+7463,2026-09-28,Merrow Jets,BA-SKN,440,20,won
+7464,2026-09-28,walk in,ST-ARM,540,20,open
+7465,2026-09-29,Larkmoor Satellite,TI-GIM,300,10,lost
+7466,2026-09-29,Kelby Turbines,TI-CLV,370,5,open
+7467,2026-09-30,Kelby Turbines,ST-PIN,400,10,no reply
+7468,2026-10-01,Larkmoor Satellite,AL-RIB,160,15,no reply
+7469,2026-10-01,Halvard Launch,BA-PNL,270,15,lost
+7470,2026-10-02,Harrowgate Air,ST-LUG,540,5,no reply
+7471,2026-10-02,Cobalt Drone Co,AL-DOR,450,20,lost
+7472,2026-10-03,Cobalt Drone Co,TI-GIM,530,5,won
+7473,2026-10-03,walk in,BX-DCT,470,5,won
+7474,2026-10-04,Kelby Turbines,ST-PIN,200,10,won
+7475,2026-10-05,Jasper Medical,SS-BRK,280,10,open
+7476,2026-10-05,Halvard Launch,ST-LUG,400,10,lost
+7477,2026-10-06,walk in,BA-PNL,300,5,lost
+7478,2026-10-06,Halvard Launch,ST-YOK,90,15,no reply
+7479,2026-10-07,Kelby Turbines,BT-STR,280,20,no reply
+7480,2026-10-08,walk in,FA-CAM,150,20,won
+7481,2026-10-08,Northgate Avionics,FT-NUT,500,20,lost
+7482,2026-10-09,Cobalt Drone Co,FX-RCE,140,10,open
+7483,2026-10-09,Larkmoor Satellite,FT-BLT,240,10,lost
+7484,2026-10-10,Kelby Turbines,FX-PIN,50,20,won
+7485,2026-10-10,Halvard Launch,AL-BKT,530,20,no reply
+7486,2026-10-11,Fernridge Rotor,FA-CAM,270,10,won
+7487,2026-10-12,Cobalt Drone Co,BA-SKN,540,10,no reply
+7488,2026-10-12,Larkmoor Satellite,BT-RIB,40,5,won
+7489,2026-10-13,Tidewell Aero,BA-PNL,460,10,lost
+7490,2026-10-13,Tidewell Aero,FX-PIN,180,5,lost
+7491,2026-10-14,Halvard Launch,FT-SLV,60,20,lost
+7492,2026-10-14,Halvard Launch,BX-DCT,590,5,lost
+7493,2026-10-15,walk in,BX-DCT,440,10,open
+7494,2026-10-16,Fernridge Rotor,BT-RIB,540,10,lost
+7495,2026-10-16,Cobalt Drone Co,AL-RIB,300,5,lost
+7496,2026-10-17,Merrow Jets,AL-RIB,400,10,won
+7497,2026-10-17,Kelby Turbines,AL-BKT,180,20,lost
+7498,2026-10-18,Kelby Turbines,TI-CLV,380,20,lost
+7499,2026-10-18,Merrow Jets,TI-NOD,450,10,open
+7500,2026-10-19,Northgate Avionics,TI-GIM,580,15,lost
+7501,2026-10-20,Lowell Robotics,TI-CLV,280,10,lost
+7502,2026-10-20,Harrowgate Air,AL-DOR,120,10,won
+7503,2026-10-21,Lowell Robotics,TI-NOD,330,10,lost
+7504,2026-10-21,Harrowgate Air,ST-ARM,440,20,open
+7505,2026-10-22,Northgate Avionics,ST-LUG,590,10,no reply
+7506,2026-10-22,Fernridge Rotor,AL-DOR,540,5,won
+7507,2026-10-23,Fernridge Rotor,FX-PIN,160,15,no reply
+7508,2026-10-24,Cobalt Drone Co,ST-YOK,60,20,open
+7509,2026-10-24,walk in,BA-SKN,390,5,lost
+7510,2026-10-25,Cobalt Drone Co,TI-GIM,190,20,no reply
+7511,2026-10-25,Tidewell Aero,FX-PIN,140,5,no reply
+7512,2026-10-26,Northgate Avionics,XX-TEST,170,10,open
+7513,2026-10-26,walk in,FT-WSH,330,10,won
+7514,2026-10-27,Northgate Avionics,SS-NOZ,30,10,won
+7515,2026-10-28,Tidewell Aero,FA-CAM,450,20,open
+7516,2026-10-28,Northgate Avionics,TI-GIM,210,5,lost
+7517,2026-10-29,Harrowgate Air,FT-BLT,300,10,lost
+7518,2026-10-29,Lowell Robotics,ST-ARM,180,10,won
+7519,2026-10-30,Cobalt Drone Co,SS-TUB,440,10,no reply
+7520,2026-10-31,Tidewell Aero,BA-PNL,40,10,won
+7521,2026-10-31,Tidewell Aero,BA-PNL,360,20,won
+7522,2026-11-01,Tidewell Aero,AL-RIB,250,10,open
+7523,2026-11-01,Tidewell Aero,BT-STR,90,15,no reply
+7524,2026-11-02,Cobalt Drone Co,FX-RCE,520,10,open
+7525,2026-11-02,Larkmoor Satellite,FA-LAT,480,15,open
+7526,2026-11-03,Harrowgate Air,FX-PIN,220,20,won
+7527,2026-11-04,Merrow Jets,BT-STR,80,10,lost
+7528,2026-11-04,Tidewell Aero,SS-BRK,530,10,no reply
+7529,2026-11-05,Cobalt Drone Co,ST-ARM,580,10,lost
+7530,2026-11-05,Larkmoor Satellite,AL-RIB,310,20,no reply
+7531,2026-11-06,Kelby Turbines,BA-PNL,70,10,lost
+7532,2026-11-06,Kelby Turbines,SS-BRK,120,10,won
+7533,2026-11-07,Lowell Robotics,FA-CAM,140,10,won
+7534,2026-11-08,Northgate Avionics,AL-DOR,440,15,won
+7535,2026-11-08,Harrowgate Air,SS-NOZ,500,15,won
+7536,2026-11-09,walk in,FT-BLT,420,10,lost
+7537,2026-11-09,Harrowgate Air,BA-SKN,320,5,lost
+7538,2026-11-10,Tidewell Aero,AL-DOR,40,15,no reply
+7539,2026-11-10,Kelby Turbines,TI-CLV,260,10,lost
+7540,2026-11-11,Jasper Medical,AL-RIB,420,20,lost
+7541,2026-11-12,Halvard Launch,FT-BLT,570,20,lost
+7542,2026-11-12,Jasper Medical,XX-TEST,210,15,open
+7543,2026-11-13,Tidewell Aero,FA-CAM,290,15,lost
+7544,2026-11-13,Merrow Jets,FT-SLV,150,10,lost
+7545,2026-11-14,Kelby Turbines,BA-SKN,380,10,open
+7546,2026-11-14,Jasper Medical,ST-ARM,130,5,no reply
+7547,2026-11-15,Merrow Jets,ST-PIN,280,5,lost
+7548,2026-11-16,walk in,FA-CAM,480,5,open
+7549,2026-11-16,Cobalt Drone Co,AL-BKT,360,20,open
+7550,2026-11-17,Fernridge Rotor,FX-PIN,470,15,no reply
+7551,2026-11-17,Northgate Avionics,AL-RIB,570,15,open
+7552,2026-11-18,walk in,BA-PNL,490,20,lost
+7553,2026-11-18,Halvard Launch,TI-CLV,420,5,lost
+7554,2026-11-19,Halvard Launch,BT-RIB,200,10,lost
+7555,2026-11-20,Kelby Turbines,FT-WSH,130,10,open
+7556,2026-11-20,Tidewell Aero,FA-LAT,400,10,lost
+7557,2026-11-21,Harrowgate Air,ST-ARM,430,20,no reply
+7558,2026-11-21,Kelby Turbines,FA-CAM,470,10,no reply
+7559,2026-11-22,Larkmoor Satellite,TI-NOD,330,20,no reply
+7560,2026-11-23,Harrowgate Air,TI-NOD,160,10,won
+7561,2026-11-23,Halvard Launch,SS-TUB,330,10,lost
+7562,2026-11-24,Tidewell Aero,BA-PNL,400,5,won
+7563,2026-11-24,Jasper Medical,BT-RIB,240,15,lost
+7564,2026-11-25,Lowell Robotics,BA-PNL,150,15,lost
+7565,2026-11-25,Fernridge Rotor,TI-CLV,380,10,lost
+7566,2026-11-26,Halvard Launch,ST-YOK,350,10,lost
+7567,2026-11-27,Jasper Medical,XX-TEST,120,10,no reply
+7568,2026-11-27,Kelby Turbines,SS-BRK,430,15,no reply
+7569,2026-11-28,Lowell Robotics,BS-HNG,360,5,won
+7570,2026-11-28,Lowell Robotics,ST-LUG,530,10,won
+7571,2026-11-29,Cobalt Drone Co,FA-CAM,330,15,won
+7572,2026-11-29,walk in,ST-ARM,300,20,lost
+7573,2026-11-30,Fernridge Rotor,TI-CLV,310,15,lost
+7574,2026-12-01,Harrowgate Air,AL-RIB,250,15,lost
+7575,2026-12-01,Lowell Robotics,BX-DCT,570,20,lost
+7576,2026-12-02,Kelby Turbines,TI-GIM,40,15,no reply
+7577,2026-12-02,Merrow Jets,SS-MAN,50,10,open
+7578,2026-12-03,walk in,ST-PIN,560,15,lost
+7579,2026-12-03,walk in,SS-MAN,540,10,no reply
+7580,2026-12-04,Harrowgate Air,FX-PIN,400,15,lost
+7581,2026-12-05,Harrowgate Air,FT-SLV,470,10,lost
+7582,2026-12-05,Larkmoor Satellite,SS-NOZ,90,15,lost
+7583,2026-12-06,Fernridge Rotor,BX-DCT,420,20,won
+7584,2026-12-06,Northgate Avionics,AL-BKT,500,10,open
+7585,2026-12-07,Kelby Turbines,XX-TEST,590,5,lost
+7586,2026-12-07,Larkmoor Satellite,SS-NOZ,520,15,lost
+7587,2026-12-08,Larkmoor Satellite,ST-LUG,590,15,won
+7588,2026-12-09,Lowell Robotics,FX-RCE,530,5,no reply
+7589,2026-12-09,Halvard Launch,FT-SLV,490,15,won
+7590,2026-12-10,Kelby Turbines,SS-MAN,420,20,lost
+7591,2026-12-10,Halvard Launch,FA-LAT,570,20,open
+7592,2026-12-11,Larkmoor Satellite,FT-BLT,170,20,won
+7593,2026-12-11,Fernridge Rotor,ST-YOK,160,15,lost
+7594,2026-12-12,Fernridge Rotor,AL-RIB,350,10,lost
+7595,2026-12-13,Fernridge Rotor,FT-NUT,340,20,won
+7596,2026-12-13,Kelby Turbines,TI-NOD,40,15,lost
+7597,2026-12-14,Larkmoor Satellite,XX-TEST,490,15,lost
+7598,2026-12-14,Lowell Robotics,TI-NOD,60,10,no reply
+7599,2026-12-15,Harrowgate Air,BA-PNL,300,15,no reply
+7600,2026-12-16,walk in,ST-PIN,440,5,no reply
+7601,2026-12-16,Merrow Jets,SS-MAN,460,10,lost
+7602,2026-12-17,Cobalt Drone Co,BT-RIB,560,20,open
+7603,2026-12-17,Northgate Avionics,SS-TUB,300,10,lost
+7604,2026-12-18,Northgate Avionics,AL-FRG,130,5,no reply
+7605,2026-12-18,Tidewell Aero,FA-LAT,490,10,lost
+7606,2026-12-19,Fernridge Rotor,ST-LUG,380,10,lost
+7607,2026-12-20,Northgate Avionics,FA-LAT,450,10,lost
+7608,2026-12-20,Cobalt Drone Co,FT-SLV,450,5,lost
+7609,2026-12-21,Northgate Avionics,FT-SLV,500,10,open
+7610,2026-12-21,Tidewell Aero,FT-BLT,220,20,lost
+7611,2026-12-22,Northgate Avionics,FT-NUT,490,5,no reply
+7612,2026-12-22,Jasper Medical,FT-NUT,100,20,open
+7613,2026-12-23,Jasper Medical,TI-GIM,60,15,no reply
+7614,2026-12-24,Halvard Launch,BX-DCT,210,5,no reply
+7615,2026-12-24,Jasper Medical,FX-RCE,390,15,no reply
+7616,2026-12-25,Kelby Turbines,BT-RIB,270,20,won
+7617,2026-12-25,Merrow Jets,FT-WSH,510,10,won
+7618,2026-12-26,Merrow Jets,ST-PIN,140,20,open
+7619,2026-12-26,Jasper Medical,FX-RCE,290,5,lost
+7620,2026-12-27,Larkmoor Satellite,SS-BRK,180,10,no reply
+7621,2026-12-28,Merrow Jets,AL-BKT,320,15,lost
+7622,2026-12-28,Cobalt Drone Co,BX-DCT,230,20,no reply
+7623,2026-12-29,Harrowgate Air,SS-MAN,320,5,lost
+7624,2026-12-29,Larkmoor Satellite,ST-PIN,550,10,open
+7625,2026-12-30,Larkmoor Satellite,FA-LAT,490,20,won
+7626,2026-12-30,Fernridge Rotor,FA-CAM,380,20,open
+7627,2026-12-31,Tidewell Aero,TI-CLV,520,10,lost
+7628,2027-01-01,walk in,BS-HNG,350,10,lost
+7629,2027-01-01,Harrowgate Air,AL-DOR,430,10,lost
+7630,2027-01-02,Tidewell Aero,AL-BKT,190,5,won
+7631,2027-01-02,walk in,BA-SKN,90,20,open
+7632,2027-01-03,walk in,FA-LAT,440,20,lost
+7633,2027-01-03,Cobalt Drone Co,AL-RIB,110,10,lost
+7634,2027-01-04,Fernridge Rotor,SS-MAN,120,15,won
+7635,2027-01-05,Jasper Medical,FT-NUT,220,15,open
+7636,2027-01-05,Merrow Jets,AL-BKT,130,15,won
+7637,2027-01-06,Fernridge Rotor,AL-BKT,110,10,lost
+7638,2027-01-06,Harrowgate Air,FT-BLT,320,20,lost
+7639,2027-01-07,Lowell Robotics,FX-PIN,430,5,lost
