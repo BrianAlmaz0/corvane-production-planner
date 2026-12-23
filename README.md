@@ -1,14 +1,14 @@
 # Interlock take-home: Corvane Flight Finishing
 
-Hey, thanks for taking the time to do this. Here is some background, the task, and what we are looking for.
+Hey, thanks for taking the time to show us how you work! Here is some background, the task, and what we are looking for.
 
 ## Who we are
 
-Interlock builds AI for production planning. We work with manufacturers in industries like aerospace, defense and medical devices.
+Interlock builds Marshall, an agent that will orchestrate entire factories, unlocking new capacity without buying new machines, people, or factories. We work with manufacturers in industries like aerospace, defense and medical devices.
 
-At most of these companies, one person decides what runs on which machine and when. They do it in a spreadsheet, and most of the rules live in their head. When something breaks, the plan breaks with it.
+At most of these companies, one person decides what runs on which machine and when. They do it in software built in the '50s or spreadsheets they've maintained for the last 25 years, and most of the rules live in their head. When something breaks, the plan breaks, and it takes them 8 hours to figure out a new version. By that time, the floor has moved on and the new plan is typically out of date leaving planners perpetually playing catchup. 
 
-Our agent is called Marshall. Planners use Marshall to build the plan, change it when the day goes sideways, and understand why it looks the way it does. The goal is to get more out of the factory they already have.
+Planners use Marshall to build the plan, change it when the day goes sideways, and understand why it looks the way it does. The goal is to get more out of the factory they already have.
 
 ## Why this task
 
