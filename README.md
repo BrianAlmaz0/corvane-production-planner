@@ -10,14 +10,6 @@ At most of these companies, one person decides what runs on which machine and wh
 
 Planners use Marshall to build the plan, change it when the day goes sideways, and understand why it looks the way it does. The goal is to get more out of the factory they already have.
 
-## Why this task
-
-This is what our work actually looks like. A customer gives us rough requirements for what Marshall needs to do onsite. They send over some sample data. Then we have about two days to turn around a demo.
-
-The requirements are never complete. The data is never clean. We have to figure out what matters, build something, and put it in front of the person who will use it.
-
-This task is meant to mimic that.
-
 ## The customer
 
 Corvane coats flight parts for other companies. Bare metal comes in, and it leaves ready to fly.
@@ -35,6 +27,14 @@ What it is, what it does and how it is built are up to you. You will not have ev
 Take up to two days, but don't spend two full days on it. About 4 hours of work is plenty.
 
 When you are done, send us your repo and how to run it. Then we will spend an hour together. You will show us the demo, and we will talk through how you got there.
+
+## Why this task
+
+This is what our work actually looks like. A customer gives us rough requirements for what Marshall needs to do onsite. They send over some sample data. Then we have about two days to turn around a demo.
+
+The requirements are never complete. The data is never clean. We have to figure out what matters, build something, and put it in front of the person who will use it.
+
+This task is meant to mimic that.
 
 ## What we are looking for
 
