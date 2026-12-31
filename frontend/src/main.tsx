@@ -1,3 +1,4 @@
+import { ScheduleComparison } from "./ScheduleComparison";
 import { useEffect, useState, useRef, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -550,52 +551,7 @@ function Workspace({
                 </>
               )}
             </div>
-            <section className="panel">
-              <div className="bar">
-                <h2>
-                  {sim
-                    ? "Replanning comparison"
-                    : demo
-                      ? "Scheduling steps"
-                      : "Strategy comparison"}
-                </h2>
-              </div>
-              <div className="scroll">
-                <table>
-                  <thead>
-                    <tr>
-                      {[
-                        "Strategy",
-                        "On time",
-                        "Parts",
-                        "At risk",
-                        "Overtime",
-                        "Cleaning",
-                      ].map((t) => (
-                        <th key={t}>{t}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {result.comparison.map((c) => (
-                      <tr key={c.strategy}>
-                        <td>
-                          {c.strategy}{" "}
-                          {c.strategy === result.strategy && (
-                            <span className="badge">Selected</span>
-                          )}
-                        </td>
-                        <td>{c.on_time}</td>
-                        <td>{c.parts}</td>
-                        <td>{c.at_risk}</td>
-                        <td>{duration(c.overtime_minutes)}</td>
-                        <td>{duration(c.cleaning_minutes)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </section>
+            <ScheduleComparison result={result} total={data.orders.length} />
           </>
         )}
         {page === 2 && (

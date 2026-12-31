@@ -26,7 +26,26 @@ test("overview, timeline, source records, search and filters", async ({
   await expect(page.getByText("Planning rates")).toBeVisible();
   await btn("Close").click();
   await btn("Open full schedule").click();
-  await expect(page.getByText("Strategy comparison")).toBeVisible();
+  const steps = page.getByRole("table", { name: "Optimization improvements" });
+  const strategies = page.getByRole("table", { name: "Strategy comparison" });
+  await expect(steps.locator("tbody tr")).toHaveCount(3);
+  await expect(strategies.locator("tbody tr")).toHaveCount(4);
+  for (const table of [steps, strategies]) {
+    await expect(
+      table.getByRole("columnheader", { name: "Late" }),
+    ).toBeVisible();
+    await expect(
+      table.getByRole("columnheader", { name: "Unscheduled" }),
+    ).toBeVisible();
+    await expect(table.getByText("At risk")).toHaveCount(0);
+  }
+  await expect(
+    steps.locator("tbody tr").first().locator("td").nth(2),
+  ).toHaveText("3");
+  await expect(
+    steps.locator("tbody tr").nth(1).locator("td").nth(3),
+  ).toHaveText("1");
+  await expect(strategies.getByText("Selected")).toHaveCount(1);
   await btn("Orders").click();
   await page.getByLabel("Search orders").fill("4113");
   await btn("#4113").click();
@@ -172,6 +191,12 @@ test("midweek interruption, discard, approval, reload and independent replay", a
   await page.screenshot({ path: "test-results/midweek.png", fullPage: true });
   await click("Apply revised plan");
   await expect(page.getByLabel("Plan history")).toHaveValue("2");
+  await click("Schedule");
+  await expect(
+    page
+      .getByRole("table", { name: "Replanning comparison" })
+      .locator("tbody tr"),
+  ).toHaveCount(3);
   await page.reload();
   await expect(page.getByLabel("Plan history")).toHaveValue("2");
   await expect(page.locator(".job.interrupted").first()).toBeVisible();
@@ -181,6 +206,16 @@ test("midweek interruption, discard, approval, reload and independent replay", a
   await expect(page.getByLabel("Plan history")).toHaveValue("2");
   await page.getByLabel("Planning week").selectOption("2026-11-09");
   await click("Start simulation");
+  await click("Schedule");
+  await expect(
+    page
+      .getByRole("table", { name: "Optimization improvements" })
+      .locator("tbody tr"),
+  ).toHaveCount(3);
+  await expect(
+    page.getByRole("table", { name: "Strategy comparison" }),
+  ).toHaveCount(0);
+  await click("Overview");
   await click("Wed 10 AM");
   await page.setViewportSize({ width: 390, height: 844 });
   await click("Report disruption");
