@@ -1,0 +1,28 @@
+# Local notes, packaging and editor files
+.local/
+Corvane-Planner.zip
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+
+# Python and local shop simulations
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+backend/.plans/
+backend/shop.sqlite3*
+
+# Frontend dependencies, builds and test artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.vite/
+*.tsbuildinfo

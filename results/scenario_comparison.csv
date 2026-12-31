@@ -1,0 +1,5 @@
+scenario,on_time_current_deadlines,on_time_proposed_deadlines,completed,parts,at_risk,overtime_line_minutes,cleaning_minutes,newly_late,recovered,4110_finish
+current,22,22,22,2584,0,544,690,[],[],2027-01-14 18:41
+halvard,20,20,22,2584,2,638,540,"[4116, 4137]",[],2027-01-11 19:40
+outage,21,21,22,2584,1,839,555,[4137],[],2027-01-14 18:31
+regular,20,20,22,2584,2,0,855,"[4116, 4137]",[],2027-01-14 19:00

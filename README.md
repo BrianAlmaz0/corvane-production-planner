@@ -1,55 +1,58 @@
-# Interlock take-home: Corvane Flight Finishing
+# Corvane production planner
 
-Hey, thanks for taking the time to show us how you work! Here is some background, the task, and what we are looking for.
+A weekly scheduling tool for a flight-parts finishing shop. Tessa, the planner, can see which orders are at risk, trace a batch across eight machines, and test a rush request or breakdown before changing the schedule.
 
-## Who we are
+For January 11–15, 2027, the first pass schedules **16 of 22 orders on time**. Reordering whole jobs gets to **20**, and splitting work into smaller lots gets to **22**. An order counts as on time when every lot finishes inspection by the due date. Carrier pickup and customer delivery remain estimates.
 
-Interlock builds Marshall, an agent that orchestrates entire factories, unlocking new capacity without buying new machines, people, or factories. We work with manufacturers in industries like aerospace, defense and medical devices.
+![Weekly overview showing projected completions, the machine schedule and planning updates](docs/overview.png)
 
-At most of these companies, a small team decides what runs on which machine and when. They do it in software built in the '50s or spreadsheets they've maintained for the last 25 years, and most of the rules live in their head. When something breaks, the plan breaks, and it takes them 8 hours to figure out a new version. By that time, the floor has moved on and the new plan is typically out of date leaving planners perpetually playing catchup. 
+## Run locally
 
-Planners use Marshall to change the plan, change it when the day goes off the rails, and understand why it looks the way it does. The goal is to get more out of the factory they already have.
+Use Python 3.11+ and Node.js 22.12+ with npm. The sample database is included. Start both terminals in the repository root.
 
-## The task
+**Terminal 1 — FastAPI**
 
-For this exercise, we want you to build a demo of something a planner at a manufacturer (call her Tessa) would use to drive more throughput.
+```sh
+python3 -m venv backend/.venv
+source backend/.venv/bin/activate
+python -m pip install -r backend/requirements.txt
+python -m backend.scenarios
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8432
+```
 
-What it is, what it does and how it is built are up to you. You will not have everything you need, and some of the data will not agree. Specifically, we are looking for the decisions you make about the UI and architecture and how those decisions would change if you had more time and resources, or parts of the problem changed. 
+The fourth command precomputes the four demo scenarios. Allow a few minutes on the first run. You can skip it and let the API calculate plans on demand. On Windows, use `py` to create the environment and `backend\.venv\Scripts\Activate.ps1` to activate it in PowerShell.
 
-Take up to 2 hours of work across two days to get this done. We care much more about how deeply you understand the problem than how "polished" the final product looks. 
+**Terminal 2 — React**
 
-When you are done, send us your repo and how to run it. Then we will spend an hour together. You will show us the demo, and we will talk through how you got there.
+```sh
+cd frontend
+npm ci
+npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
+```
 
-## The customer
+Open [the planner](http://127.0.0.1:5173). Stop each service with Ctrl+C.
 
-Corvane coats flight parts for other companies. Bare metal comes in, and it leaves ready to install in a plane.
+## Three decisions to explore
 
-- **The user** is Tessa Moreno, the new plant scheduler. Read more about her and the shop in [the-shop.md](the-shop.md).
-- **The primary metric** is orders shipped on time. It was 81% last quarter. The plant manager wants 95%.
-- **The secondary metric** is total shop throughput. 
-- **The data** is in `data/`. It is everything Corvane could export, as CSV files and as one SQLite database with the same tables. `tables.csv` says where each one came from. Nobody has sorted it. Some of it matters, some does not, and some of it covers the same thing twice. 
+1. **Can Halvard have order #4110 by Tuesday?** On Overview, select **Simulate** beside the request and run the simulation. The proposed plan finishes #4110 on Monday evening but pushes #4116 and #4137 past their deadlines. Discard the preview to keep the existing commitments.
+2. **When does splitting a batch help?** Select November 9–13 in the date menu. Compare **First pass**, **Whole orders** and **Batch splitting**. In Orders, search for #3621. Splitting 80 pins into lots of 27, 27 and 26 brings the final inspection forward from Tuesday at 08:26 to Monday at 21:55.
+3. **What if a booth fails midweek?** Return to January, select **Start simulation** → **Wed 10 AM** → **Report disruption**. Leave B1 unavailable until 16:00. Choose **Repeat preparation** and **Simulate impact**. Compare the revised timeline, then discard or approve it. **Plan history** lets you revisit earlier versions.
 
-## Why this task
+## Explore the project
 
-This is what a task typically looks like. A customer gives us rough requirements for what Marshall needs to do onsite. They send over some sample data. Then we have about two days to turn around a demo.
+- [Results and before-and-after schedules](results/) for the January plan, six historical workloads and 21 breakdown simulations
+- [Design decisions](docs/design.md) covering source conflicts, scheduling constraints, scoring and limitations
+- [API guide](backend/API.md) and [interactive API documentation](http://127.0.0.1:8432/docs)
+- [Original exercise](docs/exercise.md), [shop description](the-shop.md) and [source data inventory](data/tables.csv)
 
-The requirements are never complete. The data is never clean. We have to figure out what matters, build something, and put it in front of the person who will use it.
+## Verify
 
-## What we are looking for
+With the Python environment active, run these commands from the repository root. The API smoke check and browser tests require the running services. The browser tests use Google Chrome.
 
-We are not looking for a perfectly polished product. We are looking for the decisions you made, and why you made them.
-
-- **UI decisions.** What does Tessa see first? What can she do? What did you leave out?
-- **Architecture decisions.** What are the pieces, why those pieces, and what did you rule out?
-
-You should be able to speak to both.
-
-Use AI tools. We do, all day. We expect you to use them to design, build, test and everything in between. But we will ask you about your decisions, and you should be able to defend them.
-
-We will also change things on you. What if the shop worked a little differently than what we gave you? What if the data did? We want to hear how you think about what you would keep, what you would change, and why.
-
-Have fun with it. If you have questions, just reach out.
-
-Tyler and Arshaan
-
-*Corvane and everyone in it are invented.*
+```sh
+python -m unittest discover -s backend/tests
+python -m backend.check_api
+cd frontend
+npm run build
+npm test
+```
